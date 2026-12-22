@@ -938,5 +938,31 @@
       "assets/videos/20-bengtatsu-896578.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "DAssetBuzz-241793",
+    "author": "DAssetBuzz",
+    "author_url": "https://x.com/DAssetBuzz",
+    "author_followers": 2170,
+    "post_url": "https://x.com/DAssetBuzz/status/2135373341305241793",
+    "one_liner": "Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ T14.",
+    "created_at_utc": "2026-12-22T13:54:12.000Z",
+    "created_at_beijing": "2026-12-22 21:54",
+    "impressions": 11,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135373272518668288/img/-v5arx8akLlEKcoD.jpg",
+    "prompt": "Create a cinematic 3D pirate ship sailing across a stylized ocean at sunset.\n\nModel a wooden galleon with a red hull, dark sails with visible seams, rigging, a skull-and-crossbones sail, small flags including a skull flag on the main mast, and warm lights in the stern windows. Set it on a faceted, stylized ocean with rolling waves, white foam, and a wake trailing behind the ship. Use a sunset sky that shifts from orange near the horizon to magenta and purple above, with a distant island silhouette and a few birds. Move the camera around the ship: wide shots across the water, closer views of the sails, hull, and stern, and a high overhead shot looking down on the wake.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/DAssetBuzz-241793.md",
+    "has_prompt": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/37-DAssetBuzz-241793.mp4"
+    ],
+    "prompt_inferred": true
   }
 ]

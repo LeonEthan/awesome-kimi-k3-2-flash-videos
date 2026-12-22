@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **36 video cases** in [data/videos.json](data/videos.json) (sorted by views): 8 with the creator's published prompt, 28 with a prompt inferred from the video frames
-- **36** prompt files in [prompts/](prompts/): **8** published by the creators (**0** of them marked as partial prompts) and **28** inferred
+- **37 video cases** in [data/videos.json](data/videos.json) (sorted by views): 8 with the creator's published prompt, 29 with a prompt inferred from the video frames
+- **37** prompt files in [prompts/](prompts/): **8** published by the creators (**0** of them marked as partial prompts) and **29** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
@@ -56,6 +56,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 34 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the coral one stays open. The raised L and R stay rea](https://x.com/DAssetBuzz/status/2135235188581953596) | 61 | 2026-12-22 12:45 | [反推 prompt](prompts/DAssetBuzz-953596.md) | [![Preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4) | [MP4](assets/videos/15-DAssetBuzz-953596.mp4) |
 | 35 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/雪夜围炉光影切换。](https://x.com/bengtatsu/status/2135284137422700968) | 60 | 2026-12-22 15:59 | [反推 prompt](prompts/bengtatsu-700968.md) | [![Preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4) | [MP4](assets/videos/24-bengtatsu-700968.mp4) |
 | 36 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。](https://x.com/bengtatsu/status/2135261869413896578) | 56 | 2026-12-22 14:31 | [反推 prompt](prompts/bengtatsu-896578.md) | [![Preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4) | [MP4](assets/videos/20-bengtatsu-896578.mp4) |
+| 37 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ T14.](https://x.com/DAssetBuzz/status/2135373341305241793) | 11 | 2026-12-22 21:54 | [反推 prompt](prompts/DAssetBuzz-241793.md) | [![Preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4) | [MP4](assets/videos/37-DAssetBuzz-241793.mp4) |
 
 ## Videos
 
@@ -369,6 +370,14 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/20-bengtatsu-896578.mp4](assets/videos/20-bengtatsu-896578.mp4)
 
+### 37. @DAssetBuzz
+
+[Original post](https://x.com/DAssetBuzz/status/2135373341305241793) · [反推 prompt](prompts/DAssetBuzz-241793.md)
+
+[![Video preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4)
+
+[Video file: assets/videos/37-DAssetBuzz-241793.mp4](assets/videos/37-DAssetBuzz-241793.mp4)
+
 ## Cases with reverse-engineered prompts (反推 prompt)
 
 These entries do not yet have a creator-published prompt; each prompt file is inferred from the video frames and clearly marked `反推 prompt`.
@@ -596,6 +605,14 @@ Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸�
 提示词：[反推 prompt](prompts/bengtatsu-896578.md)
 
 [![Video preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4)
+
+### 29. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135373341305241793)
+
+Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ T14.
+
+提示词：[反推 prompt](prompts/DAssetBuzz-241793.md)
+
+[![Video preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4)
 
 ## How prompts are handled
 
