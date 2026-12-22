@@ -4,7 +4,7 @@
 
 - **Author:** [@songjun](https://x.com/songjun)
 - **Posted:** 2026-12-22 10:24 (北京时间)
-- **Metrics:** 1,698 views · 14 likes · 1 reposts · 1 bookmarks
+- **Metrics:** 1,877 views · 14 likes · 1 reposts · 1 bookmarks
 
 > Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt. The task line shown in the on-screen prompt bar of the recording is used as the core instruction; the rest is inferred from what the videos show.
 

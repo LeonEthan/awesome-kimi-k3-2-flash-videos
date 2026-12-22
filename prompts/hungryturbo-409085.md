@@ -4,7 +4,7 @@
 
 - **Author:** [@hungryturbo](https://x.com/hungryturbo)
 - **Posted:** 2026-12-22 10:56 (北京时间)
-- **Metrics:** 163 views · 1 likes · 0 reposts · 0 bookmarks
+- **Metrics:** 214 views · 1 likes · 0 reposts · 0 bookmarks
 
 > Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
 

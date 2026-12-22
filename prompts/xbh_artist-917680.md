@@ -4,7 +4,7 @@
 
 - **Author:** [@xbh_artist](https://x.com/xbh_artist)
 - **Posted:** 2026-12-22 11:37 (北京时间)
-- **Metrics:** 50 views · 1 likes · 0 reposts · 0 bookmarks
+- **Metrics:** 164 views · 4 likes · 0 reposts · 0 bookmarks
 
 > Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
 
