@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **36 video cases** in [data/videos.json](data/videos.json) (sorted by views): 7 with the creator's published prompt, 29 with a prompt inferred from the video frames
-- **36** prompt files in [prompts/](prompts/): **7** published by the creators (**0** of them marked as partial prompts) and **29** inferred
+- **36 video cases** in [data/videos.json](data/videos.json) (sorted by views): 8 with the creator's published prompt, 28 with a prompt inferred from the video frames
+- **36** prompt files in [prompts/](prompts/): **8** published by the creators (**0** of them marked as partial prompts) and **28** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
@@ -37,7 +37,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 20 | [@hungryturbo](https://x.com/hungryturbo) | [用刚上线的 Kimi K3.2 Flash 跑了个 3D 鹈鹕骑自行车，出来的画面真给我看呆了。 Kimi 其实一直是我心里，审美断档第一的模型。 真想不到，如今，一个轻量 Flash 模型也能有这种顶级审美了。 不多说了，大家直接看细节，这波你们给打几分？](https://x.com/hungryturbo/status/2135207936641409085) | 1,116 | 2026-12-22 10:56 | [反推 prompt](prompts/hungryturbo-409085.md) | [![Preview](assets/videos/07-hungryturbo-409085.jpg)](assets/videos/07-hungryturbo-409085.mp4) | [MP4](assets/videos/07-hungryturbo-409085.mp4) |
 | 21 | [@SPAC89](https://x.com/SPAC89) | [Kimi K3.2 Flash first impressions, I made this on the $19 Plus plan and based on my token usage the entire thing would've cost me around $0.](https://x.com/SPAC89/status/2135225349424214361) | 1,093 | 2026-12-22 12:06 | [反推 prompt](prompts/SPAC89-853625.md) | [![Preview](assets/videos/11-SPAC89-853625.jpg)](assets/videos/11-SPAC89-853625.mp4) | [MP4](assets/videos/11-SPAC89-853625.mp4) |
 | 22 | [@berryxia](https://x.com/berryxia) | [讲真！！Kimi K3.2-flash 鹈鹕骑车写实版还超出我的预期了！ Three.js 写实风格的白羽鹈鹕骑复古自行车，沿海岸公路骑行的电影感 3D 短片《海岸漫游》，作者说明是迭代了 2 轮之后的效果。](https://x.com/berryxia/status/2135311056247628220) | 1,040 | 2026-12-22 17:46 | [Prompt](prompts/berryxia-628220.md) | [![Preview](assets/videos/31-berryxia-628220.jpg)](assets/videos/31-berryxia-628220.mp4) | [MP4](assets/videos/31-berryxia-628220.mp4) |
-| 23 | [@kis](https://x.com/kis) | [Kimi K3.2 Flash 帆船 3D：用以前做帆船时的同一个 prompt 生成，只追加了一句「ジブセイルとロープのつながり確認して」并修正几处，细节丰富，配有展示桅杆、船帆、索具、甲板、舵轮与船尾的细节动画。](https://x.com/kis/status/2135314383953858613) | 1,011 | 2026-12-22 17:59 | [反推 prompt](prompts/kis-858613.md) | [![Preview](assets/videos/33-kis-858613.jpg)](assets/videos/33-kis-858613.mp4) | [MP4](assets/videos/33-kis-858613.mp4) |
+| 23 | [@kis](https://x.com/kis) | [Kimi K3.2 Flash 帆船 3D：用以前做帆船时的同一个 prompt 生成，只追加了一句「ジブセイルとロープのつながり確認して」并修正几处，细节丰富，配有展示桅杆、船帆、索具、甲板、舵轮与船尾的细节动画。](https://x.com/kis/status/2135314383953858613) | 1,011 | 2026-12-22 17:59 | [Prompt](prompts/kis-858613.md) | [![Preview](assets/videos/33-kis-858613.jpg)](assets/videos/33-kis-858613.mp4) | [MP4](assets/videos/33-kis-858613.mp4) |
 | 24 | [@luqman_talks](https://x.com/luqman_talks) | [Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower build, from the 1887 foundations to the lit-up tower today. I kept changing things and never had to start over. Crazy!](https://x.com/luqman_talks/status/2135282230813438144) | 813 | 2026-12-22 15:52 | [反推 prompt](prompts/luqman_talks-438144.md) | [![Preview](assets/videos/22-luqman_talks-438144.jpg)](assets/videos/22-luqman_talks-438144.mp4) | [MP4](assets/videos/22-luqman_talks-438144.mp4) |
 | 25 | [@Holy_fox_LLM](https://x.com/Holy_fox_LLM) | [ただただセンスがあるだけで、全く意味がない3Dモーショングラフィック動画を作って。 by Kimi K3.2 Flash](https://x.com/Holy_fox_LLM/status/2135289125213479061) | 752 | 2026-12-22 16:19 | [Prompt](prompts/Holy_fox_LLM-479061.md) | [![Preview](assets/videos/26-Holy_fox_LLM-479061.jpg)](assets/videos/26-Holy_fox_LLM-479061.mp4) | [MP4](assets/videos/26-Holy_fox_LLM-479061.mp4) |
 
@@ -259,7 +259,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 ### 23. @kis
 
-[Original post](https://x.com/kis/status/2135314383953858613) · [反推 prompt](prompts/kis-858613.md)
+[Original post](https://x.com/kis/status/2135314383953858613) · [Prompt](prompts/kis-858613.md)
 
 [![Video preview](assets/videos/33-kis-858613.jpg)](assets/videos/33-kis-858613.mp4)
 
@@ -509,15 +509,7 @@ Kimi K3.2 Flash first impressions, I made this on the $19 Plus plan and based on
 
 [![Video preview](assets/videos/11-SPAC89-853625.jpg)](assets/videos/11-SPAC89-853625.mp4)
 
-### 18. [@kis](https://x.com/kis/status/2135314383953858613)
-
-Kimi K3.2 Flash 帆船 3D：用以前做帆船时的同一个 prompt 生成，只追加了一句「ジブセイルとロープのつながり確認して」并修正几处，细节丰富，配有展示桅杆、船帆…
-
-提示词：[反推 prompt](prompts/kis-858613.md)
-
-[![Video preview](assets/videos/33-kis-858613.jpg)](assets/videos/33-kis-858613.mp4)
-
-### 19. [@luqman_talks](https://x.com/luqman_talks/status/2135282230813438144)
+### 18. [@luqman_talks](https://x.com/luqman_talks/status/2135282230813438144)
 
 Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower build, from …
 
@@ -525,7 +517,7 @@ Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower 
 
 [![Video preview](assets/videos/22-luqman_talks-438144.jpg)](assets/videos/22-luqman_talks-438144.mp4)
 
-### 20. [@VersunPan](https://x.com/VersunPan/status/2135215255538356646)
+### 19. [@VersunPan](https://x.com/VersunPan/status/2135215255538356646)
 
 有幸参与了 K3.2 Flash 的内测，体感很不错，100 万 tokens 上下文，原生支持图片和视频输入，而且适配了国产芯片 长程任务十几个小时没断过，感觉和 gemini …
 
@@ -533,7 +525,7 @@ Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower 
 
 [![Video preview](assets/videos/09-VersunPan-356646.jpg)](assets/videos/09-VersunPan-356646.mp4)
 
-### 21. [@xbh_artist](https://x.com/xbh_artist/status/2135218109476917680)
+### 20. [@xbh_artist](https://x.com/xbh_artist/status/2135218109476917680)
 
 Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up…
 
@@ -541,7 +533,7 @@ Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad t
 
 [![Video preview](assets/videos/10-xbh_artist-917680.jpg)](assets/videos/10-xbh_artist-917680.mp4)
 
-### 22. [@minakim_ai](https://x.com/minakim_ai/status/2135285192474653090)
+### 21. [@minakim_ai](https://x.com/minakim_ai/status/2135285192474653090)
 
 Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日历动画对比（1→12 月雪景、草地、向日葵与秋叶演变，配乐也由…
 
@@ -549,7 +541,7 @@ Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日�
 
 [![Video preview](assets/videos/25-minakim_ai-653090.jpg)](assets/videos/25-minakim_ai-653090.mp4)
 
-### 23. [曙曙曙曙光P](https://www.bilibili.com/video/BV1GgUkzjE6n)
+### 22. [曙曙曙曙光P](https://www.bilibili.com/video/BV1GgUkzjE6n)
 
 Bilibili 作者曙曙曙曙光P 用 Kimi K3.2 Flash 制作的约 3 分 32 秒代码渲染歌词 MV《world.execute(me);》：Three.js/WebGL2 与自定义着色器逐帧渲染，以月光蓝的 3D 数学装置、轨道线框、几何球体与红色故障终端画面演绎 Mili 的歌曲，跟随 130 BPM 卡点。
 
@@ -557,7 +549,7 @@ Bilibili 作者曙曙曙曙光P 用 Kimi K3.2 Flash 制作的约 3 分 32 秒代
 
 [![Video preview](assets/videos/36-shuguangP-zjE6n.jpg)](assets/videos/36-shuguangP-zjE6n.mp4)
 
-### 24. [@TZhou22483](https://x.com/TZhou22483/status/2135278012916797756)
+### 23. [@TZhou22483](https://x.com/TZhou22483/status/2135278012916797756)
 
 I asked for a pelican on a bike. Kimi gave it three working gears. Watch its feet at 0:10.…
 
@@ -565,7 +557,7 @@ I asked for a pelican on a bike. Kimi gave it three working gears. Watch its fee
 
 [![Video preview](assets/videos/21-TZhou22483-797756.jpg)](assets/videos/21-TZhou22483-797756.mp4)
 
-### 25. [@GuanZaoAI](https://x.com/GuanZaoAI/status/2135299786173743481)
+### 24. [@GuanZaoAI](https://x.com/GuanZaoAI/status/2135299786173743481)
 
 Kimi k3.2-flash 深圳后海夜色 3D 场景：春笋大厦亮灯，周围楼群灯光闪烁，水面波纹与倒影自然，可切换海湾全景、春笋特写与湾区桥影。
 
@@ -573,7 +565,7 @@ Kimi k3.2-flash 深圳后海夜色 3D 场景：春笋大厦亮灯，周围楼群
 
 [![Video preview](assets/videos/28-GuanZaoAI-743481.jpg)](assets/videos/28-GuanZaoAI-743481.mp4)
 
-### 26. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135244075813273837)
+### 25. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135244075813273837)
 
 Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at …
 
@@ -581,7 +573,7 @@ Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped t
 
 [![Video preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4)
 
-### 27. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135235188581953596)
+### 26. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135235188581953596)
 
 Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the…
 
@@ -589,7 +581,7 @@ Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close
 
 [![Video preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4)
 
-### 28. [@bengtatsu](https://x.com/bengtatsu/status/2135284137422700968)
+### 27. [@bengtatsu](https://x.com/bengtatsu/status/2135284137422700968)
 
 Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/…
 
@@ -597,7 +589,7 @@ Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D
 
 [![Video preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4)
 
-### 29. [@bengtatsu](https://x.com/bengtatsu/status/2135261869413896578)
+### 28. [@bengtatsu](https://x.com/bengtatsu/status/2135261869413896578)
 
 Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。
 

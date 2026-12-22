@@ -590,16 +590,16 @@
     "bookmarks": 3,
     "replies": 1,
     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135314362302935040/img/5KUQjB40Gs3Wx4tu.jpg",
-    "prompt": "Create a highly detailed 3D sailing ship on the open sea, and render a cinematic animation that shows off the fine details.\n\n- Model a classic tall ship with a dark hull, gold trim lines, a yellow stripe, rows of small white stern windows, and deck cabins with white walls and dark roofs.\n- Add three masts with many square sails and triangular jib sails at the bow, all filled by the wind, connected by dense rigging, ropes, ratlines, and stays.\n- Build a planked wooden deck with railings, belaying pins, a ship's wheel, a capstan, hatches with wooden gratings, benches, barrels, coiled ropes, and cannons.\n- Surround the ship with a realistic blue ocean with rolling waves, foam, and reflections, under a pale, slightly hazy sky.\n- Use natural daylight with soft shadows of the rigging falling across the deck.\n- Move the camera slowly around and across the ship: wide shots of the ship under full sail from the side and the bow, top-down views of the sails and deck, and close-ups of the deck details, the wheel, the rigging, and the stern.",
+    "prompt": "3本マストの大型帆船をblenderで作って。\n実在するかのようにディティール細かくリアルに。\n\n帆船ができたあと、波打つ海面を作って、前方、側方、後方、離れながら上からの10秒のアニメーションを1024x580 24fpsで。\n\nblenderのパスは\"C:\\Program Files\\Blender Foundation\\Blender 5.2\"\nCLIでpythonスクリプトを渡して操作。\n\n## 生成手順\n\n1. 全体のおおまかな構造\n2. 細部のデザイン\n3. テクスチャ\n4. 海面\n5. アニメーションと動画生成\n\nそれぞれフェーズ完了をサブエージェントに判定させる。\n長考して結論がでるものではないから、仮説をたてて修正して確認するループを早く回すほうが大切。\n悩むなら見えるものをまず作って評価。慎重な思考に価値はない。\n\n## 長考や試行錯誤用にサブエージェント\n\n画像をメインエージェントであまり扱いたくないので、実現方法や原因をいろいろ考える必要があるのなら、解決すべき課題をサブエージェントに渡してそちらでループをまわす。\n試行の方法や完了条件の他に、10回試行錯誤しても無理なら一旦あきらめるなどの終了条件も設定しておく。\n\n## フェイズ完了評価にはサブエージェントを利用\n\n画像ファイルはセッションで16枚しか読み込めないため、完了確認や修正点の洗い出しにはサブエージェントを使ってほしい。\nサブエージェントにもサブエージェント内での画像よみとり制限16枚であることを伝える。\nまた、現在1-5のどの作業なのかを伝え、その粒度での完了判定を行う。同じフェーズで10回サブエージェントを呼び出したら修正を反映させて次のフェーズに移行\n\n### 渡すもの\n\n- 生成した画像ファイル\n- 生成スクリプト\n- 慎重な考慮に価値がなく、手早く要点を確認\n\nただし、画像は多すぎると判定があいまいになるので確認に必要なものを。ファイル名は相対パスで。\n形状チェック時にはworkbenchレンダリングエンジンでmatcapのclayを使って行う。形状が安定してから通常のレンダリングエンジンでの確認をすること。\nアニメーション時には、開始、終了と途中6枚程度、計8-10枚の画像を渡して確認\n\n### 渡さないもの\n\n前回指摘された点は渡さず。毎回フレッシュな視点で評価してもらう。\nまた、「前回指摘された点は渡さない。毎回フレッシュな視点で評価してもらう。」ということも伝えない\n\n### サブエージェントが行うこと\n\nmust\n修正するべき点のチェック。ただし、細かすぎるチェックは不要で目立つもの、修正すべきものを中心に。\n与えられた画像の角度や画角が確認のために適切か\n作業-評価のループの一部であり、個々の評価が完璧である必要はない。評価点について考えすぎず、迅速なループが回ることを優先する。\n\ncan\nチェックに必要な画角での画像の作成。ただし画像予算に気をつける。また修正したスクリプトは確認後元に戻す。\n軽微で画像を確認しながら調整したほうがいい修正点の変更\n\nmust not\n長時間の考察をしてはいけない。結果を素早くかえしてモデルの修正を行わせるべき。慎重な思考に価値はない。\n\n### サブエージェントから返してもらうもの\n\n- リファレンス画像からの差異\n- 修正するべき点\n- 修正すべきカメラアングル\n- 追加で確認に必要なカメラアングル\n- サブエージェントで変更を行った場合にはその変更点\n\n### 終了条件\n\n- サブエージェントから完了判定がきたとき\n- 同じような修正を行ったり来たりで差がなくなってきたとき。 ex: 太くしたほうがいい->太くする->細くしたほうがい ->細くする -> 太くしたほうがいい",
     "prompt_partial": false,
-    "prompt_source": null,
+    "prompt_source": "https://x.com/kis/status/2135371415956443195",
     "prompt_file": "prompts/kis-858613.md",
     "has_prompt": true,
     "added": "2026-12-22",
     "video_files": [
       "assets/videos/33-kis-858613.mp4"
     ],
-    "prompt_inferred": true
+    "prompt_inferred": false
   },
   {
     "slug": "luqman_talks-438144",
