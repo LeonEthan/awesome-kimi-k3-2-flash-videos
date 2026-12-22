@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **26 video cases** in [data/videos.json](data/videos.json) (sorted by views): 4 with the creator's published prompt, 22 with a prompt inferred from the video frames
-- **26** prompt files in [prompts/](prompts/): **4** published by the creators (**0** of them marked as partial prompts) and **22** inferred
+- **27 video cases** in [data/videos.json](data/videos.json) (sorted by views): 4 with the creator's published prompt, 23 with a prompt inferred from the video frames
+- **27** prompt files in [prompts/](prompts/): **4** published by the creators (**0** of them marked as partial prompts) and **23** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
@@ -15,37 +15,38 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 | # | Author | Case | Views | Posted (北京时间) | Prompt | Preview | Video |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
-| 1 | [@bei351009016](https://x.com/bei351009016) | [解禁了终于可以说了😃，我爱Kimi， 有幸参与了这次Kimi K3.2 flash的内部测试，体验非常棒👍。 这个模型在3D建模方面的能力让我惊喜， 这个鹈鹕模型就是他使用Blender自己建模出来的， 作为一个flash模型它非常的强大。 提示词我会放在评论区。 https:/](https://x.com/bei351009016/status/2135206813180268700) | 12,188 | 2026-12-22 10:52 | [Prompt](prompts/bei351009016-268700.md) | [![Preview](assets/videos/04-bei351009016-268700.jpg)](assets/videos/04-bei351009016-268700.mp4) | [MP4](assets/videos/04-bei351009016-268700.mp4) |
-| 2 | [@bei351009016](https://x.com/bei351009016) | [Kimi K3.2 flash制作， 曾经我第一次看见Fable 5.1制作3D鹈鹕测试时觉得那是神迹， 没想到过了几个月时间，我们国产的flash模型也可以制作出这种效果， 这是由前面制作的鹈鹕3D模型又进行了两轮工作后输出的结果。 https://t.co/J1IZRRA4f](https://x.com/bei351009016/status/2135213533910732972) | 9,220 | 2026-12-22 11:19 | [Prompt](prompts/bei351009016-073972.md) | [![Preview](assets/videos/08-bei351009016-073972.jpg)](assets/videos/08-bei351009016-073972.mp4) | [MP4](assets/videos/08-bei351009016-073972.mp4) |
-| 3 | [@songjun](https://x.com/songjun) | [The model I was testing was Kimi-K3.2 Flash, Moonshot's first Flash model. Below is a Three.js test video comparing it against Astra and Ter](https://x.com/songjun/status/2135197804910063897) | 9,093 | 2026-12-22 10:16 | [反推 prompt](prompts/songjun-063897.md) | [![Preview](assets/videos/01-songjun-063897.jpg)](assets/videos/01-songjun-063897.mp4) | [MP4 1](assets/videos/01-songjun-063897.mp4) · [MP4 2](assets/videos/01-songjun-063897-2.mp4) |
-| 4 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash compared to Astra and Terra. Three.js test of a boxing match. This is Flash model, not Pro. More test videos coming. Also, t](https://x.com/songjun/status/2135198678927454331) | 8,131 | 2026-12-22 10:20 | [反推 prompt](prompts/songjun-454331.md) | [![Preview](assets/videos/02-songjun-454331.jpg)](assets/videos/02-songjun-454331.mp4) | [MP4 1](assets/videos/02-songjun-454331.mp4) · [MP4 2](assets/videos/02-songjun-454331-2.mp4) |
-| 5 | [@studio_yebisu](https://x.com/studio_yebisu) | [Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js映像（画像・3Dモデル・実写素材ゼロ / 約455万ポリゴン）、制作時間は約1時間24分。](https://x.com/studio_yebisu/status/2135232298434126133) | 6,844 | 2026-12-22 12:33 | [反推 prompt](prompts/studio_yebisu-126133.md) | [![Preview](assets/videos/12-studio_yebisu-126133.jpg)](assets/videos/12-studio_yebisu-126133.mp4) | [MP4](assets/videos/12-studio_yebisu-126133.mp4) |
-| 6 | [@superalesha](https://x.com/superalesha) | [I had early access to Kimi K3.2 Flash and I just blasted it with dozens of prompts in parallel. 42 fully autonomous visual builds in Claude Code: single-file HTML artworks using WebGL2 / Three.js / Canvas2D ($0.72 median per scene, 1-min highlight reel).](https://x.com/superalesha/status/2135257579261399425) | 4,047 | 2026-12-22 14:14 | [反推 prompt](prompts/superalesha-399425.md) | [![Preview](assets/videos/18-superalesha-399425.jpg)](assets/videos/18-superalesha-399425.mp4) | [MP4](assets/videos/18-superalesha-399425.mp4) |
-| 7 | [@xueyu1125](https://x.com/xueyu1125) | [Kimi K3.2 Flash vs DeepSeek 4.1 Flash 1214 相同提示词：云海山巅白龙 3D 动画对比（Kimi K3.2 Flash 用时 1小时29分38秒，97 tok/s）。](https://x.com/xueyu1125/status/2135261270559559915) | 3,641 | 2026-12-22 14:28 | [反推 prompt](prompts/xueyu1125-559915.md) | [![Preview](assets/videos/19-xueyu1125-559915.jpg)](assets/videos/19-xueyu1125-559915.mp4) | [MP4](assets/videos/19-xueyu1125-559915.mp4) |
-| 8 | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Kimi K3.2 Flash is insane! It created this 19-second Full HD 60 FPS 3D animated short in just 10 minutes for only $0.19.](https://x.com/Bhavani_00007/status/2135226321097900213) | 3,384 | 2026-12-22 12:10 | [反推 prompt](prompts/Bhavani_00007-900213.md) | [![Preview](assets/videos/17-Bhavani_00007-900213.jpg)](assets/videos/17-Bhavani_00007-900213.mp4) | [MP4](assets/videos/17-Bhavani_00007-900213.mp4) |
-| 9 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash vs Astra/Terra Build a GTA6 web game. honestly great performance for its size. https://t.co/gOCc51mfIt https://t.co/io8u21h8](https://x.com/songjun/status/2135199654379978905) | 2,814 | 2026-12-22 10:24 | [反推 prompt](prompts/songjun-978905.md) | [![Preview](assets/videos/03-songjun-978905.jpg)](assets/videos/03-songjun-978905.mp4) | [MP4 1](assets/videos/03-songjun-978905.mp4) · [MP4 2](assets/videos/03-songjun-978905-2.mp4) |
-| 10 | [@Kmno4Z62942](https://x.com/Kmno4Z62942) | [Kimi K3.2 Flash 这个模型真的太棒了！我感觉比 3.1 Pro 还要好。用它做了三个案例：3A 级 FPS、日式街道和《轻音少女》K-ON! 场景建模。这个模型的速度真的很快，大概有两三百 tokens/秒！ 最喜欢的是《轻音少女》K-ON 的场景建模：把轻音部的茶](https://x.com/Kmno4Z62942/status/2135198160289198099) | 2,648 | 2026-12-22 10:18 | [反推 prompt](prompts/Kmno4Z62942-198099.md) | [![Preview](assets/videos/05-Kmno4Z62942-198099.jpg)](assets/videos/05-Kmno4Z62942-198099.mp4) | [MP4 1](assets/videos/05-Kmno4Z62942-198099.mp4) · [MP4 2](assets/videos/05-Kmno4Z62942-198099-2.mp4) · [MP4 3](assets/videos/05-Kmno4Z62942-198099-3.mp4) |
-| 11 | [@dragono64v](https://x.com/dragono64v) | [Kimi-K3.2-Flash 雨夜便利店实测效果展示： 效果很不错，真的挺有自己的一套风格的，一段提示词一次生成 用时：21min37s 思考挡位：High](https://x.com/dragono64v/status/2135246930393628714) | 1,569 | 2026-12-22 13:31 | [反推 prompt](prompts/dragono64v-628714.md) | [![Preview](assets/videos/14-dragono64v-628714.jpg)](assets/videos/14-dragono64v-628714.mp4) | [MP4](assets/videos/14-dragono64v-628714.mp4) |
-| 12 | [@KilianW146391](https://x.com/KilianW146391) | [Game of Thrones Opening Title Sequence generated in one-shot by Kimi K3.2 Flash. Everything made in three.js with no external assets at all.](https://x.com/KilianW146391/status/2135209505143378213) | 1,312 | 2026-12-22 11:03 | [Prompt](prompts/KilianW146391-378213.md) | [![Preview](assets/videos/06-KilianW146391-378213.jpg)](assets/videos/06-KilianW146391-378213.mp4) | [MP4](assets/videos/06-KilianW146391-378213.mp4) |
-| 13 | [@SPAC89](https://x.com/SPAC89) | [Kimi K3.2 Flash first impressions, I made this on the $19 Plus plan and based on my token usage the entire thing would've cost me around $0.](https://x.com/SPAC89/status/2135225349424214361) | 999 | 2026-12-22 12:06 | [反推 prompt](prompts/SPAC89-853625.md) | [![Preview](assets/videos/11-SPAC89-853625.jpg)](assets/videos/11-SPAC89-853625.mp4) | [MP4](assets/videos/11-SPAC89-853625.mp4) |
-| 14 | [@hungryturbo](https://x.com/hungryturbo) | [用刚上线的 Kimi K3.2 Flash 跑了个 3D 鹈鹕骑自行车，出来的画面真给我看呆了。 Kimi 其实一直是我心里，审美断档第一的模型。 真想不到，如今，一个轻量 Flash 模型也能有这种顶级审美了。 不多说了，大家直接看细节，这波你们给打几分？](https://x.com/hungryturbo/status/2135207936641409085) | 904 | 2026-12-22 10:56 | [反推 prompt](prompts/hungryturbo-409085.md) | [![Preview](assets/videos/07-hungryturbo-409085.jpg)](assets/videos/07-hungryturbo-409085.mp4) | [MP4](assets/videos/07-hungryturbo-409085.mp4) |
-| 15 | [@dragono64v](https://x.com/dragono64v) | [Kimi-K3.2-Flash小鸭子测试效果展示： 效果真的不错，有自己独特的一套艺术风格，一段提示词直出一次生成，速度也挺快的。总体来说体验不错！ 用时：13 min50s 思考挡位：High](https://x.com/dragono64v/status/2135239772163686691) | 872 | 2026-12-22 13:03 | [反推 prompt](prompts/dragono64v-686691.md) | [![Preview](assets/videos/13-dragono64v-686691.jpg)](assets/videos/13-dragono64v-686691.mp4) | [MP4](assets/videos/13-dragono64v-686691.mp4) |
-| 16 | [@VersunPan](https://x.com/VersunPan) | [有幸参与了 K3.2 Flash 的内测，体感很不错，100 万 tokens 上下文，原生支持图片和视频输入，而且适配了国产芯片 长程任务十几个小时没断过，感觉和 gemini helium 有的拼 跑了个鹈鹕骑自行车，效果挺好 日常可以作为 DeepSeek 的替代品，内测期](https://x.com/VersunPan/status/2135215255538356646) | 678 | 2026-12-22 11:26 | [反推 prompt](prompts/VersunPan-356646.md) | [![Preview](assets/videos/09-VersunPan-356646.jpg)](assets/videos/09-VersunPan-356646.mp4) | [MP4](assets/videos/09-VersunPan-356646.mp4) |
-| 17 | [@xbh_artist](https://x.com/xbh_artist) | [Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up vibe coding this little XR demo in Unity with Kimi](https://x.com/xbh_artist/status/2135218109476917680) | 569 | 2026-12-22 11:37 | [反推 prompt](prompts/xbh_artist-917680.md) | [![Preview](assets/videos/10-xbh_artist-917680.jpg)](assets/videos/10-xbh_artist-917680.mp4) | [MP4](assets/videos/10-xbh_artist-917680.mp4) |
-| 18 | [@FiniYang](https://x.com/FiniYang) | [《流浪地球 · 领航员号空间站》三大 Worker 模型 3D 同台对比：Kimi K3.2 Flash (high, 30m, $0.32) vs Gemini Helium vs DeepSeek 1214，含 3D 骨架、8 卡轴向拆解、MOSS 特写与点燃木星。](https://x.com/FiniYang/status/2135283494523990297) | 333 | 2026-12-22 15:57 | [反推 prompt](prompts/FiniYang-990297.md) | [![Preview](assets/videos/23-FiniYang-990297.jpg)](assets/videos/23-FiniYang-990297.mp4) | [MP4](assets/videos/23-FiniYang-990297.mp4) |
-| 19 | [@Holy_fox_LLM](https://x.com/Holy_fox_LLM) | [ただただセンスがあるだけで、全く意味がない3Dモーショングラフィック動画を作って。 by Kimi K3.2 Flash](https://x.com/Holy_fox_LLM/status/2135289125213479061) | 164 | 2026-12-22 16:19 | [Prompt](prompts/Holy_fox_LLM-479061.md) | [![Preview](assets/videos/26-Holy_fox_LLM-479061.jpg)](assets/videos/26-Holy_fox_LLM-479061.mp4) | [MP4](assets/videos/26-Holy_fox_LLM-479061.mp4) |
-| 20 | [@luqman_talks](https://x.com/luqman_talks) | [Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower build, from the 1887 foundations to the lit-up tower today. I kept changing things and never had to start over. Crazy!](https://x.com/luqman_talks/status/2135282230813438144) | 120 | 2026-12-22 15:52 | [反推 prompt](prompts/luqman_talks-438144.md) | [![Preview](assets/videos/22-luqman_talks-438144.jpg)](assets/videos/22-luqman_talks-438144.mp4) | [MP4](assets/videos/22-luqman_talks-438144.mp4) |
-| 21 | [@TZhou22483](https://x.com/TZhou22483) | [I asked for a pelican on a bike. Kimi gave it three working gears. Watch its feet at 0:10. I shift up, and it pedals slower at the same 24 km/h. I’m in the Kimi beta, so I tried the same two Three.js prompts with Kimi 3.2 Flash and DeepSeek Flash 1214.](https://x.com/TZhou22483/status/2135278012916797756) | 74 | 2026-12-22 15:35 | [反推 prompt](prompts/TZhou22483-797756.md) | [![Preview](assets/videos/21-TZhou22483-797756.jpg)](assets/videos/21-TZhou22483-797756.mp4) | [MP4](assets/videos/21-TZhou22483-797756.mp4) |
-| 22 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the coral one stays open. The raised L and R stay rea](https://x.com/DAssetBuzz/status/2135235188581953596) | 49 | 2026-12-22 12:45 | [反推 prompt](prompts/DAssetBuzz-953596.md) | [![Preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4) | [MP4](assets/videos/15-DAssetBuzz-953596.mp4) |
-| 23 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at 19.80s and put the run in 7th place. I gave Flash ](https://x.com/DAssetBuzz/status/2135244075813273837) | 48 | 2026-12-22 13:20 | [反推 prompt](prompts/DAssetBuzz-273837.md) | [![Preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4) | [MP4](assets/videos/16-DAssetBuzz-273837.mp4) |
-| 24 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。](https://x.com/bengtatsu/status/2135261869413896578) | 47 | 2026-12-22 14:31 | [反推 prompt](prompts/bengtatsu-896578.md) | [![Preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4) | [MP4](assets/videos/20-bengtatsu-896578.mp4) |
-| 25 | [@minakim_ai](https://x.com/minakim_ai) | [Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日历动画对比（1→12 月雪景、草地、向日葵与秋叶演变，配乐也由 Kimi 生成）。](https://x.com/minakim_ai/status/2135285192474653090) | 39 | 2026-12-22 16:03 | [反推 prompt](prompts/minakim_ai-653090.md) | [![Preview](assets/videos/25-minakim_ai-653090.jpg)](assets/videos/25-minakim_ai-653090.mp4) | [MP4](assets/videos/25-minakim_ai-653090.mp4) |
+| 1 | [@bei351009016](https://x.com/bei351009016) | [解禁了终于可以说了😃，我爱Kimi， 有幸参与了这次Kimi K3.2 flash的内部测试，体验非常棒👍。 这个模型在3D建模方面的能力让我惊喜， 这个鹈鹕模型就是他使用Blender自己建模出来的， 作为一个flash模型它非常的强大。 提示词我会放在评论区。 https:/](https://x.com/bei351009016/status/2135206813180268700) | 12,524 | 2026-12-22 10:52 | [Prompt](prompts/bei351009016-268700.md) | [![Preview](assets/videos/04-bei351009016-268700.jpg)](assets/videos/04-bei351009016-268700.mp4) | [MP4](assets/videos/04-bei351009016-268700.mp4) |
+| 2 | [@bei351009016](https://x.com/bei351009016) | [Kimi K3.2 flash制作， 曾经我第一次看见Fable 5.1制作3D鹈鹕测试时觉得那是神迹， 没想到过了几个月时间，我们国产的flash模型也可以制作出这种效果， 这是由前面制作的鹈鹕3D模型又进行了两轮工作后输出的结果。 https://t.co/J1IZRRA4f](https://x.com/bei351009016/status/2135213533910732972) | 9,520 | 2026-12-22 11:19 | [Prompt](prompts/bei351009016-073972.md) | [![Preview](assets/videos/08-bei351009016-073972.jpg)](assets/videos/08-bei351009016-073972.mp4) | [MP4](assets/videos/08-bei351009016-073972.mp4) |
+| 3 | [@songjun](https://x.com/songjun) | [The model I was testing was Kimi-K3.2 Flash, Moonshot's first Flash model. Below is a Three.js test video comparing it against Astra and Ter](https://x.com/songjun/status/2135197804910063897) | 9,275 | 2026-12-22 10:16 | [反推 prompt](prompts/songjun-063897.md) | [![Preview](assets/videos/01-songjun-063897.jpg)](assets/videos/01-songjun-063897.mp4) | [MP4 1](assets/videos/01-songjun-063897.mp4) · [MP4 2](assets/videos/01-songjun-063897-2.mp4) |
+| 4 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash compared to Astra and Terra. Three.js test of a boxing match. This is Flash model, not Pro. More test videos coming. Also, t](https://x.com/songjun/status/2135198678927454331) | 8,388 | 2026-12-22 10:20 | [反推 prompt](prompts/songjun-454331.md) | [![Preview](assets/videos/02-songjun-454331.jpg)](assets/videos/02-songjun-454331.mp4) | [MP4 1](assets/videos/02-songjun-454331.mp4) · [MP4 2](assets/videos/02-songjun-454331-2.mp4) |
+| 5 | [@studio_yebisu](https://x.com/studio_yebisu) | [Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて殴る」使い方が成立してしまった。 この60秒ワンカットのThree.js映像（画像・3Dモデル・実写素材ゼロ / 約455万ポリゴン）、制作時間は約1時間24分。](https://x.com/studio_yebisu/status/2135232298434126133) | 7,237 | 2026-12-22 12:33 | [反推 prompt](prompts/studio_yebisu-126133.md) | [![Preview](assets/videos/12-studio_yebisu-126133.jpg)](assets/videos/12-studio_yebisu-126133.mp4) | [MP4](assets/videos/12-studio_yebisu-126133.mp4) |
+| 6 | [@xueyu1125](https://x.com/xueyu1125) | [Kimi K3.2 Flash vs DeepSeek 4.1 Flash 1214 相同提示词：云海山巅白龙 3D 动画对比（Kimi K3.2 Flash 用时 1小时29分38秒，97 tok/s）。](https://x.com/xueyu1125/status/2135261270559559915) | 5,602 | 2026-12-22 14:28 | [反推 prompt](prompts/xueyu1125-559915.md) | [![Preview](assets/videos/19-xueyu1125-559915.jpg)](assets/videos/19-xueyu1125-559915.mp4) | [MP4](assets/videos/19-xueyu1125-559915.mp4) |
+| 7 | [@superalesha](https://x.com/superalesha) | [I had early access to Kimi K3.2 Flash and I just blasted it with dozens of prompts in parallel. 42 fully autonomous visual builds in Claude Code: single-file HTML artworks using WebGL2 / Three.js / Canvas2D ($0.72 median per scene, 1-min highlight reel).](https://x.com/superalesha/status/2135257579261399425) | 4,542 | 2026-12-22 14:14 | [反推 prompt](prompts/superalesha-399425.md) | [![Preview](assets/videos/18-superalesha-399425.jpg)](assets/videos/18-superalesha-399425.mp4) | [MP4](assets/videos/18-superalesha-399425.mp4) |
+| 8 | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Kimi K3.2 Flash is insane! It created this 19-second Full HD 60 FPS 3D animated short in just 10 minutes for only $0.19.](https://x.com/Bhavani_00007/status/2135226321097900213) | 3,530 | 2026-12-22 12:10 | [反推 prompt](prompts/Bhavani_00007-900213.md) | [![Preview](assets/videos/17-Bhavani_00007-900213.jpg)](assets/videos/17-Bhavani_00007-900213.mp4) | [MP4](assets/videos/17-Bhavani_00007-900213.mp4) |
+| 9 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash vs Astra/Terra Build a GTA6 web game. honestly great performance for its size. https://t.co/gOCc51mfIt https://t.co/io8u21h8](https://x.com/songjun/status/2135199654379978905) | 2,872 | 2026-12-22 10:24 | [反推 prompt](prompts/songjun-978905.md) | [![Preview](assets/videos/03-songjun-978905.jpg)](assets/videos/03-songjun-978905.mp4) | [MP4 1](assets/videos/03-songjun-978905.mp4) · [MP4 2](assets/videos/03-songjun-978905-2.mp4) |
+| 10 | [@Kmno4Z62942](https://x.com/Kmno4Z62942) | [Kimi K3.2 Flash 这个模型真的太棒了！我感觉比 3.1 Pro 还要好。用它做了三个案例：3A 级 FPS、日式街道和《轻音少女》K-ON! 场景建模。这个模型的速度真的很快，大概有两三百 tokens/秒！ 最喜欢的是《轻音少女》K-ON 的场景建模：把轻音部的茶](https://x.com/Kmno4Z62942/status/2135198160289198099) | 2,661 | 2026-12-22 10:18 | [反推 prompt](prompts/Kmno4Z62942-198099.md) | [![Preview](assets/videos/05-Kmno4Z62942-198099.jpg)](assets/videos/05-Kmno4Z62942-198099.mp4) | [MP4 1](assets/videos/05-Kmno4Z62942-198099.mp4) · [MP4 2](assets/videos/05-Kmno4Z62942-198099-2.mp4) · [MP4 3](assets/videos/05-Kmno4Z62942-198099-3.mp4) |
+| 11 | [@dragono64v](https://x.com/dragono64v) | [Kimi-K3.2-Flash 雨夜便利店实测效果展示： 效果很不错，真的挺有自己的一套风格的，一段提示词一次生成 用时：21min37s 思考挡位：High](https://x.com/dragono64v/status/2135246930393628714) | 1,737 | 2026-12-22 13:31 | [反推 prompt](prompts/dragono64v-628714.md) | [![Preview](assets/videos/14-dragono64v-628714.jpg)](assets/videos/14-dragono64v-628714.mp4) | [MP4](assets/videos/14-dragono64v-628714.mp4) |
+| 12 | [@KilianW146391](https://x.com/KilianW146391) | [Game of Thrones Opening Title Sequence generated in one-shot by Kimi K3.2 Flash. Everything made in three.js with no external assets at all.](https://x.com/KilianW146391/status/2135209505143378213) | 1,394 | 2026-12-22 11:03 | [Prompt](prompts/KilianW146391-378213.md) | [![Preview](assets/videos/06-KilianW146391-378213.jpg)](assets/videos/06-KilianW146391-378213.mp4) | [MP4](assets/videos/06-KilianW146391-378213.mp4) |
+| 13 | [@SPAC89](https://x.com/SPAC89) | [Kimi K3.2 Flash first impressions, I made this on the $19 Plus plan and based on my token usage the entire thing would've cost me around $0.](https://x.com/SPAC89/status/2135225349424214361) | 1,018 | 2026-12-22 12:06 | [反推 prompt](prompts/SPAC89-853625.md) | [![Preview](assets/videos/11-SPAC89-853625.jpg)](assets/videos/11-SPAC89-853625.mp4) | [MP4](assets/videos/11-SPAC89-853625.mp4) |
+| 14 | [@hungryturbo](https://x.com/hungryturbo) | [用刚上线的 Kimi K3.2 Flash 跑了个 3D 鹈鹕骑自行车，出来的画面真给我看呆了。 Kimi 其实一直是我心里，审美断档第一的模型。 真想不到，如今，一个轻量 Flash 模型也能有这种顶级审美了。 不多说了，大家直接看细节，这波你们给打几分？](https://x.com/hungryturbo/status/2135207936641409085) | 933 | 2026-12-22 10:56 | [反推 prompt](prompts/hungryturbo-409085.md) | [![Preview](assets/videos/07-hungryturbo-409085.jpg)](assets/videos/07-hungryturbo-409085.mp4) | [MP4](assets/videos/07-hungryturbo-409085.mp4) |
+| 15 | [@dragono64v](https://x.com/dragono64v) | [Kimi-K3.2-Flash小鸭子测试效果展示： 效果真的不错，有自己独特的一套艺术风格，一段提示词直出一次生成，速度也挺快的。总体来说体验不错！ 用时：13 min50s 思考挡位：High](https://x.com/dragono64v/status/2135239772163686691) | 919 | 2026-12-22 13:03 | [反推 prompt](prompts/dragono64v-686691.md) | [![Preview](assets/videos/13-dragono64v-686691.jpg)](assets/videos/13-dragono64v-686691.mp4) | [MP4](assets/videos/13-dragono64v-686691.mp4) |
+| 16 | [@VersunPan](https://x.com/VersunPan) | [有幸参与了 K3.2 Flash 的内测，体感很不错，100 万 tokens 上下文，原生支持图片和视频输入，而且适配了国产芯片 长程任务十几个小时没断过，感觉和 gemini helium 有的拼 跑了个鹈鹕骑自行车，效果挺好 日常可以作为 DeepSeek 的替代品，内测期](https://x.com/VersunPan/status/2135215255538356646) | 687 | 2026-12-22 11:26 | [反推 prompt](prompts/VersunPan-356646.md) | [![Preview](assets/videos/09-VersunPan-356646.jpg)](assets/videos/09-VersunPan-356646.mp4) | [MP4](assets/videos/09-VersunPan-356646.mp4) |
+| 17 | [@xbh_artist](https://x.com/xbh_artist) | [Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up vibe coding this little XR demo in Unity with Kimi](https://x.com/xbh_artist/status/2135218109476917680) | 592 | 2026-12-22 11:37 | [反推 prompt](prompts/xbh_artist-917680.md) | [![Preview](assets/videos/10-xbh_artist-917680.jpg)](assets/videos/10-xbh_artist-917680.mp4) | [MP4](assets/videos/10-xbh_artist-917680.mp4) |
+| 18 | [@FiniYang](https://x.com/FiniYang) | [《流浪地球 · 领航员号空间站》三大 Worker 模型 3D 同台对比：Kimi K3.2 Flash (high, 30m, $0.32) vs Gemini Helium vs DeepSeek 1214，含 3D 骨架、8 卡轴向拆解、MOSS 特写与点燃木星。](https://x.com/FiniYang/status/2135283494523990297) | 569 | 2026-12-22 15:57 | [反推 prompt](prompts/FiniYang-990297.md) | [![Preview](assets/videos/23-FiniYang-990297.jpg)](assets/videos/23-FiniYang-990297.mp4) | [MP4](assets/videos/23-FiniYang-990297.mp4) |
+| 19 | [@luqman_talks](https://x.com/luqman_talks) | [Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower build, from the 1887 foundations to the lit-up tower today. I kept changing things and never had to start over. Crazy!](https://x.com/luqman_talks/status/2135282230813438144) | 416 | 2026-12-22 15:52 | [反推 prompt](prompts/luqman_talks-438144.md) | [![Preview](assets/videos/22-luqman_talks-438144.jpg)](assets/videos/22-luqman_talks-438144.mp4) | [MP4](assets/videos/22-luqman_talks-438144.mp4) |
+| 20 | [@Holy_fox_LLM](https://x.com/Holy_fox_LLM) | [ただただセンスがあるだけで、全く意味がない3Dモーショングラフィック動画を作って。 by Kimi K3.2 Flash](https://x.com/Holy_fox_LLM/status/2135289125213479061) | 379 | 2026-12-22 16:19 | [Prompt](prompts/Holy_fox_LLM-479061.md) | [![Preview](assets/videos/26-Holy_fox_LLM-479061.jpg)](assets/videos/26-Holy_fox_LLM-479061.mp4) | [MP4](assets/videos/26-Holy_fox_LLM-479061.mp4) |
+| 21 | [@lxfater](https://x.com/lxfater) | [Kimi K3.2 Flash vs DeepSeek V4.1 Flash 同题 3D 鹈鹕骑车左右对比：Kimi 一侧（14 分钟）有海边房子、椰树、变速器和辐条，DeepSeek 一侧（29 分钟）转看内陆基本是空的。](https://x.com/lxfater/status/2135297025000587689) | 219 | 2026-12-22 16:50 | [反推 prompt](prompts/lxfater-587689.md) | [![Preview](assets/videos/27-lxfater-587689.jpg)](assets/videos/27-lxfater-587689.mp4) | [MP4](assets/videos/27-lxfater-587689.mp4) |
+| 22 | [@TZhou22483](https://x.com/TZhou22483) | [I asked for a pelican on a bike. Kimi gave it three working gears. Watch its feet at 0:10. I shift up, and it pedals slower at the same 24 km/h. I’m in the Kimi beta, so I tried the same two Three.js prompts with Kimi 3.2 Flash and DeepSeek Flash 1214.](https://x.com/TZhou22483/status/2135278012916797756) | 91 | 2026-12-22 15:35 | [反推 prompt](prompts/TZhou22483-797756.md) | [![Preview](assets/videos/21-TZhou22483-797756.jpg)](assets/videos/21-TZhou22483-797756.mp4) | [MP4](assets/videos/21-TZhou22483-797756.mp4) |
+| 23 | [@minakim_ai](https://x.com/minakim_ai) | [Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日历动画对比（1→12 月雪景、草地、向日葵与秋叶演变，配乐也由 Kimi 生成）。](https://x.com/minakim_ai/status/2135285192474653090) | 79 | 2026-12-22 16:03 | [反推 prompt](prompts/minakim_ai-653090.md) | [![Preview](assets/videos/25-minakim_ai-653090.jpg)](assets/videos/25-minakim_ai-653090.mp4) | [MP4](assets/videos/25-minakim_ai-653090.mp4) |
+| 24 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at 19.80s and put the run in 7th place. I gave Flash ](https://x.com/DAssetBuzz/status/2135244075813273837) | 51 | 2026-12-22 13:20 | [反推 prompt](prompts/DAssetBuzz-273837.md) | [![Preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4) | [MP4](assets/videos/16-DAssetBuzz-273837.mp4) |
+| 25 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the coral one stays open. The raised L and R stay rea](https://x.com/DAssetBuzz/status/2135235188581953596) | 50 | 2026-12-22 12:45 | [反推 prompt](prompts/DAssetBuzz-953596.md) | [![Preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4) | [MP4](assets/videos/15-DAssetBuzz-953596.mp4) |
 
 ## More cases
 
 | # | Author | Case | Views | Posted (北京时间) | Prompt | Preview | Video |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
-| 26 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/雪夜围炉光影切换。](https://x.com/bengtatsu/status/2135284137422700968) | 35 | 2026-12-22 15:59 | [反推 prompt](prompts/bengtatsu-700968.md) | [![Preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4) | [MP4](assets/videos/24-bengtatsu-700968.mp4) |
+| 26 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。](https://x.com/bengtatsu/status/2135261869413896578) | 50 | 2026-12-22 14:31 | [反推 prompt](prompts/bengtatsu-896578.md) | [![Preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4) | [MP4](assets/videos/20-bengtatsu-896578.mp4) |
+| 27 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/雪夜围炉光影切换。](https://x.com/bengtatsu/status/2135284137422700968) | 48 | 2026-12-22 15:59 | [反推 prompt](prompts/bengtatsu-700968.md) | [![Preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4) | [MP4](assets/videos/24-bengtatsu-700968.mp4) |
 
 ## Videos
 
@@ -99,21 +100,21 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/12-studio_yebisu-126133.mp4](assets/videos/12-studio_yebisu-126133.mp4)
 
-### 6. @superalesha
-
-[Original post](https://x.com/superalesha/status/2135257579261399425) · [反推 prompt](prompts/superalesha-399425.md)
-
-[![Video preview](assets/videos/18-superalesha-399425.jpg)](assets/videos/18-superalesha-399425.mp4)
-
-[Video file: assets/videos/18-superalesha-399425.mp4](assets/videos/18-superalesha-399425.mp4)
-
-### 7. @xueyu1125
+### 6. @xueyu1125
 
 [Original post](https://x.com/xueyu1125/status/2135261270559559915) · [反推 prompt](prompts/xueyu1125-559915.md)
 
 [![Video preview](assets/videos/19-xueyu1125-559915.jpg)](assets/videos/19-xueyu1125-559915.mp4)
 
 [Video file: assets/videos/19-xueyu1125-559915.mp4](assets/videos/19-xueyu1125-559915.mp4)
+
+### 7. @superalesha
+
+[Original post](https://x.com/superalesha/status/2135257579261399425) · [反推 prompt](prompts/superalesha-399425.md)
+
+[![Video preview](assets/videos/18-superalesha-399425.jpg)](assets/videos/18-superalesha-399425.mp4)
+
+[Video file: assets/videos/18-superalesha-399425.mp4](assets/videos/18-superalesha-399425.mp4)
 
 ### 8. @Bhavani_00007
 
@@ -215,15 +216,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/23-FiniYang-990297.mp4](assets/videos/23-FiniYang-990297.mp4)
 
-### 19. @Holy_fox_LLM
-
-[Original post](https://x.com/Holy_fox_LLM/status/2135289125213479061) · [Prompt](prompts/Holy_fox_LLM-479061.md)
-
-[![Video preview](assets/videos/26-Holy_fox_LLM-479061.jpg)](assets/videos/26-Holy_fox_LLM-479061.mp4)
-
-[Video file: assets/videos/26-Holy_fox_LLM-479061.mp4](assets/videos/26-Holy_fox_LLM-479061.mp4)
-
-### 20. @luqman_talks
+### 19. @luqman_talks
 
 [Original post](https://x.com/luqman_talks/status/2135282230813438144) · [反推 prompt](prompts/luqman_talks-438144.md)
 
@@ -231,7 +224,23 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/22-luqman_talks-438144.mp4](assets/videos/22-luqman_talks-438144.mp4)
 
-### 21. @TZhou22483
+### 20. @Holy_fox_LLM
+
+[Original post](https://x.com/Holy_fox_LLM/status/2135289125213479061) · [Prompt](prompts/Holy_fox_LLM-479061.md)
+
+[![Video preview](assets/videos/26-Holy_fox_LLM-479061.jpg)](assets/videos/26-Holy_fox_LLM-479061.mp4)
+
+[Video file: assets/videos/26-Holy_fox_LLM-479061.mp4](assets/videos/26-Holy_fox_LLM-479061.mp4)
+
+### 21. @lxfater
+
+[Original post](https://x.com/lxfater/status/2135297025000587689) · [反推 prompt](prompts/lxfater-587689.md)
+
+[![Video preview](assets/videos/27-lxfater-587689.jpg)](assets/videos/27-lxfater-587689.mp4)
+
+[Video file: assets/videos/27-lxfater-587689.mp4](assets/videos/27-lxfater-587689.mp4)
+
+### 22. @TZhou22483
 
 [Original post](https://x.com/TZhou22483/status/2135278012916797756) · [反推 prompt](prompts/TZhou22483-797756.md)
 
@@ -239,31 +248,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/21-TZhou22483-797756.mp4](assets/videos/21-TZhou22483-797756.mp4)
 
-### 22. @DAssetBuzz
-
-[Original post](https://x.com/DAssetBuzz/status/2135235188581953596) · [反推 prompt](prompts/DAssetBuzz-953596.md)
-
-[![Video preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4)
-
-[Video file: assets/videos/15-DAssetBuzz-953596.mp4](assets/videos/15-DAssetBuzz-953596.mp4)
-
-### 23. @DAssetBuzz
-
-[Original post](https://x.com/DAssetBuzz/status/2135244075813273837) · [反推 prompt](prompts/DAssetBuzz-273837.md)
-
-[![Video preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4)
-
-[Video file: assets/videos/16-DAssetBuzz-273837.mp4](assets/videos/16-DAssetBuzz-273837.mp4)
-
-### 24. @bengtatsu
-
-[Original post](https://x.com/bengtatsu/status/2135261869413896578) · [反推 prompt](prompts/bengtatsu-896578.md)
-
-[![Video preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4)
-
-[Video file: assets/videos/20-bengtatsu-896578.mp4](assets/videos/20-bengtatsu-896578.mp4)
-
-### 25. @minakim_ai
+### 23. @minakim_ai
 
 [Original post](https://x.com/minakim_ai/status/2135285192474653090) · [反推 prompt](prompts/minakim_ai-653090.md)
 
@@ -271,7 +256,31 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/25-minakim_ai-653090.mp4](assets/videos/25-minakim_ai-653090.mp4)
 
+### 24. @DAssetBuzz
+
+[Original post](https://x.com/DAssetBuzz/status/2135244075813273837) · [反推 prompt](prompts/DAssetBuzz-273837.md)
+
+[![Video preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4)
+
+[Video file: assets/videos/16-DAssetBuzz-273837.mp4](assets/videos/16-DAssetBuzz-273837.mp4)
+
+### 25. @DAssetBuzz
+
+[Original post](https://x.com/DAssetBuzz/status/2135235188581953596) · [反推 prompt](prompts/DAssetBuzz-953596.md)
+
+[![Video preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4)
+
+[Video file: assets/videos/15-DAssetBuzz-953596.mp4](assets/videos/15-DAssetBuzz-953596.mp4)
+
 ### 26. @bengtatsu
+
+[Original post](https://x.com/bengtatsu/status/2135261869413896578) · [反推 prompt](prompts/bengtatsu-896578.md)
+
+[![Video preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4)
+
+[Video file: assets/videos/20-bengtatsu-896578.mp4](assets/videos/20-bengtatsu-896578.mp4)
+
+### 27. @bengtatsu
 
 [Original post](https://x.com/bengtatsu/status/2135284137422700968) · [反推 prompt](prompts/bengtatsu-700968.md)
 
@@ -307,21 +316,21 @@ Kimi K3.2 Flash、Wokerにめっちゃいいわ！ 安すぎて「40体並べて
 
 [![Video preview](assets/videos/12-studio_yebisu-126133.jpg)](assets/videos/12-studio_yebisu-126133.mp4)
 
-### 4. [@superalesha](https://x.com/superalesha/status/2135257579261399425)
-
-I had early access to Kimi K3.2 Flash and I just blasted it with dozens of prompts in para…
-
-提示词：[反推 prompt](prompts/superalesha-399425.md)
-
-[![Video preview](assets/videos/18-superalesha-399425.jpg)](assets/videos/18-superalesha-399425.mp4)
-
-### 5. [@xueyu1125](https://x.com/xueyu1125/status/2135261270559559915)
+### 4. [@xueyu1125](https://x.com/xueyu1125/status/2135261270559559915)
 
 Kimi K3.2 Flash vs DeepSeek 4.1 Flash 1214 相同提示词：云海山巅白龙 3D 动画对比（Kimi K3.2 Flash 用时 1小时29分3…
 
 提示词：[反推 prompt](prompts/xueyu1125-559915.md)
 
 [![Video preview](assets/videos/19-xueyu1125-559915.jpg)](assets/videos/19-xueyu1125-559915.mp4)
+
+### 5. [@superalesha](https://x.com/superalesha/status/2135257579261399425)
+
+I had early access to Kimi K3.2 Flash and I just blasted it with dozens of prompts in para…
+
+提示词：[反推 prompt](prompts/superalesha-399425.md)
+
+[![Video preview](assets/videos/18-superalesha-399425.jpg)](assets/videos/18-superalesha-399425.mp4)
 
 ### 6. [@Bhavani_00007](https://x.com/Bhavani_00007/status/2135226321097900213)
 
@@ -389,7 +398,7 @@ Kimi-K3.2-Flash小鸭子测试效果展示： 效果真的不错，有自己独�
 
 ### 14. [@xbh_artist](https://x.com/xbh_artist/status/2135218109476917680)
 
-Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up…
+Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up …
 
 提示词：[反推 prompt](prompts/xbh_artist-917680.md)
 
@@ -405,13 +414,21 @@ Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad t
 
 ### 16. [@luqman_talks](https://x.com/luqman_talks/status/2135282230813438144)
 
-Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower build, from …
+Kimi K3.2 Flash is insane! 🗼 It wrote the Blender code for this Eiffel Tower build, from t…
 
 提示词：[反推 prompt](prompts/luqman_talks-438144.md)
 
 [![Video preview](assets/videos/22-luqman_talks-438144.jpg)](assets/videos/22-luqman_talks-438144.mp4)
 
-### 17. [@TZhou22483](https://x.com/TZhou22483/status/2135278012916797756)
+### 17. [@lxfater](https://x.com/lxfater/status/2135297025000587689)
+
+Kimi K3.2 Flash vs DeepSeek V4.1 Flash 同题 3D 鹈鹕骑车左右对比：Kimi 一侧（14 分钟）有海边房子、椰树、变速器和辐条，DeepSe…
+
+提示词：[反推 prompt](prompts/lxfater-587689.md)
+
+[![Video preview](assets/videos/27-lxfater-587689.jpg)](assets/videos/27-lxfater-587689.mp4)
+
+### 18. [@TZhou22483](https://x.com/TZhou22483/status/2135278012916797756)
 
 I asked for a pelican on a bike. Kimi gave it three working gears. Watch its feet at 0:10.…
 
@@ -419,31 +436,7 @@ I asked for a pelican on a bike. Kimi gave it three working gears. Watch its fee
 
 [![Video preview](assets/videos/21-TZhou22483-797756.jpg)](assets/videos/21-TZhou22483-797756.mp4)
 
-### 18. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135235188581953596)
-
-Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the…
-
-提示词：[反推 prompt](prompts/DAssetBuzz-953596.md)
-
-[![Video preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4)
-
-### 19. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135244075813273837)
-
-Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at …
-
-提示词：[反推 prompt](prompts/DAssetBuzz-273837.md)
-
-[![Video preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4)
-
-### 20. [@bengtatsu](https://x.com/bengtatsu/status/2135261869413896578)
-
-Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。
-
-提示词：[反推 prompt](prompts/bengtatsu-896578.md)
-
-[![Video preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4)
-
-### 21. [@minakim_ai](https://x.com/minakim_ai/status/2135285192474653090)
+### 19. [@minakim_ai](https://x.com/minakim_ai/status/2135285192474653090)
 
 Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日历动画对比（1→12 月雪景、草地、向日葵与秋叶演变，配乐也由…
 
@@ -451,7 +444,31 @@ Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日�
 
 [![Video preview](assets/videos/25-minakim_ai-653090.jpg)](assets/videos/25-minakim_ai-653090.mp4)
 
-### 22. [@bengtatsu](https://x.com/bengtatsu/status/2135284137422700968)
+### 20. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135244075813273837)
+
+Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at …
+
+提示词：[反推 prompt](prompts/DAssetBuzz-273837.md)
+
+[![Video preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4)
+
+### 21. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135235188581953596)
+
+Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the…
+
+提示词：[反推 prompt](prompts/DAssetBuzz-953596.md)
+
+[![Video preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4)
+
+### 22. [@bengtatsu](https://x.com/bengtatsu/status/2135261869413896578)
+
+Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。
+
+提示词：[反推 prompt](prompts/bengtatsu-896578.md)
+
+[![Video preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4)
+
+### 23. [@bengtatsu](https://x.com/bengtatsu/status/2135284137422700968)
 
 Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/…
 
