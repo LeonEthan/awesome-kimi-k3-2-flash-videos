@@ -862,6 +862,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "N1njaCodex-772428",
+    "author": "N1njaCodex",
+    "author_url": "https://x.com/N1njaCodex",
+    "author_followers": 2091,
+    "post_url": "https://x.com/N1njaCodex/status/2135418435823976787",
+    "one_liner": "N1njaCodex 让 Kimi K3.2 Flash 做的浏览器体素世界《Crown Tide》：横放的玻璃瓶里有城堡、帆船、木屋村和风车，夜里下雨放烟花，水下有水母、鱼和珊瑚。用时 19 分钟，花费 $0.79。",
+    "created_at_utc": "2026-12-22T16:53:23.000Z",
+    "created_at_beijing": "2026-12-23 00:53",
+    "impressions": 70,
+    "likes": 9,
+    "reposts": 7,
+    "bookmarks": 9,
+    "replies": 9,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135418345654484993/img/8KQi1cC8KSZAo4Pk.jpg",
+    "prompt": "Create an interactive voxel world inside a horizontal glass bottle, running in the browser.\n\nBuild a nighttime fantasy scene called Crown Tide: a stone castle on a cliff, a timber village with warm lit windows, a windmill, autumn trees, and a sailing ship with red-and-gold sails on dynamic water. Add rain, fireworks in the sky, glowing jellyfish, fish, and colorful coral under the water.\n\nShow the bottle against a dark starry background. Move the camera from a wide view of the whole bottle into closer shots of the ship, castle, village, and underwater life. Include small scene controls, and keep the voxel style detailed and lively.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/N1njaCodex-772428.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/40-N1njaCodex-772428.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "DAssetBuzz-273837",
     "author": "DAssetBuzz",
     "author_url": "https://x.com/DAssetBuzz",
