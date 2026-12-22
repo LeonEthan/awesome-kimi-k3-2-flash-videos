@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **37 video cases** in [data/videos.json](data/videos.json) (sorted by views): 8 with the creator's published prompt, 29 with a prompt inferred from the video frames
-- **37** prompt files in [prompts/](prompts/): **8** published by the creators (**0** of them marked as partial prompts) and **29** inferred
+- **38 video cases** in [data/videos.json](data/videos.json) (sorted by views): 9 with the creator's published prompt, 29 with a prompt inferred from the video frames
+- **38** prompt files in [prompts/](prompts/): **9** published by the creators (**0** of them marked as partial prompts) and **29** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
@@ -57,6 +57,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 35 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/雪夜围炉光影切换。](https://x.com/bengtatsu/status/2135284137422700968) | 60 | 2026-12-22 15:59 | [反推 prompt](prompts/bengtatsu-700968.md) | [![Preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4) | [MP4](assets/videos/24-bengtatsu-700968.mp4) |
 | 36 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。](https://x.com/bengtatsu/status/2135261869413896578) | 56 | 2026-12-22 14:31 | [反推 prompt](prompts/bengtatsu-896578.md) | [![Preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4) | [MP4](assets/videos/20-bengtatsu-896578.mp4) |
 | 37 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ T14.](https://x.com/DAssetBuzz/status/2135373341305241793) | 11 | 2026-12-22 21:54 | [反推 prompt](prompts/DAssetBuzz-241793.md) | [![Preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4) | [MP4](assets/videos/37-DAssetBuzz-241793.mp4) |
+| 38 | [春日野lumine](https://space.bilibili.com/76858879) | [Bilibili 作者春日野lumine 用 Kimi K3.2 Flash 制作的约 48 秒三渲二微缩场景《特大暴雨里的小渔港》：单文件 Three.js，暴雨、色块化海浪、红白灯塔光束，以及驾驶舱、候船室和渔协仓库的室内细节。](https://www.bilibili.com/video/BV1qKUyzoE9c) | 9 | 2026-12-22 23:33 | [Prompt](prompts/lumine-zoE9c.md) | [![Preview](assets/videos/38-lumine-zoE9c.jpg)](assets/videos/38-lumine-zoE9c.mp4) | [MP4](assets/videos/38-lumine-zoE9c.mp4) |
 
 ## Videos
 
@@ -377,6 +378,14 @@ Click any preview image or MP4 link below to open or download the video.
 [![Video preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4)
 
 [Video file: assets/videos/37-DAssetBuzz-241793.mp4](assets/videos/37-DAssetBuzz-241793.mp4)
+
+### 38. 春日野lumine
+
+[Original post](https://www.bilibili.com/video/BV1qKUyzoE9c) · [Prompt](prompts/lumine-zoE9c.md)
+
+[![Video preview](assets/videos/38-lumine-zoE9c.jpg)](assets/videos/38-lumine-zoE9c.mp4)
+
+[Video file: assets/videos/38-lumine-zoE9c.mp4](assets/videos/38-lumine-zoE9c.mp4)
 
 ## Cases with reverse-engineered prompts (反推 prompt)
 
