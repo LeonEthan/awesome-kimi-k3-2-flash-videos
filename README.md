@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **38 video cases** in [data/videos.json](data/videos.json) (sorted by views): 9 with the creator's published prompt, 29 with a prompt inferred from the video frames
-- **38** prompt files in [prompts/](prompts/): **9** published by the creators (**0** of them marked as partial prompts) and **29** inferred
+- **39 video cases** in [data/videos.json](data/videos.json) (sorted by views): 9 with the creator's published prompt, 30 with a prompt inferred from the video frames
+- **39** prompt files in [prompts/](prompts/): **9** published by the creators (**0** of them marked as partial prompts) and **30** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
@@ -48,16 +48,17 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 26 | [@VersunPan](https://x.com/VersunPan) | [有幸参与了 K3.2 Flash 的内测，体感很不错，100 万 tokens 上下文，原生支持图片和视频输入，而且适配了国产芯片 长程任务十几个小时没断过，感觉和 gemini helium 有的拼 跑了个鹈鹕骑自行车，效果挺好 日常可以作为 DeepSeek 的替代品，内测期](https://x.com/VersunPan/status/2135215255538356646) | 746 | 2026-12-22 11:26 | [反推 prompt](prompts/VersunPan-356646.md) | [![Preview](assets/videos/09-VersunPan-356646.jpg)](assets/videos/09-VersunPan-356646.mp4) | [MP4](assets/videos/09-VersunPan-356646.mp4) |
 | 27 | [@xbh_artist](https://x.com/xbh_artist) | [Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up vibe coding this little XR demo in Unity with Kimi](https://x.com/xbh_artist/status/2135218109476917680) | 690 | 2026-12-22 11:37 | [反推 prompt](prompts/xbh_artist-917680.md) | [![Preview](assets/videos/10-xbh_artist-917680.jpg)](assets/videos/10-xbh_artist-917680.mp4) | [MP4](assets/videos/10-xbh_artist-917680.mp4) |
 | 28 | [@N1njaCodex](https://x.com/N1njaCodex) | [Kimi K3.2 Flash 耗时 18 分钟、花费 $0.87 生成的浏览器 3D 像素风飞行模拟器，支持第三人称追尾、带真实仪表盘与 HUD 的第一人称驾驶舱及俯视战术地图视角。](https://x.com/N1njaCodex/status/2135326654616809936) | 374 | 2026-12-22 18:48 | [Prompt](prompts/N1njaCodex-809936.md) | [![Preview](assets/videos/35-N1njaCodex-809936.jpg)](assets/videos/35-N1njaCodex-809936.mp4) | [MP4](assets/videos/35-N1njaCodex-809936.mp4) |
-| 29 | [@minakim_ai](https://x.com/minakim_ai) | [Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日历动画对比（1→12 月雪景、草地、向日葵与秋叶演变，配乐也由 Kimi 生成）。](https://x.com/minakim_ai/status/2135285192474653090) | 275 | 2026-12-22 16:03 | [反推 prompt](prompts/minakim_ai-653090.md) | [![Preview](assets/videos/25-minakim_ai-653090.jpg)](assets/videos/25-minakim_ai-653090.mp4) | [MP4](assets/videos/25-minakim_ai-653090.mp4) |
-| 30 | [曙曙曙曙光P](https://space.bilibili.com/170580639) | [Bilibili 作者曙曙曙曙光P 用 Kimi K3.2 Flash 制作的约 3 分 32 秒代码渲染歌词 MV《world.execute(me);》：Three.js/WebGL2 与自定义着色器逐帧渲染，以月光蓝的 3D 数学装置、轨道线框、几何球体与红色故障终端画面演绎 Mili 的歌曲，跟随 130 BPM 卡点。](https://www.bilibili.com/video/BV1GgUkzjE6n) | 194 | 2026-12-22 19:55 | [反推 prompt](prompts/shuguangP-zjE6n.md) | [![Preview](assets/videos/36-shuguangP-zjE6n.jpg)](assets/videos/36-shuguangP-zjE6n.mp4) | [MP4](assets/videos/36-shuguangP-zjE6n.mp4) |
-| 31 | [@TZhou22483](https://x.com/TZhou22483) | [I asked for a pelican on a bike. Kimi gave it three working gears. Watch its feet at 0:10. I shift up, and it pedals slower at the same 24 km/h. I’m in the Kimi beta, so I tried the same two Three.js prompts with Kimi 3.2 Flash and DeepSeek Flash 1214.](https://x.com/TZhou22483/status/2135278012916797756) | 155 | 2026-12-22 15:35 | [反推 prompt](prompts/TZhou22483-797756.md) | [![Preview](assets/videos/21-TZhou22483-797756.jpg)](assets/videos/21-TZhou22483-797756.mp4) | [MP4](assets/videos/21-TZhou22483-797756.mp4) |
-| 32 | [@GuanZaoAI](https://x.com/GuanZaoAI) | [Kimi k3.2-flash 深圳后海夜色 3D 场景：春笋大厦亮灯，周围楼群灯光闪烁，水面波纹与倒影自然，可切换海湾全景、春笋特写与湾区桥影。](https://x.com/GuanZaoAI/status/2135299786173743481) | 136 | 2026-12-22 17:01 | [反推 prompt](prompts/GuanZaoAI-743481.md) | [![Preview](assets/videos/28-GuanZaoAI-743481.jpg)](assets/videos/28-GuanZaoAI-743481.mp4) | [MP4](assets/videos/28-GuanZaoAI-743481.mp4) |
-| 33 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at 19.80s and put the run in 7th place. I gave Flash](https://x.com/DAssetBuzz/status/2135244075813273837) | 64 | 2026-12-22 13:20 | [反推 prompt](prompts/DAssetBuzz-273837.md) | [![Preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4) | [MP4](assets/videos/16-DAssetBuzz-273837.mp4) |
-| 34 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the coral one stays open. The raised L and R stay rea](https://x.com/DAssetBuzz/status/2135235188581953596) | 61 | 2026-12-22 12:45 | [反推 prompt](prompts/DAssetBuzz-953596.md) | [![Preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4) | [MP4](assets/videos/15-DAssetBuzz-953596.mp4) |
-| 35 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/雪夜围炉光影切换。](https://x.com/bengtatsu/status/2135284137422700968) | 60 | 2026-12-22 15:59 | [反推 prompt](prompts/bengtatsu-700968.md) | [![Preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4) | [MP4](assets/videos/24-bengtatsu-700968.mp4) |
-| 36 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。](https://x.com/bengtatsu/status/2135261869413896578) | 56 | 2026-12-22 14:31 | [反推 prompt](prompts/bengtatsu-896578.md) | [![Preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4) | [MP4](assets/videos/20-bengtatsu-896578.mp4) |
-| 37 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ T14.](https://x.com/DAssetBuzz/status/2135373341305241793) | 11 | 2026-12-22 21:54 | [反推 prompt](prompts/DAssetBuzz-241793.md) | [![Preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4) | [MP4](assets/videos/37-DAssetBuzz-241793.mp4) |
-| 38 | [春日野lumine](https://space.bilibili.com/76858879) | [Bilibili 作者春日野lumine 用 Kimi K3.2 Flash 制作的约 48 秒三渲二微缩场景《特大暴雨里的小渔港》：单文件 Three.js，暴雨、色块化海浪、红白灯塔光束，以及驾驶舱、候船室和渔协仓库的室内细节。](https://www.bilibili.com/video/BV1qKUyzoE9c) | 9 | 2026-12-22 23:33 | [Prompt](prompts/lumine-zoE9c.md) | [![Preview](assets/videos/38-lumine-zoE9c.jpg)](assets/videos/38-lumine-zoE9c.mp4) | [MP4](assets/videos/38-lumine-zoE9c.mp4) |
+| 29 | [@Bhavani_00007](https://x.com/Bhavani_00007) | [Kimi K3.2 Flash vs GPT-6.3 Astra 上下分屏对比：京都哲学之道樱花步道的 3D 场景，石板路、运河、町家和飘落的花瓣。Kimi 用时 25 分钟、花费 $0.76，Astra 约 35 分钟、花费 $4.98；上半为 Kimi K3.2 Flash。](https://x.com/Bhavani_00007/status/2135409145214095607) | 341 | 2026-12-23 00:16 | [反推 prompt](prompts/Bhavani_00007-095607.md) | [![Preview](assets/videos/39-Bhavani_00007-095607.jpg)](assets/videos/39-Bhavani_00007-095607.mp4) | [MP4](assets/videos/39-Bhavani_00007-095607.mp4) |
+| 30 | [@minakim_ai](https://x.com/minakim_ai) | [Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日历动画对比（1→12 月雪景、草地、向日葵与秋叶演变，配乐也由 Kimi 生成）。](https://x.com/minakim_ai/status/2135285192474653090) | 275 | 2026-12-22 16:03 | [反推 prompt](prompts/minakim_ai-653090.md) | [![Preview](assets/videos/25-minakim_ai-653090.jpg)](assets/videos/25-minakim_ai-653090.mp4) | [MP4](assets/videos/25-minakim_ai-653090.mp4) |
+| 31 | [曙曙曙曙光P](https://space.bilibili.com/170580639) | [Bilibili 作者曙曙曙曙光P 用 Kimi K3.2 Flash 制作的约 3 分 32 秒代码渲染歌词 MV《world.execute(me);》：Three.js/WebGL2 与自定义着色器逐帧渲染，以月光蓝的 3D 数学装置、轨道线框、几何球体与红色故障终端画面演绎 Mili 的歌曲，跟随 130 BPM 卡点。](https://www.bilibili.com/video/BV1GgUkzjE6n) | 194 | 2026-12-22 19:55 | [反推 prompt](prompts/shuguangP-zjE6n.md) | [![Preview](assets/videos/36-shuguangP-zjE6n.jpg)](assets/videos/36-shuguangP-zjE6n.mp4) | [MP4](assets/videos/36-shuguangP-zjE6n.mp4) |
+| 32 | [@TZhou22483](https://x.com/TZhou22483) | [I asked for a pelican on a bike. Kimi gave it three working gears. Watch its feet at 0:10. I shift up, and it pedals slower at the same 24 km/h. I’m in the Kimi beta, so I tried the same two Three.js prompts with Kimi 3.2 Flash and DeepSeek Flash 1214.](https://x.com/TZhou22483/status/2135278012916797756) | 155 | 2026-12-22 15:35 | [反推 prompt](prompts/TZhou22483-797756.md) | [![Preview](assets/videos/21-TZhou22483-797756.jpg)](assets/videos/21-TZhou22483-797756.mp4) | [MP4](assets/videos/21-TZhou22483-797756.mp4) |
+| 33 | [@GuanZaoAI](https://x.com/GuanZaoAI) | [Kimi k3.2-flash 深圳后海夜色 3D 场景：春笋大厦亮灯，周围楼群灯光闪烁，水面波纹与倒影自然，可切换海湾全景、春笋特写与湾区桥影。](https://x.com/GuanZaoAI/status/2135299786173743481) | 136 | 2026-12-22 17:01 | [反推 prompt](prompts/GuanZaoAI-743481.md) | [![Preview](assets/videos/28-GuanZaoAI-743481.jpg)](assets/videos/28-GuanZaoAI-743481.mp4) | [MP4](assets/videos/28-GuanZaoAI-743481.mp4) |
+| 34 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at 19.80s and put the run in 7th place. I gave Flash](https://x.com/DAssetBuzz/status/2135244075813273837) | 64 | 2026-12-22 13:20 | [反推 prompt](prompts/DAssetBuzz-273837.md) | [![Preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4) | [MP4](assets/videos/16-DAssetBuzz-273837.mp4) |
+| 35 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the coral one stays open. The raised L and R stay rea](https://x.com/DAssetBuzz/status/2135235188581953596) | 61 | 2026-12-22 12:45 | [反推 prompt](prompts/DAssetBuzz-953596.md) | [![Preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4) | [MP4](assets/videos/15-DAssetBuzz-953596.mp4) |
+| 36 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/雪夜围炉光影切换。](https://x.com/bengtatsu/status/2135284137422700968) | 60 | 2026-12-22 15:59 | [反推 prompt](prompts/bengtatsu-700968.md) | [![Preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4) | [MP4](assets/videos/24-bengtatsu-700968.mp4) |
+| 37 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。](https://x.com/bengtatsu/status/2135261869413896578) | 56 | 2026-12-22 14:31 | [反推 prompt](prompts/bengtatsu-896578.md) | [![Preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4) | [MP4](assets/videos/20-bengtatsu-896578.mp4) |
+| 38 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ T14.](https://x.com/DAssetBuzz/status/2135373341305241793) | 11 | 2026-12-22 21:54 | [反推 prompt](prompts/DAssetBuzz-241793.md) | [![Preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4) | [MP4](assets/videos/37-DAssetBuzz-241793.mp4) |
+| 39 | [春日野lumine](https://space.bilibili.com/76858879) | [Bilibili 作者春日野lumine 用 Kimi K3.2 Flash 制作的约 48 秒三渲二微缩场景《特大暴雨里的小渔港》：单文件 Three.js，暴雨、色块化海浪、红白灯塔光束，以及驾驶舱、候船室和渔协仓库的室内细节。](https://www.bilibili.com/video/BV1qKUyzoE9c) | 9 | 2026-12-22 23:33 | [Prompt](prompts/lumine-zoE9c.md) | [![Preview](assets/videos/38-lumine-zoE9c.jpg)](assets/videos/38-lumine-zoE9c.mp4) | [MP4](assets/videos/38-lumine-zoE9c.mp4) |
 
 ## Videos
 
@@ -307,7 +308,15 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/35-N1njaCodex-809936.mp4](assets/videos/35-N1njaCodex-809936.mp4)
 
-### 29. @minakim_ai
+### 29. @Bhavani_00007
+
+[Original post](https://x.com/Bhavani_00007/status/2135409145214095607) · [反推 prompt](prompts/Bhavani_00007-095607.md)
+
+[![Video preview](assets/videos/39-Bhavani_00007-095607.jpg)](assets/videos/39-Bhavani_00007-095607.mp4)
+
+[Video file: assets/videos/39-Bhavani_00007-095607.mp4](assets/videos/39-Bhavani_00007-095607.mp4)
+
+### 30. @minakim_ai
 
 [Original post](https://x.com/minakim_ai/status/2135285192474653090) · [反推 prompt](prompts/minakim_ai-653090.md)
 
@@ -315,7 +324,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/25-minakim_ai-653090.mp4](assets/videos/25-minakim_ai-653090.mp4)
 
-### 30. 曙曙曙曙光P
+### 31. 曙曙曙曙光P
 
 [Original post](https://www.bilibili.com/video/BV1GgUkzjE6n) · [反推 prompt](prompts/shuguangP-zjE6n.md)
 
@@ -323,7 +332,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/36-shuguangP-zjE6n.mp4](assets/videos/36-shuguangP-zjE6n.mp4)
 
-### 31. @TZhou22483
+### 32. @TZhou22483
 
 [Original post](https://x.com/TZhou22483/status/2135278012916797756) · [反推 prompt](prompts/TZhou22483-797756.md)
 
@@ -331,7 +340,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/21-TZhou22483-797756.mp4](assets/videos/21-TZhou22483-797756.mp4)
 
-### 32. @GuanZaoAI
+### 33. @GuanZaoAI
 
 [Original post](https://x.com/GuanZaoAI/status/2135299786173743481) · [反推 prompt](prompts/GuanZaoAI-743481.md)
 
@@ -339,7 +348,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/28-GuanZaoAI-743481.mp4](assets/videos/28-GuanZaoAI-743481.mp4)
 
-### 33. @DAssetBuzz
+### 34. @DAssetBuzz
 
 [Original post](https://x.com/DAssetBuzz/status/2135244075813273837) · [反推 prompt](prompts/DAssetBuzz-273837.md)
 
@@ -347,7 +356,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/16-DAssetBuzz-273837.mp4](assets/videos/16-DAssetBuzz-273837.mp4)
 
-### 34. @DAssetBuzz
+### 35. @DAssetBuzz
 
 [Original post](https://x.com/DAssetBuzz/status/2135235188581953596) · [反推 prompt](prompts/DAssetBuzz-953596.md)
 
@@ -355,7 +364,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/15-DAssetBuzz-953596.mp4](assets/videos/15-DAssetBuzz-953596.mp4)
 
-### 35. @bengtatsu
+### 36. @bengtatsu
 
 [Original post](https://x.com/bengtatsu/status/2135284137422700968) · [反推 prompt](prompts/bengtatsu-700968.md)
 
@@ -363,7 +372,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/24-bengtatsu-700968.mp4](assets/videos/24-bengtatsu-700968.mp4)
 
-### 36. @bengtatsu
+### 37. @bengtatsu
 
 [Original post](https://x.com/bengtatsu/status/2135261869413896578) · [反推 prompt](prompts/bengtatsu-896578.md)
 
@@ -371,7 +380,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/20-bengtatsu-896578.mp4](assets/videos/20-bengtatsu-896578.mp4)
 
-### 37. @DAssetBuzz
+### 38. @DAssetBuzz
 
 [Original post](https://x.com/DAssetBuzz/status/2135373341305241793) · [反推 prompt](prompts/DAssetBuzz-241793.md)
 
@@ -379,7 +388,7 @@ Click any preview image or MP4 link below to open or download the video.
 
 [Video file: assets/videos/37-DAssetBuzz-241793.mp4](assets/videos/37-DAssetBuzz-241793.mp4)
 
-### 38. 春日野lumine
+### 39. 春日野lumine
 
 [Original post](https://www.bilibili.com/video/BV1qKUyzoE9c) · [Prompt](prompts/lumine-zoE9c.md)
 
@@ -551,7 +560,15 @@ Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad t
 
 [![Video preview](assets/videos/10-xbh_artist-917680.jpg)](assets/videos/10-xbh_artist-917680.mp4)
 
-### 21. [@minakim_ai](https://x.com/minakim_ai/status/2135285192474653090)
+### 21. [@Bhavani_00007](https://x.com/Bhavani_00007/status/2135409145214095607)
+
+Kimi K3.2 Flash vs GPT-6.3 Astra 上下分屏对比：京都哲学之道樱花步道的 3D 场景，石板路、运河、町家和飘落的花瓣。Kimi 用时 25 分钟、花费 $0.76，Astra 约 35 分钟、花费 $4.98；上半为 Kimi K3.2 Flash。
+
+提示词：[反推 prompt](prompts/Bhavani_00007-095607.md)
+
+[![Video preview](assets/videos/39-Bhavani_00007-095607.jpg)](assets/videos/39-Bhavani_00007-095607.mp4)
+
+### 22. [@minakim_ai](https://x.com/minakim_ai/status/2135285192474653090)
 
 Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日历动画对比（1→12 月雪景、草地、向日葵与秋叶演变，配乐也由…
 
@@ -559,7 +576,7 @@ Astra 6.3 (56min) vs Kimi K3.2 Flash (18min) 程序化 3D 四季花卉数字日�
 
 [![Video preview](assets/videos/25-minakim_ai-653090.jpg)](assets/videos/25-minakim_ai-653090.mp4)
 
-### 22. [曙曙曙曙光P](https://www.bilibili.com/video/BV1GgUkzjE6n)
+### 23. [曙曙曙曙光P](https://www.bilibili.com/video/BV1GgUkzjE6n)
 
 Bilibili 作者曙曙曙曙光P 用 Kimi K3.2 Flash 制作的约 3 分 32 秒代码渲染歌词 MV《world.execute(me);》：Three.js/WebGL2 与自定义着色器逐帧渲染，以月光蓝的 3D 数学装置、轨道线框、几何球体与红色故障终端画面演绎 Mili 的歌曲，跟随 130 BPM 卡点。
 
@@ -567,7 +584,7 @@ Bilibili 作者曙曙曙曙光P 用 Kimi K3.2 Flash 制作的约 3 分 32 秒代
 
 [![Video preview](assets/videos/36-shuguangP-zjE6n.jpg)](assets/videos/36-shuguangP-zjE6n.mp4)
 
-### 23. [@TZhou22483](https://x.com/TZhou22483/status/2135278012916797756)
+### 24. [@TZhou22483](https://x.com/TZhou22483/status/2135278012916797756)
 
 I asked for a pelican on a bike. Kimi gave it three working gears. Watch its feet at 0:10.…
 
@@ -575,7 +592,7 @@ I asked for a pelican on a bike. Kimi gave it three working gears. Watch its fee
 
 [![Video preview](assets/videos/21-TZhou22483-797756.jpg)](assets/videos/21-TZhou22483-797756.mp4)
 
-### 24. [@GuanZaoAI](https://x.com/GuanZaoAI/status/2135299786173743481)
+### 25. [@GuanZaoAI](https://x.com/GuanZaoAI/status/2135299786173743481)
 
 Kimi k3.2-flash 深圳后海夜色 3D 场景：春笋大厦亮灯，周围楼群灯光闪烁，水面波纹与倒影自然，可切换海湾全景、春笋特写与湾区桥影。
 
@@ -583,7 +600,7 @@ Kimi k3.2-flash 深圳后海夜色 3D 场景：春笋大厦亮灯，周围楼群
 
 [![Video preview](assets/videos/28-GuanZaoAI-743481.jpg)](assets/videos/28-GuanZaoAI-743481.mp4)
 
-### 25. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135244075813273837)
+### 26. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135244075813273837)
 
 Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped the clock at …
 
@@ -591,7 +608,7 @@ Four shots. Four hits. On the fourth, Kimi K3.2 Flash’s archery game stopped t
 
 [![Video preview](assets/videos/16-DAssetBuzz-273837.jpg)](assets/videos/16-DAssetBuzz-273837.mp4)
 
-### 26. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135235188581953596)
+### 27. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135235188581953596)
 
 Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close while the…
 
@@ -599,7 +616,7 @@ Kimi K3.2 Flash scored 9.20/10 on my 3D lens case test. Watch the teal lid close
 
 [![Video preview](assets/videos/15-DAssetBuzz-953596.jpg)](assets/videos/15-DAssetBuzz-953596.mp4)
 
-### 27. [@bengtatsu](https://x.com/bengtatsu/status/2135284137422700968)
+### 28. [@bengtatsu](https://x.com/bengtatsu/status/2135284137422700968)
 
 Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D 交互场景，含围炉煮茶、桂花汤圆、元宝饺子、九九消寒图与冬日斜阳/薄暮蓝调/…
 
@@ -607,7 +624,7 @@ Kimi K3.2 Flash (Max) · Kimi Code：《冬至 · 一陽來復》江南厅堂 3D
 
 [![Video preview](assets/videos/24-bengtatsu-700968.jpg)](assets/videos/24-bengtatsu-700968.mp4)
 
-### 28. [@bengtatsu](https://x.com/bengtatsu/status/2135261869413896578)
+### 29. [@bengtatsu](https://x.com/bengtatsu/status/2135261869413896578)
 
 Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。
 
@@ -615,7 +632,7 @@ Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸�
 
 [![Video preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4)
 
-### 29. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135373341305241793)
+### 30. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135373341305241793)
 
 Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ T14.
 

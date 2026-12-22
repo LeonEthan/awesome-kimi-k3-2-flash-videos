@@ -732,6 +732,32 @@
     ]
   },
   {
+    "slug": "Bhavani_00007-095607",
+    "author": "Bhavani_00007",
+    "author_url": "https://x.com/Bhavani_00007",
+    "author_followers": 7961,
+    "post_url": "https://x.com/Bhavani_00007/status/2135409145214095607",
+    "one_liner": "Kimi K3.2 Flash vs GPT-6.3 Astra 上下分屏对比：京都哲学之道樱花步道的 3D 场景，石板路、运河、町家和飘落的花瓣。Kimi 用时 25 分钟、花费 $0.76，Astra 约 35 分钟、花费 $4.98；上半为 Kimi K3.2 Flash。",
+    "created_at_utc": "2026-12-22T16:16:28.000Z",
+    "created_at_beijing": "2026-12-23 00:16",
+    "impressions": 341,
+    "likes": 9,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 4,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135401460976463872/img/yVWUl3EjaeBRwBx0.jpg",
+    "prompt": "Create a cinematic, interactive 3D walk along Kyoto's Philosopher's Path in spring.\n\nBuild a canal-side stone path lined with blooming cherry trees, traditional wooden houses with dark tiled roofs, low fences, and a stone lantern. Scatter fallen petals on the path and the water. Use bright spring sunlight with visible god rays through the blossoms, reflections and ripples on the canal, and drifting petals.\n\nMove the camera forward along the path and canal, then shift to side views of the houses, fences, and water, including closer shots of the stonework and blossoms. Keep the scene detailed and atmospheric, like a short 3D environment showcase.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Bhavani_00007-095607.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/39-Bhavani_00007-095607.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "minakim_ai-653090",
     "author": "minakim_ai",
     "author_url": "https://x.com/minakim_ai",
