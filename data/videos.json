@@ -758,6 +758,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "shuguangP-zjE6n",
+    "author": "曙曙曙曙光P",
+    "author_url": "https://space.bilibili.com/170580639",
+    "author_followers": 3348,
+    "post_url": "https://www.bilibili.com/video/BV1GgUkzjE6n",
+    "one_liner": "Bilibili 作者曙曙曙曙光P 用 Kimi K3.2 Flash 制作的约 3 分 32 秒代码渲染歌词 MV《world.execute(me);》：Three.js/WebGL2 与自定义着色器逐帧渲染，以月光蓝的 3D 数学装置、轨道线框、几何球体与红色故障终端画面演绎 Mili 的歌曲，跟随 130 BPM 卡点。",
+    "created_at_utc": "2026-12-22T11:55:21.000Z",
+    "created_at_beijing": "2026-12-22 19:55",
+    "impressions": 194,
+    "likes": 20,
+    "reposts": 1,
+    "bookmarks": 2,
+    "replies": 2,
+    "preview_image_url": "https://i2.hdslb.com/bfs/archive/c310cc4394ae85ec3250e24201f235cd0568aa40.jpg",
+    "prompt": "Create a beat-synced lyric music video, about 3 minutes 30 seconds, 16:9, for Mili's song \"world.execute(me);\", told from the point of view of a moon-white, midnight-blue anime girl character (a Moonshot Kimi fan persona) holding a flute.\n\nRender every frame deterministically in code with Three.js / WebGL2, custom GLSL shaders and Canvas-based kinetic typography, and cut the shots to the 130 BPM beat and the bilingual lyrics.\n\nVisual language: mostly abstract 3D mathematical installations mixed with flat printmaking / picture-book transitions. Use a restrained palette of deep navy, moonlight white and cyan for the first half, shift to saturated red and black for the breakdown, and return to calm blue at the end. Keep glow, fog and chromatic aberration controlled.\n\nSuggested sequence:\n- Open on a moonlit horizon with glowing orbit rings and a small lyric HUD reading \"world.execute(me);\".\n- Show a low-poly blue chessboard with chess pieces on a circular platform, then the moon over a reflective plane with floating glass shards.\n- Introduce the character briefly in a few portrait moments (waking, dazed, red-eyed, farewell) and a wide shot of her playing the flute; otherwise let her silhouette appear as a word-cloud mask carrying inner monologue.\n- Move through wireframe orbital diagrams, a glowing tunnel of rings, floating crystalline pillars, a geodesic sphere with orbiting rings and shards, and a circular apparatus surrounded by tall light columns.\n- Include sections titled INITIALIZATION, TANGENTS, SIMULATION, EXISTENCE, VIBRATIONS and FRAGMENTS, with thin line art, particles, lens flares and small monospace captions.\n- For the darker middle, turn the scene red: glitch panels, cascading red code, a heart-shaped particle form, a corridor of red frames, and terminal-style cards reading \"ILLEGAL ARGUMENTS\", \"attempt #061237\", \"REPLIES: 0\" and \"EXECUTION\" with the Chinese label 死刑, plus a word cloud forming \"You have left\".\n- End with quiet blue scenes: a wireframe heart, orbiting planets and soft rings, fading out.\n\nTypography: elegant italic serif for the song title, monospace for code and system messages, and small bilingual lyric subtitles near the bottom. Add a small persistent watermark in a corner is optional; keep all text legible.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/shuguangP-zjE6n.md",
+    "has_prompt": true,
+    "added": "2026-12-22",
+    "video_files": [
+      "assets/videos/36-shuguangP-zjE6n.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "TZhou22483-797756",
     "author": "TZhou22483",
     "author_url": "https://x.com/TZhou22483",
