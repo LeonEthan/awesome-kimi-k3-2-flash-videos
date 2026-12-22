@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **9 video cases** in [data/videos.json](data/videos.json) (sorted by views): 1 with the creator's published prompt, 8 with a prompt inferred from the video frames
-- **9** prompt files in [prompts/](prompts/): **1** published by the creators (**0** of them marked as partial prompts) and **8** inferred
+- **10 video cases** in [data/videos.json](data/videos.json) (sorted by views): 2 with the creator's published prompt, 8 with a prompt inferred from the video frames
+- **10** prompt files in [prompts/](prompts/): **2** published by the creators (**0** of them marked as partial prompts) and **8** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API on **2026-12-22** (Beijing time)
@@ -15,15 +15,16 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 | # | Author | Case | Views | Posted (北京时间) | Prompt | Preview | Video |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
-| 1 | [@songjun](https://x.com/songjun) | [The model I was testing was Kimi-K3.2 Flash, Moonshot's first Flash model. Below is a Three.js test video comparing it against Astra and Ter](https://x.com/songjun/status/2135197804910063897) | 4,027 | 2026-12-22 10:16 | [反推 prompt](prompts/songjun-063897.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135197694612406272/img/IvEJdL21SCjgQRVQ.jpg) | [video 1](assets/videos/01-songjun-063897.mp4) · [video 2](assets/videos/01-songjun-063897-2.mp4) |
-| 2 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash compared to Astra and Terra. Three.js test of a boxing match. This is Flash model, not Pro. More test videos coming. Also, t](https://x.com/songjun/status/2135198678927454331) | 3,664 | 2026-12-22 10:20 | [反推 prompt](prompts/songjun-454331.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135198589634945024/img/8rl9QL9sPJZQJ6D4.jpg) | [video 1](assets/videos/02-songjun-454331.mp4) · [video 2](assets/videos/02-songjun-454331-2.mp4) |
-| 3 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash vs Astra/Terra Build a GTA6 web game. honestly great performance for its size. https://t.co/gOCc51mfIt https://t.co/io8u21h8](https://x.com/songjun/status/2135199654379978905) | 1,523 | 2026-12-22 10:24 | [反推 prompt](prompts/songjun-978905.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135199559207047168/img/KT4e5UazbSMeMWd9.jpg) | [video 1](assets/videos/03-songjun-978905.mp4) · [video 2](assets/videos/03-songjun-978905-2.mp4) |
-| 4 | [@bei351009016](https://x.com/bei351009016) | [解禁了终于可以说了😃，我爱Kimi， 有幸参与了这次Kimi K3.2 flash的内部测试，体验非常棒👍。 这个模型在3D建模方面的能力让我惊喜， 这个鹈鹕模型就是他使用Blender自己建模出来的， 作为一个flash模型它非常的强大。 提示词我会放在评论区。 https:/](https://x.com/bei351009016/status/2135206813180268700) | 898 | 2026-12-22 10:52 | [Prompt](prompts/bei351009016-268700.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135206726421102592/img/E4hPvHt6gxW8hO1u.jpg) | [video](assets/videos/04-bei351009016-268700.mp4) |
-| 5 | [@Kmno4Z62942](https://x.com/Kmno4Z62942) | [Kimi K3.2 Flash 这个模型真的太棒了！我感觉比 3.1 Pro 还要好。用它做了三个案例：3A 级 FPS、日式街道和《轻音少女》K-ON! 场景建模。这个模型的速度真的很快，大概有两三百 tokens/秒！ 最喜欢的是《轻音少女》K-ON 的场景建模：把轻音部的茶](https://x.com/Kmno4Z62942/status/2135198160289198099) | 662 | 2026-12-22 10:18 | [反推 prompt](prompts/Kmno4Z62942-198099.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135196812109885440/img/T-tWcd6y-gI-XCZ8.jpg) | [video 1](assets/videos/05-Kmno4Z62942-198099.mp4) · [video 2](assets/videos/05-Kmno4Z62942-198099-2.mp4) · [video 3](assets/videos/05-Kmno4Z62942-198099-3.mp4) |
-| 6 | [@KilianW146391](https://x.com/KilianW146391) | [Game of Thrones Opening Title Sequence generated in one-shot by Kimi K3.2 Flash. Everything made in three.js with no external assets at all.](https://x.com/KilianW146391/status/2135209505143378213) | 264 | 2026-12-22 11:03 | [反推 prompt](prompts/KilianW146391-378213.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135206424955531264/img/9ju_mdh0Q9Kc4bZL.jpg) | [video](assets/videos/06-KilianW146391-378213.mp4) |
-| 7 | [@bei351009016](https://x.com/bei351009016) | [Kimi K3.2 flash制作， 曾经我第一次看见Fable 5.1制作3D鹈鹕测试时觉得那是神迹， 没想到过了几个月时间，我们国产的flash模型也可以制作出这种效果， 这是由前面制作的鹈鹕3D模型又进行了两轮工作后输出的结果。 https://t.co/J1IZRRA4f](https://x.com/bei351009016/status/2135213533910732972) | 119 | 2026-12-22 11:19 | [反推 prompt](prompts/bei351009016-073972.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135212819322953728/img/1iv6u_MDmz1mw8IZ.jpg) | [video](assets/videos/08-bei351009016-073972.mp4) |
-| 8 | [@hungryturbo](https://x.com/hungryturbo) | [用刚上线的 Kimi K3.2 Flash 跑了个 3D 鹈鹕骑自行车，出来的画面真给我看呆了。 Kimi 其实一直是我心里，审美断档第一的模型。 真想不到，如今，一个轻量 Flash 模型也能有这种顶级审美了。 不多说了，大家直接看细节，这波你们给打几分？](https://x.com/hungryturbo/status/2135207936641409085) | 68 | 2026-12-22 10:56 | [反推 prompt](prompts/hungryturbo-409085.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135207658391314432/img/9QrxNvHmO1mnuLEM.jpg) | [video](assets/videos/07-hungryturbo-409085.mp4) |
-| 9 | [@VersunPan](https://x.com/VersunPan) | [有幸参与了 K3.2 Flash 的内测，体感很不错，100 万 tokens 上下文，原生支持图片和视频输入，而且适配了国产芯片 长程任务十几个小时没断过，感觉和 gemini helium 有的拼 跑了个鹈鹕骑自行车，效果挺好 日常可以作为 DeepSeek 的替代品，内测期](https://x.com/VersunPan/status/2135215255538356646) | 17 | 2026-12-22 11:26 | [反推 prompt](prompts/VersunPan-356646.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135214010618544129/img/ItwPhwYBwkNBavor.jpg) | [video](assets/videos/09-VersunPan-356646.mp4) |
+| 1 | [@songjun](https://x.com/songjun) | [The model I was testing was Kimi-K3.2 Flash, Moonshot's first Flash model. Below is a Three.js test video comparing it against Astra and Ter](https://x.com/songjun/status/2135197804910063897) | 4,624 | 2026-12-22 10:16 | [反推 prompt](prompts/songjun-063897.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135197694612406272/img/IvEJdL21SCjgQRVQ.jpg) | [video 1](assets/videos/01-songjun-063897.mp4) · [video 2](assets/videos/01-songjun-063897-2.mp4) |
+| 2 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash compared to Astra and Terra. Three.js test of a boxing match. This is Flash model, not Pro. More test videos coming. Also, t](https://x.com/songjun/status/2135198678927454331) | 4,156 | 2026-12-22 10:20 | [反推 prompt](prompts/songjun-454331.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135198589634945024/img/8rl9QL9sPJZQJ6D4.jpg) | [video 1](assets/videos/02-songjun-454331.mp4) · [video 2](assets/videos/02-songjun-454331-2.mp4) |
+| 3 | [@bei351009016](https://x.com/bei351009016) | [解禁了终于可以说了😃，我爱Kimi， 有幸参与了这次Kimi K3.2 flash的内部测试，体验非常棒👍。 这个模型在3D建模方面的能力让我惊喜， 这个鹈鹕模型就是他使用Blender自己建模出来的， 作为一个flash模型它非常的强大。 提示词我会放在评论区。 https:/](https://x.com/bei351009016/status/2135206813180268700) | 1,816 | 2026-12-22 10:52 | [Prompt](prompts/bei351009016-268700.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135206726421102592/img/E4hPvHt6gxW8hO1u.jpg) | [video](assets/videos/04-bei351009016-268700.mp4) |
+| 4 | [@songjun](https://x.com/songjun) | [Kimi-K3.2-Flash vs Astra/Terra Build a GTA6 web game. honestly great performance for its size. https://t.co/gOCc51mfIt https://t.co/io8u21h8](https://x.com/songjun/status/2135199654379978905) | 1,698 | 2026-12-22 10:24 | [反推 prompt](prompts/songjun-978905.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135199559207047168/img/KT4e5UazbSMeMWd9.jpg) | [video 1](assets/videos/03-songjun-978905.mp4) · [video 2](assets/videos/03-songjun-978905-2.mp4) |
+| 5 | [@Kmno4Z62942](https://x.com/Kmno4Z62942) | [Kimi K3.2 Flash 这个模型真的太棒了！我感觉比 3.1 Pro 还要好。用它做了三个案例：3A 级 FPS、日式街道和《轻音少女》K-ON! 场景建模。这个模型的速度真的很快，大概有两三百 tokens/秒！ 最喜欢的是《轻音少女》K-ON 的场景建模：把轻音部的茶](https://x.com/Kmno4Z62942/status/2135198160289198099) | 1,380 | 2026-12-22 10:18 | [反推 prompt](prompts/Kmno4Z62942-198099.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135196812109885440/img/T-tWcd6y-gI-XCZ8.jpg) | [video 1](assets/videos/05-Kmno4Z62942-198099.mp4) · [video 2](assets/videos/05-Kmno4Z62942-198099-2.mp4) · [video 3](assets/videos/05-Kmno4Z62942-198099-3.mp4) |
+| 6 | [@bei351009016](https://x.com/bei351009016) | [Kimi K3.2 flash制作， 曾经我第一次看见Fable 5.1制作3D鹈鹕测试时觉得那是神迹， 没想到过了几个月时间，我们国产的flash模型也可以制作出这种效果， 这是由前面制作的鹈鹕3D模型又进行了两轮工作后输出的结果。 https://t.co/J1IZRRA4f](https://x.com/bei351009016/status/2135213533910732972) | 613 | 2026-12-22 11:19 | [Prompt](prompts/bei351009016-073972.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135212819322953728/img/1iv6u_MDmz1mw8IZ.jpg) | [video](assets/videos/08-bei351009016-073972.mp4) |
+| 7 | [@KilianW146391](https://x.com/KilianW146391) | [Game of Thrones Opening Title Sequence generated in one-shot by Kimi K3.2 Flash. Everything made in three.js with no external assets at all.](https://x.com/KilianW146391/status/2135209505143378213) | 398 | 2026-12-22 11:03 | [反推 prompt](prompts/KilianW146391-378213.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135206424955531264/img/9ju_mdh0Q9Kc4bZL.jpg) | [video](assets/videos/06-KilianW146391-378213.mp4) |
+| 8 | [@hungryturbo](https://x.com/hungryturbo) | [用刚上线的 Kimi K3.2 Flash 跑了个 3D 鹈鹕骑自行车，出来的画面真给我看呆了。 Kimi 其实一直是我心里，审美断档第一的模型。 真想不到，如今，一个轻量 Flash 模型也能有这种顶级审美了。 不多说了，大家直接看细节，这波你们给打几分？](https://x.com/hungryturbo/status/2135207936641409085) | 163 | 2026-12-22 10:56 | [反推 prompt](prompts/hungryturbo-409085.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135207658391314432/img/9QrxNvHmO1mnuLEM.jpg) | [video](assets/videos/07-hungryturbo-409085.mp4) |
+| 9 | [@VersunPan](https://x.com/VersunPan) | [有幸参与了 K3.2 Flash 的内测，体感很不错，100 万 tokens 上下文，原生支持图片和视频输入，而且适配了国产芯片 长程任务十几个小时没断过，感觉和 gemini helium 有的拼 跑了个鹈鹕骑自行车，效果挺好 日常可以作为 DeepSeek 的替代品，内测期](https://x.com/VersunPan/status/2135215255538356646) | 70 | 2026-12-22 11:26 | [反推 prompt](prompts/VersunPan-356646.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135214010618544129/img/ItwPhwYBwkNBavor.jpg) | [video](assets/videos/09-VersunPan-356646.mp4) |
+| 10 | [@xbh_artist](https://x.com/xbh_artist) | [Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up vibe coding this little XR demo in Unity with Kimi](https://x.com/xbh_artist/status/2135218109476917680) | 50 | 2026-12-22 11:37 | [反推 prompt](prompts/xbh_artist-917680.md) | [preview](https://pbs.twimg.com/amplify_video_thumb/2135213419695620096/img/OQhciAanYP0_50JI.jpg) | [video](assets/videos/10-xbh_artist-917680.mp4) |
 
 ## More cases
 
@@ -58,7 +59,15 @@ Each video below is stored in this repo. Click a preview or a file link to open 
 
 [Video 2 file: assets/videos/02-songjun-454331-2.mp4](assets/videos/02-songjun-454331-2.mp4)
 
-### 3. @songjun
+### 3. @bei351009016
+
+[Original post](https://x.com/bei351009016/status/2135206813180268700) · [Prompt](prompts/bei351009016-268700.md)
+
+[![Video preview](assets/videos/04-bei351009016-268700.jpg)](assets/videos/04-bei351009016-268700.mp4)
+
+[Video file: assets/videos/04-bei351009016-268700.mp4](assets/videos/04-bei351009016-268700.mp4)
+
+### 4. @songjun
 
 [Original post](https://x.com/songjun/status/2135199654379978905) · [反推 prompt](prompts/songjun-978905.md)
 
@@ -69,14 +78,6 @@ Each video below is stored in this repo. Click a preview or a file link to open 
 [![Video 2 preview](assets/videos/03-songjun-978905-2.jpg)](assets/videos/03-songjun-978905-2.mp4)
 
 [Video 2 file: assets/videos/03-songjun-978905-2.mp4](assets/videos/03-songjun-978905-2.mp4)
-
-### 4. @bei351009016
-
-[Original post](https://x.com/bei351009016/status/2135206813180268700) · [Prompt](prompts/bei351009016-268700.md)
-
-[![Video preview](assets/videos/04-bei351009016-268700.jpg)](assets/videos/04-bei351009016-268700.mp4)
-
-[Video file: assets/videos/04-bei351009016-268700.mp4](assets/videos/04-bei351009016-268700.mp4)
 
 ### 5. @Kmno4Z62942
 
@@ -94,21 +95,21 @@ Each video below is stored in this repo. Click a preview or a file link to open 
 
 [Video 3 file: assets/videos/05-Kmno4Z62942-198099-3.mp4](assets/videos/05-Kmno4Z62942-198099-3.mp4)
 
-### 6. @KilianW146391
+### 6. @bei351009016
+
+[Original post](https://x.com/bei351009016/status/2135213533910732972) · [Prompt](prompts/bei351009016-073972.md)
+
+[![Video preview](assets/videos/08-bei351009016-073972.jpg)](assets/videos/08-bei351009016-073972.mp4)
+
+[Video file: assets/videos/08-bei351009016-073972.mp4](assets/videos/08-bei351009016-073972.mp4)
+
+### 7. @KilianW146391
 
 [Original post](https://x.com/KilianW146391/status/2135209505143378213) · [反推 prompt](prompts/KilianW146391-378213.md)
 
 [![Video preview](assets/videos/06-KilianW146391-378213.jpg)](assets/videos/06-KilianW146391-378213.mp4)
 
 [Video file: assets/videos/06-KilianW146391-378213.mp4](assets/videos/06-KilianW146391-378213.mp4)
-
-### 7. @bei351009016
-
-[Original post](https://x.com/bei351009016/status/2135213533910732972) · [反推 prompt](prompts/bei351009016-073972.md)
-
-[![Video preview](assets/videos/08-bei351009016-073972.jpg)](assets/videos/08-bei351009016-073972.mp4)
-
-[Video file: assets/videos/08-bei351009016-073972.mp4](assets/videos/08-bei351009016-073972.mp4)
 
 ### 8. @hungryturbo
 
@@ -125,6 +126,14 @@ Each video below is stored in this repo. Click a preview or a file link to open 
 [![Video preview](assets/videos/09-VersunPan-356646.jpg)](assets/videos/09-VersunPan-356646.mp4)
 
 [Video file: assets/videos/09-VersunPan-356646.mp4](assets/videos/09-VersunPan-356646.mp4)
+
+### 10. @xbh_artist
+
+[Original post](https://x.com/xbh_artist/status/2135218109476917680) · [反推 prompt](prompts/xbh_artist-917680.md)
+
+[![Video preview](assets/videos/10-xbh_artist-917680.jpg)](assets/videos/10-xbh_artist-917680.mp4)
+
+[Video file: assets/videos/10-xbh_artist-917680.mp4](assets/videos/10-xbh_artist-917680.mp4)
 
 ## Cases with reverse-engineered prompts (反推 prompt)
 
@@ -180,15 +189,7 @@ Game of Thrones Opening Title Sequence generated in one-shot by Kimi K3.2 Flash.
 
 [![Video preview](assets/videos/06-KilianW146391-378213.jpg)](assets/videos/06-KilianW146391-378213.mp4)
 
-### 6. [@bei351009016](https://x.com/bei351009016/status/2135213533910732972)
-
-Kimi K3.2 flash制作， 曾经我第一次看见Fable 5.1制作3D鹈鹕测试时觉得那是神迹， 没想到过了几个月时间，我们国产的flash模型也可以制作出这种效果， 这…
-
-提示词：[反推 prompt](prompts/bei351009016-073972.md)
-
-[![Video preview](assets/videos/08-bei351009016-073972.jpg)](assets/videos/08-bei351009016-073972.mp4)
-
-### 7. [@hungryturbo](https://x.com/hungryturbo/status/2135207936641409085)
+### 6. [@hungryturbo](https://x.com/hungryturbo/status/2135207936641409085)
 
 用刚上线的 Kimi K3.2 Flash 跑了个 3D 鹈鹕骑自行车，出来的画面真给我看呆了。 Kimi 其实一直是我心里，审美断档第一的模型。 真想不到，如今，一个轻量 Fl…
 
@@ -196,13 +197,21 @@ Kimi K3.2 flash制作， 曾经我第一次看见Fable 5.1制作3D鹈鹕测试�
 
 [![Video preview](assets/videos/07-hungryturbo-409085.jpg)](assets/videos/07-hungryturbo-409085.mp4)
 
-### 8. [@VersunPan](https://x.com/VersunPan/status/2135215255538356646)
+### 7. [@VersunPan](https://x.com/VersunPan/status/2135215255538356646)
 
 有幸参与了 K3.2 Flash 的内测，体感很不错，100 万 tokens 上下文，原生支持图片和视频输入，而且适配了国产芯片 长程任务十几个小时没断过，感觉和 gemini…
 
 提示词：[反推 prompt](prompts/VersunPan-356646.md)
 
 [![Video preview](assets/videos/09-VersunPan-356646.jpg)](assets/videos/09-VersunPan-356646.mp4)
+
+### 8. [@xbh_artist](https://x.com/xbh_artist/status/2135218109476917680)
+
+Imagine going to space from Starman’s POV 👀 I wanna go to space soooo bad that I ended up…
+
+提示词：[反推 prompt](prompts/xbh_artist-917680.md)
+
+[![Video preview](assets/videos/10-xbh_artist-917680.jpg)](assets/videos/10-xbh_artist-917680.mp4)
 
 ## How prompts are handled
 
