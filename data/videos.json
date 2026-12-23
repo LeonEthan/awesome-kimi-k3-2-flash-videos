@@ -1460,6 +1460,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "dragono64v-475461",
+    "author": "dragono64v",
+    "author_url": "https://x.com/dragono64v",
+    "author_followers": 4259,
+    "post_url": "https://x.com/dragono64v/status/2135609456654475461",
+    "one_liner": "dragono64v 用 Kimi K3.2 Flash 独立完成、以代码调用 Blender 建模且零外部素材的竖屏玻璃机械键盘组装动画：约 32 秒，透明玻璃上框、烟熏玻璃定位板和蓝色玻璃底壳从分离状态合拢，蓝色机械轴逐个装入，透明玻璃键帽落下，最后插上白色螺旋线，以斜侧全景展示整把玻璃键盘；作者认为整体效果还可以，但镜头理解和审美稍差一点。",
+    "created_at_utc": "2026-12-23T05:32:26.000Z",
+    "created_at_beijing": "2026-12-23 13:32",
+    "impressions": 19,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135608466945495040/img/gRD48hPaA6qAlWPH.jpg",
+    "prompt": "Create a vertical product animation, built entirely in Blender from code with no external assets, of a transparent glass mechanical keyboard being assembled from scratch.\n\nSequence:\n- Start with the separated glass layers of the case floating apart: a clear top frame, a smoked glass plate, and a blue-tinted glass base, on a dark reflective surface with soft light speckles.\n- Drop the plate into the frame, then seat blue mechanical switches into the plate one by one, showing the switch stems and housings in close-up.\n- Lower translucent glass keycaps onto the switches. The keycaps are clear with a blue tint, and their legends are light-colored letters, numbers, and symbols.\n- Finish with a white coiled cable plugged into the side of the keyboard.\n- End on a three-quarter hero shot of the fully assembled glass keyboard with the coiled cable beside it, then a slow orbit.\n\nLook: cool blue glass, refractions and reflections through the transparent case and keycaps, dark studio background, shallow depth of field on close-ups, portrait framing, with a small \"@dragono64v\" watermark in the upper right.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/dragono64v-475461.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/61-dragono64v-475461.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "NicolaManzini-366864",
     "author": "NicolaManzini",
     "author_url": "https://x.com/NicolaManzini",

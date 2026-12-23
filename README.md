@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **60 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 45 with a prompt inferred from the video frames
-- **60** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **45** inferred
+- **61 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 46 with a prompt inferred from the video frames
+- **61** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **46** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API and Bilibili on **2026-12-23** (Beijing time)
@@ -76,10 +76,11 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 54 | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [EamonMcKiernan5 用 Kimi K3.2 Flash（Kimi Code）与 DeepSeek V4.1 Flash 1214 同题对比的 Three.js 微缩火山岛「The Island That Makes Its Own Weather」：湿润气流沿迎风坡抬升成云降雨，雨水经径流汇入山顶水库、带动水车，背风面的村庄保持干燥，带物理状态面板与 360° 电影环绕镜头；本条收录 Kimi 一侧的视频，作者公布了完整 prompt。](https://x.com/EamonMcKiernan5/status/2135465368369963331) | 28 | 2026-12-23 03:59 | [Prompt](prompts/EamonMcKiernan5-963331.md) | [![Preview](assets/videos/46-EamonMcKiernan5-963331.jpg)](assets/videos/46-EamonMcKiernan5-963331.mp4) | [MP4](assets/videos/46-EamonMcKiernan5-963331.mp4) |
 | 55 | 詠椿湫 | [Bilibili 作者詠椿湫用 Kimi K3.2 Flash 一轮直出的《蔚蓝档案》圣三一古书馆 3D 建模：约 2 分 30 秒，多层环形书架、旋转楼梯、吊灯、壁炉阅览区与彩色玻璃穹顶，结尾转到夜景广场；作者说明参考了游戏背景图，但大部分元素由模型自行设计。](https://www.bilibili.com/video/BV1t2U1zEEpb) | 22 | 2026-12-23 07:53 | [反推 prompt](prompts/yongchunqiu-zEEpb.md) | [![Preview](assets/videos/47-yongchunqiu-zEEpb.jpg)](assets/videos/47-yongchunqiu-zEEpb.mp4) | [MP4](assets/videos/47-yongchunqiu-zEEpb.mp4) |
 | 56 | [@nawariokra](https://x.com/nawariokra) | [nawariokra 用 Kimi 3.2 Flash 生成的又一个体素风巴黎 3D 立体模型夜景 90 秒镜头巡游：金色发光的埃菲尔铁塔下是战神广场的花坛、镜面水池与旋转木马，镜头沿塞纳河、桥梁与游船滑行，经过蒙马特圣心堂与红磨坊风车、奥斯曼屋顶和彩虹摩天轮，伴随钻石闪烁灯光秀与城市上空的烟花，最后升到云层之上回到午夜；左下角以法文章节名加英文字幕标注 16 个镜头章节。](https://x.com/nawariokra/status/2135558952675090652) | 20 | 2026-12-23 10:11 | [反推 prompt](prompts/nawariokra-090652.md) | [![Preview](assets/videos/52-nawariokra-090652.jpg)](assets/videos/52-nawariokra-090652.mp4) | [MP4](assets/videos/52-nawariokra-090652.mp4) |
-| 57 | [@NicolaManzini](https://x.com/NicolaManzini) | [threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo 1828 位列第 13，单场景成本仅约 $0.095。](https://x.com/NicolaManzini/status/2135567276946366864) | 16 | 2026-12-23 10:44 | [反推 prompt](prompts/NicolaManzini-366864.md) | [![Preview](assets/videos/53-NicolaManzini-366864.jpg)](assets/videos/53-NicolaManzini-366864.mp4) | [MP4](assets/videos/53-NicolaManzini-366864.mp4) |
-| 58 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷嘴，并带转速、排气温度、推力等遥测，以及点火、油门和部件检查面板。](https://x.com/Samking207/status/2135574012549902797) | 8 | 2026-12-23 11:11 | [反推 prompt](prompts/Samking207-902797.md) | [![Preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4) | [MP4](assets/videos/57-Samking207-902797.mp4) |
-| 59 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Rockefeller Rink」交互 3D 场景：约 3 分钟，点灯的挪威云杉圣诞树与金色普罗米修斯像、亮灯的摩天楼立面、Channel Gardens 白色灯光雕塑与喷泉，约 34 个彩色冬装滑冰者在冰面上滑行，飘雪并有冰面倒影；可切换 Plaza Vista、Rinkside、Channel Gardens、Prometheus、Aerial、Follow Skater 等机位，以及点亮圣诞树、暖金灯光、蓝调时刻等氛围。](https://x.com/Samking207/status/2135599209042628695) | 8 | 2026-12-23 12:51 | [反推 prompt](prompts/Samking207-628695.md) | [![Preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4) | [MP4](assets/videos/59-Samking207-628695.mp4) |
-| 60 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash 做的「CYTOVIEW」细胞生物学交互 3D 实验室：约 4 分钟，从白色洁净实验室走近科研数字显微镜，透过目镜观察一个活体尺度的人皮肤成纤维细胞；可切换明场、相差和荧光模式，左侧细胞器图谱可点选细胞核、核仁、线粒体、高尔基体等并查看说明，右侧可调 4×/10×/40×/100× 物镜、焦平面、切片、膜透明度和 DAPI/FITC/TRITC/Cy5 荧光通道，荧光模式下细胞核呈蓝色、胞质呈紫红色，线粒体与囊泡发红光。](https://x.com/Samking207/status/2135607714256494673) | 3 | 2026-12-23 13:25 | [反推 prompt](prompts/Samking207-649673.md) | [![Preview](assets/videos/60-Samking207-649673.jpg)](assets/videos/60-Samking207-649673.mp4) | [MP4](assets/videos/60-Samking207-649673.mp4) |
+| 57 | [@dragono64v](https://x.com/dragono64v) | [dragono64v 用 Kimi K3.2 Flash 独立完成、以代码调用 Blender 建模且零外部素材的竖屏玻璃机械键盘组装动画：约 32 秒，透明玻璃上框、烟熏玻璃定位板和蓝色玻璃底壳从分离状态合拢，蓝色机械轴逐个装入，透明玻璃键帽落下，最后插上白色螺旋线，以斜侧全景展示整把玻璃键盘；作者认为整体效果还可以，但镜头理解和审美稍差一点。](https://x.com/dragono64v/status/2135609456654475461) | 19 | 2026-12-23 13:32 | [反推 prompt](prompts/dragono64v-475461.md) | [![Preview](assets/videos/61-dragono64v-475461.jpg)](assets/videos/61-dragono64v-475461.mp4) | [MP4](assets/videos/61-dragono64v-475461.mp4) |
+| 58 | [@NicolaManzini](https://x.com/NicolaManzini) | [threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo 1828 位列第 13，单场景成本仅约 $0.095。](https://x.com/NicolaManzini/status/2135567276946366864) | 16 | 2026-12-23 10:44 | [反推 prompt](prompts/NicolaManzini-366864.md) | [![Preview](assets/videos/53-NicolaManzini-366864.jpg)](assets/videos/53-NicolaManzini-366864.mp4) | [MP4](assets/videos/53-NicolaManzini-366864.mp4) |
+| 59 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷嘴，并带转速、排气温度、推力等遥测，以及点火、油门和部件检查面板。](https://x.com/Samking207/status/2135574012549902797) | 8 | 2026-12-23 11:11 | [反推 prompt](prompts/Samking207-902797.md) | [![Preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4) | [MP4](assets/videos/57-Samking207-902797.mp4) |
+| 60 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Rockefeller Rink」交互 3D 场景：约 3 分钟，点灯的挪威云杉圣诞树与金色普罗米修斯像、亮灯的摩天楼立面、Channel Gardens 白色灯光雕塑与喷泉，约 34 个彩色冬装滑冰者在冰面上滑行，飘雪并有冰面倒影；可切换 Plaza Vista、Rinkside、Channel Gardens、Prometheus、Aerial、Follow Skater 等机位，以及点亮圣诞树、暖金灯光、蓝调时刻等氛围。](https://x.com/Samking207/status/2135599209042628695) | 8 | 2026-12-23 12:51 | [反推 prompt](prompts/Samking207-628695.md) | [![Preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4) | [MP4](assets/videos/59-Samking207-628695.mp4) |
+| 61 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash 做的「CYTOVIEW」细胞生物学交互 3D 实验室：约 4 分钟，从白色洁净实验室走近科研数字显微镜，透过目镜观察一个活体尺度的人皮肤成纤维细胞；可切换明场、相差和荧光模式，左侧细胞器图谱可点选细胞核、核仁、线粒体、高尔基体等并查看说明，右侧可调 4×/10×/40×/100× 物镜、焦平面、切片、膜透明度和 DAPI/FITC/TRITC/Cy5 荧光通道，荧光模式下细胞核呈蓝色、胞质呈紫红色，线粒体与囊泡发红光。](https://x.com/Samking207/status/2135607714256494673) | 3 | 2026-12-23 13:25 | [反推 prompt](prompts/Samking207-649673.md) | [![Preview](assets/videos/60-Samking207-649673.jpg)](assets/videos/60-Samking207-649673.mp4) | [MP4](assets/videos/60-Samking207-649673.mp4) |
 
 
 ## Videos
@@ -552,7 +553,15 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/52-nawariokra-090652.mp4](assets/videos/52-nawariokra-090652.mp4)
 
-### 57. @NicolaManzini
+### 57. @dragono64v
+
+[Original post](https://x.com/dragono64v/status/2135609456654475461) · [反推 prompt](prompts/dragono64v-475461.md)
+
+[![Video preview](assets/videos/61-dragono64v-475461.jpg)](assets/videos/61-dragono64v-475461.mp4)
+
+[Video file: assets/videos/61-dragono64v-475461.mp4](assets/videos/61-dragono64v-475461.mp4)
+
+### 58. @NicolaManzini
 
 [Original post](https://x.com/NicolaManzini/status/2135567276946366864) · [反推 prompt](prompts/NicolaManzini-366864.md)
 
@@ -560,7 +569,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/53-NicolaManzini-366864.mp4](assets/videos/53-NicolaManzini-366864.mp4)
 
-### 58. @Samking207
+### 59. @Samking207
 
 [Original post](https://x.com/Samking207/status/2135574012549902797) · [反推 prompt](prompts/Samking207-902797.md)
 
@@ -568,7 +577,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/57-Samking207-902797.mp4](assets/videos/57-Samking207-902797.mp4)
 
-### 59. @Samking207
+### 60. @Samking207
 
 [Original post](https://x.com/Samking207/status/2135599209042628695) · [反推 prompt](prompts/Samking207-628695.md)
 
@@ -576,7 +585,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/59-Samking207-628695.mp4](assets/videos/59-Samking207-628695.mp4)
 
-### 60. @Samking207
+### 61. @Samking207
 
 [Original post](https://x.com/Samking207/status/2135607714256494673) · [反推 prompt](prompts/Samking207-649673.md)
 
@@ -902,13 +911,21 @@ nawariokra 用 Kimi 3.2 Flash 生成的又一个体素风巴黎 3D 立体模型�
 
 提示词：[反推 prompt](prompts/nawariokra-090652.md)
 
-### 42. [@NicolaManzini](https://x.com/NicolaManzini/status/2135567276946366864)
+### 42. [@dragono64v](https://x.com/dragono64v/status/2135609456654475461)
+
+dragono64v 用 Kimi K3.2 Flash 独立完成、以代码调用 Blender 建模且零外部素材的竖屏玻璃机械键盘组装动画：约 32 秒，透明玻璃上框、烟熏玻璃定位板和蓝色玻璃底壳从分离状态合拢，蓝色…
+
+提示词：[反推 prompt](prompts/dragono64v-475461.md)
+
+[![Video preview](assets/videos/61-dragono64v-475461.jpg)](assets/videos/61-dragono64v-475461.mp4)
+
+### 43. [@NicolaManzini](https://x.com/NicolaManzini/status/2135567276946366864)
 
 threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo…
 
 提示词：[反推 prompt](prompts/NicolaManzini-366864.md)
 
-### 43. [@Samking207](https://x.com/Samking207/status/2135574012549902797)
+### 44. [@Samking207](https://x.com/Samking207/status/2135574012549902797)
 
 Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷…
 
@@ -916,7 +933,7 @@ Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮�
 
 [![Video preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4)
 
-### 44. [@Samking207](https://x.com/Samking207/status/2135599209042628695)
+### 45. [@Samking207](https://x.com/Samking207/status/2135599209042628695)
 
 Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Rockefeller Rink」交互 3D 场景：约 3 分钟，点灯的挪威云杉圣诞树与金色普罗米修斯像、亮灯的摩天楼…
 
@@ -924,7 +941,7 @@ Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Roc
 
 [![Video preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4)
 
-### 45. [@Samking207](https://x.com/Samking207/status/2135607714256494673)
+### 46. [@Samking207](https://x.com/Samking207/status/2135607714256494673)
 
 Samking207 用 Kimi K3.2 Flash 做的「CYTOVIEW」细胞生物学交互 3D 实验室：约 4 分钟，从白色洁净实验室走近科研数字显微镜，透过目镜观察一个活体尺度的人皮肤成纤维细胞；可切换明场、相…
 
