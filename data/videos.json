@@ -209,6 +209,32 @@
     "prompt_inferred": false
   },
   {
+    "slug": "KimiProduct-001270",
+    "author": "KimiProduct",
+    "author_url": "https://x.com/KimiProduct",
+    "author_followers": 19144,
+    "post_url": "https://x.com/KimiProduct/status/2135710765047001270",
+    "created_at_utc": "2026-12-23T12:15:00.000Z",
+    "created_at_beijing": "2026-12-23 20:15",
+    "impressions": 13242,
+    "likes": 460,
+    "reposts": 29,
+    "bookmarks": 69,
+    "replies": 33,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135710034185379840/img/EvCJM3VieWj2Wuzj.jpg",
+    "one_liner": "Kimi's official showcase of a 2001: A Space Odyssey-style 3D orbital spaceport built from one prompt by Kimi K3.2 Flash: 109,154 lines of Three.js in about 50 minutes. The camera tours a vast station concourse of glass-and-steel walkways, monorail tracks and gantries beneath a huge ringed gas giant, passes a gate marked \"GATE A\", glides down a long glass corridor and finishes on a wide view of the orbital city with towers, ring habitats and spacecraft.",
+    "prompt": "Create a cinematic 3D orbital spaceport in the style of 2001: A Space Odyssey, built entirely in Three.js with procedural geometry and no external assets.\n\nScene & Environment:\n- A vast space station interior and exterior: multi-level concourses with glass walls, white and steel structural frames, elevated walkways, monorail tracks and docking gantries.\n- A huge ringed gas giant with banded orange and cream clouds fills the sky beyond the station windows, with stars and faint nebula haze.\n- Signage such as illuminated gate labels (e.g. \"GATE A\"), platform markings and small vehicles or pods moving along tracks.\n\nCamera & Animation:\n- A slow, continuous cinematic camera tour: start with a wide establishing view of the station under the planet, move through the concourse past platforms and gantries, glide down a long illuminated glass corridor toward a bright vanishing point, and end on a sweeping wide shot of the orbital city with towers, rotating ring habitats and docked spacecraft.\n\nLighting & Rendering:\n- Cool teal and steel-blue station lighting contrasted with the warm glow of the planet, emissive light strips, reflections on glass floors, atmospheric depth and film-like color grading.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/KimiProduct-001270.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/70-KimiProduct-001270.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "songjun-063897",
     "author": "songjun",
     "author_url": "https://x.com/songjun",
@@ -814,6 +840,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "N1njaCodex-442326",
+    "author": "N1njaCodex",
+    "author_url": "https://x.com/N1njaCodex",
+    "author_followers": 2103,
+    "post_url": "https://x.com/N1njaCodex/status/2135717763620442326",
+    "created_at_utc": "2026-12-23T12:42:49.000Z",
+    "created_at_beijing": "2026-12-23 20:42",
+    "impressions": 1436,
+    "likes": 37,
+    "reposts": 14,
+    "bookmarks": 19,
+    "replies": 24,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135717315962417152/img/K5War_5XyKvht3TN.jpg",
+    "one_liner": "\"Bloom Pool\", an interactive 3D pool with koi fish, floating flowers and water physics, built by N1njaCodex with the same prompt on Kimi K3.2 Flash (29 minutes, $1.12) and Claude Sonnet 5.6 (27 minutes, $3.39) and shown stacked for comparison. Both builds show a tiled pool on a sunny stone patio with potted plants and palms, big red, yellow, pink and white flowers floating on rippling water, and koi swimming between them.",
+    "prompt": "Build \"Bloom Pool\": an interactive 3D pool scene that runs in the browser, with koi fish, floating flowers and water physics.\n\nScene:\n- A rectangular swimming pool with a light tiled floor and a blue-and-white checkered tile border, set into a pale stone patio.\n- Potted olive trees and leafy plants around the pool, palm fronds casting soft shadows across the deck and water.\n- Large floating flowers (red, yellow, pink and white hibiscus-like blooms) drifting on the surface, and several koi (white with orange and red markings) swimming under and between them.\n\nWater & Interaction:\n- Animated water with refraction of the tiles below, caustic light patterns, ripples and small splashes when the koi move or the surface is disturbed.\n- Flowers bob and drift with the ripples.\n\nPresentation:\n- Top-down three-quarter camera, warm daylight, soft shadows, a clean title label \"Bloom Pool\" and small UI controls in the corners.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/N1njaCodex-442326.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/71-N1njaCodex-442326.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "dragono64v-475461",
     "author": "dragono64v",
     "author_url": "https://x.com/dragono64v",
@@ -1049,6 +1101,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "ivanfioravanti-741087",
+    "author": "ivanfioravanti",
+    "author_url": "https://x.com/ivanfioravanti",
+    "author_followers": 46527,
+    "post_url": "https://x.com/ivanfioravanti/status/2135756062095741087",
+    "created_at_utc": "2026-12-23T15:15:00.000Z",
+    "created_at_beijing": "2026-12-23 23:15",
+    "impressions": 800,
+    "likes": 7,
+    "reposts": 1,
+    "bookmarks": 3,
+    "replies": 3,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135743810197938176/img/xIp6KJMXrkp-U6kd.jpg",
+    "one_liner": "A reel of 24 voxel-art 3D worlds that ivanfioravanti had Kimi K3.2 Flash build with max reasoning, using Pi as the coding agent (5,746,223 output tokens, 97% KV-cache hit, 199 minutes wall time). The tour includes a medieval castle, a pirate cove, a floating sky island, a Mediterranean harbor, a jungle temple, a botanical conservatory with Victorian glass vaults, a coral reef galleon, a grand pier carnival, an orbital space station, a sakura train crossing, an alpine village and a bioluminescent cavern, each with its name and a one-line caption.",
+    "prompt": "Create a gallery of detailed voxel-art 3D worlds, each rendered in real time in the browser and presented as a miniature diorama with a title card and a short caption.\n\nWorlds (24 in total), for example:\n- Medieval Castle: stone walls and towers with blue roofs, autumn trees and a moat.\n- Pirate Cove, Floating Sky Island, Mediterranean Harbor, Jungle Temple, Treehouse Village, Cyberpunk Alley, Alpine Village, Venetian Canal.\n- Botanical Conservatory: Victorian glass vaults glowing at dusk.\n- Coral Reef & Sunken Ship, Desert Oasis, Japanese Onsen, Grand Pier Carnival, Dwarven Forge, Arctic Aurora Outpost, Orbital Space Station, Steampunk Clocktower, Solarpunk Terraces, Sakura Train Crossing, Volcanic Citadel, Ancient Library, Moroccan Souk, Bioluminescent Cavern.\n\nStyle & Presentation:\n- Chunky voxel geometry with rich, varied colors, small animated details (water, lights, flags, particles) and atmospheric skies that fit each theme (sunset, dusk, night).\n- Slow orbiting camera around each world, a smooth transition to the next, and an overlay with the world name, caption and stats.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/ivanfioravanti-741087.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/72-ivanfioravanti-741087.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "luksamuk-385752",
     "author": "luksamuk",
     "author_url": "https://x.com/luksamuk",
@@ -1071,6 +1149,32 @@
     "added": "2026-12-23",
     "video_files": [
       "assets/videos/50-luksamuk-385752.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "yibanban7293-605945",
+    "author": "yibanban7293",
+    "author_url": "https://x.com/yibanban7293",
+    "author_followers": 115,
+    "post_url": "https://x.com/yibanban7293/status/2135735485192605945",
+    "created_at_utc": "2026-12-23T13:53:14.000Z",
+    "created_at_beijing": "2026-12-23 21:53",
+    "impressions": 511,
+    "likes": 4,
+    "reposts": 2,
+    "bookmarks": 0,
+    "replies": 4,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135733873753636864/img/zSe65mrVfY2O2-dg.jpg",
+    "one_liner": "A big-wave surfing game that yibanban7293 asked Kimi K3.2 Flash to build, with no game engine, just raw code and math, running fully in the browser. A surfer rides inside a towering turquoise barrel wave while a whale swims through the wave beside them; the camera follows the ride along the wave face, then shows the surfer launching off the lip into the air above the breaking crest, with a pastel sky and soft clouds.",
+    "prompt": "Build a browser surfing game with a giant wave and a whale swimming inside the wave, using raw code and math only (no game engine, no external assets).\n\nScene:\n- A huge curling ocean wave with a translucent turquoise barrel, white foam and spray along the crest, and a deep blue-green face.\n- A stylized surfer on a board riding along the wave face and inside the barrel.\n- A large whale swimming inside the wave, visible through the water beside the surfer, later breaching near the crest.\n- A soft pastel sky with peach and blue gradients and fluffy clouds, distant mountains on the horizon.\n\nGameplay & Camera:\n- The surfer carves up and down the wave, gets launched off the lip and performs an aerial rotation before landing.\n- A dynamic camera that follows the surfer, moving from inside the barrel to a side view of the breaking wave.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/yibanban7293-605945.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/73-yibanban7293-605945.mp4"
     ],
     "prompt_inferred": true
   },
@@ -1700,6 +1804,32 @@
     "prompt_inferred": false
   },
   {
+    "slug": "EamonMcKiernan5-415638",
+    "author": "EamonMcKiernan5",
+    "author_url": "https://x.com/EamonMcKiernan5",
+    "author_followers": 96,
+    "post_url": "https://x.com/EamonMcKiernan5/status/2135726221778415638",
+    "created_at_utc": "2026-12-23T13:16:25.000Z",
+    "created_at_beijing": "2026-12-23 21:16",
+    "impressions": 39,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135725158170034176/img/x2eUq4BJUoh4Bxd4.jpg",
+    "one_liner": "\"The Chestnut Orchid\", a steep miniature chestnut orchard with a zigzag downhill path, comparing Kimi K3.2 Flash (left) and DeepSeek V4.1 Flash 1214 (right) by EamonMcKiernan5. Autumn chestnut trees, a small red-roofed hut and stone retaining walls sit on a cutaway block of earth; the author preferred Kimi's build, saying it made a more convincing orchard. This entry stores the Kimi K3.2 Flash video.",
+    "prompt": "Build a steep miniature chestnut orchard with a zigzag downhill path... A burst seed case drops its chestnuts onto the upper turn, sending them on different journeys through grass, grit and a shallow rill... One nut lands at the bottom of the path...",
+    "prompt_partial": true,
+    "prompt_source": "https://x.com/EamonMcKiernan5/status/2135726224739631549",
+    "prompt_file": "prompts/EamonMcKiernan5-415638.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/75-EamonMcKiernan5-415638.mp4"
+    ],
+    "prompt_inferred": false
+  },
+  {
     "slug": "DAssetBuzz-241793",
     "author": "DAssetBuzz",
     "author_url": "https://x.com/DAssetBuzz",
@@ -1752,6 +1882,58 @@
     "prompt_inferred": true
   },
   {
+    "slug": "EamonMcKiernan5-648787",
+    "author": "EamonMcKiernan5",
+    "author_url": "https://x.com/EamonMcKiernan5",
+    "author_followers": 96,
+    "post_url": "https://x.com/EamonMcKiernan5/status/2135737692570648787",
+    "created_at_utc": "2026-12-23T14:02:00.000Z",
+    "created_at_beijing": "2026-12-23 22:02",
+    "impressions": 29,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135726594589110272/img/hy368r0X63jF013b.jpg",
+    "one_liner": "\"Hail at the Sunflower Bowl\", a miniature of terraced sunflowers with a potting shed and a summer hail shaft passing through sunshine, comparing Kimi K3.2 Flash (left, Kimi Code) and DeepSeek V4.1 Flash 1214 (right) by EamonMcKiernan5. Hailstones fall over rows of sunflowers, bounce off the shed roof and collect near a grassy ditch while a grey cloud shades the upper rows. The author called the two builds pretty much tied, giving Kimi the edge only because its land was more bowl-shaped. This entry stores the Kimi K3.2 Flash video.",
+    "prompt": "# Hail at the Sunflower Bowl\n\nCreate a bowl of terraced sunflowers with a potting shed and a solitary summer hail shaft passing through sunshine. A white stripe of hailstones briefly traces the slope all the way down to a grassy ditch.\n\n## The miniature\n\nMake a photorealistic real-time Three.js mini-world diorama. Give the bounded landscape a connected top, volumetric sides and a finished back. Compose it to fill roughly three quarters of the opening view. Use one daylight sun, soft sky fill and contact shadows consistent with terrain and structures. Shape one side into high sunny rows and another into a sheltered hollow. Put a zinc roof on the shed, a rain barrel at its corner and a scarecrow whose straw hands clear the plants.\n\n## Daylight and materials\n\nChoose a sunlit afternoon immediately after a warm spell. White hail is distinct from the yellow flower rays. Let a grey cloud shade just the upper rows while the lower bank stays in direct sun.\n\n## Environmental motion\n\n- Launch hailstones from a travelling patch aloft. Bounce them sharply from zinc, damp them on wet soil and deflect them from broad leaves. Stones roll down roof channels and collect above the ditch grass.\n- A sunflower head struck hard should nod and recover with stem damping. Clustered hail melts faster on warm bare soil than in the shaded ditch. Route the resulting small trickles downhill without flooding dry upper rows.\n\n## Cinematic camera\n\nStart across the grassy ditch with the roof and the cloud shaft in the same frame. Continue the orbit past the open side of the shed to reveal the sheltered strip of dry ground.\n\nStart with **Cinematic** on. Move the camera through a continuous **360° orbit** around a fixed point at the visual centre of the diorama, one full revolution about every 90 seconds. Use an elevated orthographic three-quarter view, stable radius, level horizon and constant angular speed through the loop seam. Keep the entire miniature framed with a little sky or breathing room on every bearing. Keep terrain, sunlight, weather and simulation in world coordinates.\n\nShow a labelled **Cinematic** toggle. Dragging takes over with damped manual orbit. Wheel or pinch zooms within bounds. Re-enabling Cinematic eases back onto the circle from the current bearing. **Reset View** restores the opening composition. Camera controls must preserve the current physical state.\n\n## Physics check\n\nAdd “Repeat hail pass”. The roof should rattle before the stones dropped from its eaves land in the barrel. Check that a leaf shields the soil directly beneath it from some impacts.\n\n## Build and output\n\nDeliver one self-contained HTML file that opens locally and works offline. Inline the actual Three.js runtime, scene code, shaders, UI and styles. Generate every mesh, texture, sky, reflection environment and particle in code. Use no external assets, runtime downloads, companion files or build step for the viewer.\n\nUse a fixed seed for placement and repeatable forcing. Advance physics independently of render rate. Instance fine vegetation, reuse particles and cap pixel ratio. Start with the scene alive and demonstrate its main event automatically. Allow the viewer to repeat the physics check. If browser testing is available, inspect the event from both sides and run Cinematic through a complete revolution and a manual takeover. Return only the finished HTML.",
+    "prompt_partial": false,
+    "prompt_source": "https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-hail-at-the-sunflower-bowl",
+    "prompt_file": "prompts/EamonMcKiernan5-648787.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/76-EamonMcKiernan5-648787.mp4"
+    ],
+    "prompt_inferred": false
+  },
+  {
+    "slug": "EamonMcKiernan5-220422",
+    "author": "EamonMcKiernan5",
+    "author_url": "https://x.com/EamonMcKiernan5",
+    "author_followers": 96,
+    "post_url": "https://x.com/EamonMcKiernan5/status/2135755058306220422",
+    "created_at_utc": "2026-12-23T15:11:00.000Z",
+    "created_at_beijing": "2026-12-23 23:11",
+    "impressions": 23,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135752559608438784/img/ieiPzUcNjzp7eCCx.jpg",
+    "one_liner": "\"Attic Railway\", a one-shot Blender scene comparing Kimi K3.2 Flash (left, Kimi Code) and DeepSeek V4.1 Flash 1214 (right) by EamonMcKiernan5: an 18 x 12 m loft above an old seaside hotel, almost filled by a handmade model railway. The camera drops to the height of a model engine, travels past a little harbour town with boats, a tunnel and station buildings, and rises to show the timber roof trusses, tools and shelves. The author found DeepSeek's scene tighter and darker, more like an attic. This entry stores the Kimi K3.2 Flash video.",
+    "prompt": "Explore a real 18 × 12 m loft above an old seaside hotel, almost filled by a handmade railway... the lens descends to the height of a model engine, travels through its little harbour town and rises to reveal the joinery, tools and roof trusses that contain it.",
+    "prompt_partial": true,
+    "prompt_source": "https://x.com/EamonMcKiernan5/status/2135755062626406722",
+    "prompt_file": "prompts/EamonMcKiernan5-220422.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/77-EamonMcKiernan5-220422.mp4"
+    ],
+    "prompt_inferred": false
+  },
+  {
     "slug": "yongchunqiu-zEEpb",
     "author": "詠椿湫",
     "author_url": "https://space.bilibili.com/30770914",
@@ -1802,5 +1984,31 @@
       "assets/videos/65-Samking207-926893.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "Norwakar-729503",
+    "author": "Norwakar",
+    "author_url": "https://x.com/Norwakar",
+    "author_followers": 251,
+    "post_url": "https://x.com/Norwakar/status/2135742281294729503",
+    "created_at_utc": "2026-12-23T14:20:14.000Z",
+    "created_at_beijing": "2026-12-23 22:20",
+    "impressions": 6,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135736603687686144/img/zagcsn1q61lbIs8n.jpg",
+    "one_liner": "A voxel pagoda garden that Norwakar had Kimi K3.2 Flash build as one self-contained HTML file: a floating island with a five-story red-and-green pagoda, cherry blossom trees, autumn trees and a bridge, with more than 60,492 voxels, swimming koi, falling petals and a day-to-night lantern mode. No CDN, so it opens offline in Chrome.",
+    "prompt": "Design and create a very creative, elaborate, and detailed voxel art scene of a pagoda in a beautiful garden with trees, including some cherry blossoms. Make the scene impressive and varied and use colorful voxels.",
+    "prompt_partial": false,
+    "prompt_source": "https://x.com/Norwakar/status/2135742284268499250",
+    "prompt_file": "prompts/Norwakar-729503.md",
+    "has_prompt": true,
+    "added": "2026-12-24",
+    "video_files": [
+      "assets/videos/74-Norwakar-729503.mp4"
+    ],
+    "prompt_inferred": false
   }
 ]
