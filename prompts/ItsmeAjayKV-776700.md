@@ -3,12 +3,12 @@
 [Original post](https://x.com/ItsmeAjayKV/status/2135458758851776700)
 
 - **Author:** [@ItsmeAjayKV](https://x.com/ItsmeAjayKV)
-- **Posted:** 2026-12-23 03:33 (北京时间)
+- **Posted:** 2026-12-22 19:33 UTC
 - **Metrics:** 797 views · 21 likes · 1 reposts · 2 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames and post description; not an author-published prompt. The post says the scene was made in a single turn with Kimi K3.2 Flash through Kimi Code, and neither the post nor its thread published the prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames and post description; not an author-published prompt. The post says the scene was made in a single turn with Kimi K3.2 Flash through Kimi Code, and neither the post nor its thread published the prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create an isometric low-poly 3D coastal diorama titled "REEF POINT", presented as a miniature cutaway block with layered earth sides, like a museum display model.

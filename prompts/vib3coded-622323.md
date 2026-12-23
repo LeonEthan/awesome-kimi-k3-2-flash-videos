@@ -3,7 +3,7 @@
 [Original post](https://x.com/vib3coded/status/2135306925256622323) · [Prompt source](https://x.com/vib3coded/status/2135307386181091740)
 
 - **Author:** [@vib3coded](https://x.com/vib3coded)
-- **Posted:** 2026-12-22 17:30 (北京时间)
+- **Posted:** 2026-12-22 09:30 UTC
 - **Metrics:** 452 views · 25 likes · 11 reposts · 15 bookmarks
 
 > Note: Posted by the author in a reply in the same thread, introduced with the line "PROMPT". That introductory line is not part of the prompt and is left out here. The video is a stacked comparison made with the same prompt: Kimi K3.2 Flash on top (27 minutes, $0.97), GPT-6.3 Astra below (16 minutes, $4.32).

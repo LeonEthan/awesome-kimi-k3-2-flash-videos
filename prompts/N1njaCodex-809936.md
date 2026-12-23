@@ -3,7 +3,7 @@
 [Original post](https://x.com/N1njaCodex/status/2135326654616809936) · [Prompt source](https://x.com/N1njaCodex/status/2135333071947809123)
 
 - **Author:** [@N1njaCodex](https://x.com/N1njaCodex)
-- **Posted:** 2026-12-22 18:48 (北京时间)
+- **Posted:** 2026-12-22 10:48 UTC
 - **Metrics:** 374 views · 20 likes · 10 reposts · 15 bookmarks
 
 > Note: Posted by the author in a reply in the same thread, answering "Can you share the prompt?". The source text has no line breaks; the blank lines between sections are restored from the double spaces in that text, and the wording is otherwise verbatim. The video is a browser 3D pixel-art flight simulator ("Dusk sim") made with Kimi K3.2 Flash in 18 minutes for $0.87.

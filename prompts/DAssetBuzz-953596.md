@@ -3,12 +3,12 @@
 [Original post](https://x.com/DAssetBuzz/status/2135235188581953596)
 
 - **Author:** [@DAssetBuzz](https://x.com/DAssetBuzz)
-- **Posted:** 2026-12-22 12:45 (北京时间)
+- **Posted:** 2026-12-22 04:45 UTC
 - **Metrics:** 29 views · 1 likes · 1 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create an interactive 3D product showcase in Three.js for a modern contact lens case against a clean off-white studio background.

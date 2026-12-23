@@ -3,12 +3,12 @@
 [Original post](https://x.com/VersunPan/status/2135215255538356646)
 
 - **Author:** [@VersunPan](https://x.com/VersunPan)
-- **Posted:** 2026-12-22 11:26 (北京时间)
+- **Posted:** 2026-12-22 03:26 UTC
 - **Metrics:** 382 views · 3 likes · 0 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create an interactive stylized 3D scene of a panda and a pelican riding a tandem bicycle along a seaside promenade.

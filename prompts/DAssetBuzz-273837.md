@@ -3,12 +3,12 @@
 [Original post](https://x.com/DAssetBuzz/status/2135244075813273837)
 
 - **Author:** [@DAssetBuzz](https://x.com/DAssetBuzz)
-- **Posted:** 2026-12-22 13:20 (北京时间)
+- **Posted:** 2026-12-22 05:20 UTC
 - **Metrics:** 22 views · 1 likes · 1 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Build a playable first-person 3D four-target archery time-trial game in Three.js with a clean low-poly outdoor aesthetic.

@@ -3,12 +3,12 @@
 [Original post](https://x.com/madebygem/status/2135583495548207524)
 
 - **Author:** [@madebygem](https://x.com/madebygem)
-- **Posted:** 2026-12-23 11:49 (北京时间)
+- **Posted:** 2026-12-23 03:49 UTC
 - **Metrics:** 38 views · 1 like · 0 reposts · 0 bookmarks
 
-> Note: **反推 prompt（Reverse-engineered prompt）** — The creator said the playable 3D game Capybara Pond Hop was made with Kimi K3.2 Flash on its own, with no extra tools, in about 100 minutes, and did not publish the prompt. The prompt below is inferred from the video frames.
+> Note: **Reverse-engineered prompt.** The creator said the playable 3D game Capybara Pond Hop was made with Kimi K3.2 Flash on its own, with no extra tools, in about 100 minutes, and did not publish the prompt. The prompt below is inferred from the video frames.
 
-## Prompt (反推)
+## Prompt (Reverse-engineered)
 
 ~~~text
 Create a playable one-finger 3D mini-game called "Capybara Pond Hop", shown in portrait, with a slightly elevated camera looking down over a pond.

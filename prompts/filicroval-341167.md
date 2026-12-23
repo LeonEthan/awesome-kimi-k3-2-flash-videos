@@ -3,12 +3,12 @@
 [Original post](https://x.com/filicroval/status/2135519251511341167)
 
 - **Author:** [@filicroval](https://x.com/filicroval)
-- **Posted:** 2026-12-23 07:34 (北京时间)
+- **Posted:** 2026-12-22 23:34 UTC
 - **Metrics:** 713 views · 6 likes · 0 reposts · 1 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames and post description; not an author-published prompt. The post compares Kimi K3.2 Flash with DeepSeek V4.1 Flash 1214 in a stacked video, with Kimi K3.2 Flash on top, and says Kimi ran at about 300 tok/s; neither the post nor its reply published the prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames and post description; not an author-published prompt. The post compares Kimi K3.2 Flash with DeepSeek V4.1 Flash 1214 in a stacked video, with Kimi K3.2 Flash on top, and says Kimi ran at about 300 tok/s; neither the post nor its reply published the prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a voxel-art 3D animated short titled "CAT-ASTROPHE", starring a voxel orange tabby cat, set in a cozy kitchen.

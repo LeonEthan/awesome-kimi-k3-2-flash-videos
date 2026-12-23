@@ -3,12 +3,12 @@
 [Original post](https://x.com/notjazii/status/2135360308541817155)
 
 - **Author:** [@notjazii](https://x.com/notjazii)
-- **Posted:** 2026-12-22 21:02 (北京时间)
+- **Posted:** 2026-12-22 13:02 UTC
 - **Metrics:** 2,496 views · 81 likes · 2 reposts · 3 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create an interactive, realistic 3D koi pond in a Japanese garden, running in the browser, with every model, texture, and sound generated procedurally and no external assets.

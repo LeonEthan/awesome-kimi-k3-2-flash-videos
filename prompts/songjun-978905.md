@@ -3,12 +3,12 @@
 [Original post](https://x.com/songjun/status/2135199654379978905)
 
 - **Author:** [@songjun](https://x.com/songjun)
-- **Posted:** 2026-12-22 10:24 (北京时间)
+- **Posted:** 2026-12-22 02:24 UTC
 - **Metrics:** 2,106 views · 16 likes · 1 reposts · 1 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt. The task line shown in the on-screen prompt bar of the recording is used as the core instruction; the rest is inferred from what the videos show.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt. The task line shown in the on-screen prompt bar of the recording is used as the core instruction; the rest is inferred from what the videos show.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Build a playable, GTA 6-inspired open-world game for the web with an original city.

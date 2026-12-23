@@ -3,12 +3,12 @@
 [Original post](https://x.com/xbh_artist/status/2135218109476917680)
 
 - **Author:** [@xbh_artist](https://x.com/xbh_artist)
-- **Posted:** 2026-12-22 11:37 (北京时间)
+- **Posted:** 2026-12-22 03:37 UTC
 - **Metrics:** 367 views · 6 likes · 0 reposts · 1 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a first-person XR scene in Unity of Starman's point of view, sitting in the cockpit of a red Tesla Roadster drifting through space.

@@ -3,7 +3,7 @@
 [Original post](https://x.com/EamonMcKiernan5/status/2135381439269003757) · [Prompt source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-great-wall)
 
 - **Author:** [@EamonMcKiernan5](https://x.com/EamonMcKiernan5)
-- **Posted:** 2026-12-22 22:26 (北京时间)
+- **Posted:** 2026-12-22 14:26 UTC
 - **Metrics:** 124 views · 0 likes · 0 reposts · 0 bookmarks
 
 > Note: Published by the creator on the linked model testing gallery page, which says the prompt was captured from Kimi Code session `0d0073baf76444d9e89a3f53` (1 h 38 m first pass, 1 follow-up, 2 h 5 m total). Copied verbatim. The post compares Kimi K3.2 Flash (left, Kimi Code) against DeepSeek V4.1 Flash 1214 (right); the video stored here is the Kimi K3.2 Flash build, the first of the two videos on the post.

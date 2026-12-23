@@ -3,12 +3,12 @@
 [Original post](https://x.com/crystalsssup/status/2135304031421526017)
 
 - **Author:** [@crystalsssup](https://x.com/crystalsssup)
-- **Posted:** 2026-12-22 17:18 (北京时间)
+- **Posted:** 2026-12-22 09:18 UTC
 - **Metrics:** 468 views · 21 likes · 2 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt. The creator says Kimi K3.1 Pro designed the world and mapped out the prompts, while 15 Kimi K3.2 Flash subagents built the scenes in parallel ([scene breakdown](https://x.com/crystalsssup/status/2135304036727521597)). The video is a pastel clockwork amusement-park world: a glass snow globe holding a miniature ferris wheel, a glass sphere with a carousel horse, a night fairground with a glowing pink ferris wheel, carousel and pastel castle, and a giant astronomical clock with gears, rings and two clock towers around a small town diorama.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt. The creator says Kimi K3.1 Pro designed the world and mapped out the prompts, while 15 Kimi K3.2 Flash subagents built the scenes in parallel ([scene breakdown](https://x.com/crystalsssup/status/2135304036727521597)). The video is a pastel clockwork amusement-park world: a glass snow globe holding a miniature ferris wheel, a glass sphere with a carousel horse, a night fairground with a glowing pink ferris wheel, carousel and pastel castle, and a giant astronomical clock with gears, rings and two clock towers around a small town diorama.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a cinematic 3D fly-through of a pastel clockwork amusement park built like a giant astronomical clock.

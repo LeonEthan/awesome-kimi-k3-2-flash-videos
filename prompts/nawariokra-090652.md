@@ -3,12 +3,12 @@
 [Original post](https://x.com/nawariokra/status/2135558952675090652)
 
 - **Author:** [@nawariokra](https://x.com/nawariokra)
-- **Posted:** 2026-12-23 10:11 (北京时间)
+- **Posted:** 2026-12-23 02:11 UTC
 - **Metrics:** 14 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames and post description; not an author-published prompt. The post says "Another Eiffel Tower voxel diorama from Kimi 3.2 Flash!! It create many various object -- quite detailed, nice sky, spectacular fireworks, the garden, ferris wheel, chatredal etc!". Neither the post nor its thread published the prompt text; the chapter titles are read from the on-screen caption cards.
+> Note: Reverse-engineered prompt. Inferred from the video frames and post description; not an author-published prompt. The post says "Another Eiffel Tower voxel diorama from Kimi 3.2 Flash!! It create many various object -- quite detailed, nice sky, spectacular fireworks, the garden, ferris wheel, chatredal etc!". Neither the post nor its thread published the prompt text; the chapter titles are read from the on-screen caption cards.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a cinematic voxel-art 3D tour, about 90 seconds, of the Eiffel Tower and Paris at night, with the camera gliding through a sequence of titled chapters and fireworks over the city.

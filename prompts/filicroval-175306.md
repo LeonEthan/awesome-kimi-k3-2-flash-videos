@@ -3,12 +3,12 @@
 [Original post](https://x.com/filicroval/status/2135486259636175306)
 
 - **Author:** [@filicroval](https://x.com/filicroval)
-- **Posted:** 2026-12-23 05:22 (北京时间)
+- **Posted:** 2026-12-22 21:22 UTC
 - **Metrics:** 1035 views · 9 likes · 0 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames and post description; not an author-published prompt. The post compares Kimi K3.2 Flash with DeepSeek V4.1 Flash 1214 in a stacked video, with Kimi K3.2 Flash on top; neither the post nor its reply published the prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames and post description; not an author-published prompt. The post compares Kimi K3.2 Flash with DeepSeek V4.1 Flash 1214 in a stacked video, with Kimi K3.2 Flash on top; neither the post nor its reply published the prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a charming voxel-art 3D animated short of a pelican riding a bicycle around a lush tropical island.

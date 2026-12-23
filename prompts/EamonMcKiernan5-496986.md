@@ -3,7 +3,7 @@
 [Original post](https://x.com/EamonMcKiernan5/status/2135393422626496986) · [Prompt source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-sunflower-labyrinth)
 
 - **Author:** [@EamonMcKiernan5](https://x.com/EamonMcKiernan5)
-- **Posted:** 2026-12-22 23:14 (北京时间)
+- **Posted:** 2026-12-22 15:14 UTC
 - **Metrics:** 94 views · 0 likes · 0 reposts · 0 bookmarks
 
 > Note: Published by the creator on the linked model testing gallery page, which says the prompt was captured from Kimi Code session `428368391ca7c733d6e960de` (2 min first pass, 1 follow-up, 1 h 18 m total). Copied verbatim. The post compares Kimi K3.2 Flash (left, Kimi Code) against DeepSeek V4.1 Flash 1214 (right); the video stored here is the Kimi K3.2 Flash build, the first of the two videos on the post.

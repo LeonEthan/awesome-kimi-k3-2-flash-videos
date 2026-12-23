@@ -3,15 +3,15 @@
 [Original post](https://x.com/bengtatsu/status/2135261869413896578)
 
 - **Author:** [@bengtatsu](https://x.com/bengtatsu)
-- **Posted:** 2026-12-22 14:31 (北京时间)
+- **Posted:** 2026-12-22 06:31 UTC
 - **Metrics:** 17 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt. The post describes the work as “Kimi K3.2 Flash (Max) · Kimi Code”, a roughly 100-second narrated cinematic titled 《奇點回歸起點》.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt. The post describes the work as “Kimi K3.2 Flash (Max) · Kimi Code”, a roughly 100-second narrated cinematic titled "The Singularity Returns to the Origin" (in Chinese).
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
-Create a cinematic, narrated 3D sequence titled 《奇點回歸起點》 ("The Singularity Returns to the Origin"), about 100 seconds, letterboxed, with Traditional Chinese subtitles along the bottom.
+Create a cinematic, narrated 3D sequence titled "The Singularity Returns to the Origin" (shown in Traditional Chinese on screen), about 100 seconds, letterboxed, with Traditional Chinese subtitles along the bottom.
 
 Tell the story of the universe from the beginning and back again as one continuous camera journey:
 - Open on darkness and a single point of light, then a bright flash and a fiery expanding burst.

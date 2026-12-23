@@ -3,12 +3,12 @@
 [Original post](https://x.com/KimiProduct/status/2135325504219812092)
 
 - **Author:** [@KimiProduct](https://x.com/KimiProduct)
-- **Posted:** 2026-12-22 18:44 (北京时间)
+- **Posted:** 2026-12-22 10:44 UTC
 - **Metrics:** 618 views · 20 likes · 3 reposts · 4 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames and post description; not an author-published prompt. The official Kimi post describes a Van Gogh-style oil-painted 3D town built in pure code with 0 external 3D models & textures, 188 procedurally generated buildings, and 22 custom shaders for brushstrokes and impasto, generated from a reference image.
+> Note: Reverse-engineered prompt. Inferred from the video frames and post description; not an author-published prompt. The official Kimi post describes a Van Gogh-style oil-painted 3D town built in pure code with 0 external 3D models & textures, 188 procedurally generated buildings, and 22 custom shaders for brushstrokes and impasto, generated from a reference image.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Build an interactive, pure-code 3D Van Gogh-style oil-painted winter coastal town in Three.js / WebGL with zero external 3D models or image textures.

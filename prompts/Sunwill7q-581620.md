@@ -3,12 +3,12 @@
 [Original post](https://x.com/Sunwill7q/status/2135659399318581620)
 
 - **Author:** [@Sunwill7q](https://x.com/Sunwill7q)
-- **Posted:** 2026-12-23 16:50 (北京时间)
+- **Posted:** 2026-12-23 08:50 UTC
 - **Metrics:** 54 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: **反推 prompt（Reverse-engineered prompt）** — The creator said they generated this interactive 3D wind-swept grass and clothesline diorama using Kimi K3.2 Flash via Doubao (taking ~40 minutes) and did not publish the prompt. The prompt below is inferred from the video frames.
+> Note: **Reverse-engineered prompt.** The creator said they generated this interactive 3D wind-swept grass and clothesline diorama using Kimi K3.2 Flash via Doubao (taking ~40 minutes) and did not publish the prompt. The prompt below is inferred from the video frames.
 
-## Prompt (反推)
+## Prompt (Reverse-engineered)
 
 ~~~text
 Build an interactive 3D isometric diorama in Three.js depicting a lush sunlit square patch of wind-swept grass with a wooden clothesline and real-time cloth physics.

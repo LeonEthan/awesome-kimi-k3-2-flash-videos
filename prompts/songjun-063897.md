@@ -3,12 +3,12 @@
 [Original post](https://x.com/songjun/status/2135197804910063897)
 
 - **Author:** [@songjun](https://x.com/songjun)
-- **Posted:** 2026-12-22 10:16 (北京时间)
+- **Posted:** 2026-12-22 02:16 UTC
 - **Metrics:** 6,138 views · 30 likes · 0 reposts · 3 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt. The task line shown in the on-screen prompt bar of the recording is used as the core instruction; the rest is inferred from what the videos show.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt. The task line shown in the on-screen prompt bar of the recording is used as the core instruction; the rest is inferred from what the videos show.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Use Three.js to create a Porsche 911 GTS racing a Lamborghini Urus on a circuit.

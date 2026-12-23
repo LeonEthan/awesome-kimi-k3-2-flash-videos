@@ -3,12 +3,12 @@
 [Original post](https://x.com/DAssetBuzz/status/2135373341305241793)
 
 - **Author:** [@DAssetBuzz](https://x.com/DAssetBuzz)
-- **Posted:** 2026-12-22 21:54 (北京时间)
+- **Posted:** 2026-12-22 13:54 UTC
 - **Metrics:** 11 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a cinematic 3D pirate ship sailing across a stylized ocean at sunset.

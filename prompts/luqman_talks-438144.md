@@ -3,12 +3,12 @@
 [Original post](https://x.com/luqman_talks/status/2135282230813438144)
 
 - **Author:** [@luqman_talks](https://x.com/luqman_talks)
-- **Posted:** 2026-12-22 15:52 (北京时间)
+- **Posted:** 2026-12-22 07:52 UTC
 - **Metrics:** 14 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt. The post says Kimi K3.2 Flash wrote the Blender code for this Eiffel Tower build, from the 1887 foundations to the lit-up tower today.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt. The post says Kimi K3.2 Flash wrote the Blender code for this Eiffel Tower build, from the 1887 foundations to the lit-up tower today.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a 3D Blender animation, about 13 seconds, showing the construction of the Eiffel Tower from 1887 to the present, with dated captions in the lower left.

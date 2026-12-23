@@ -3,12 +3,12 @@
 [Original post](https://x.com/N1njaCodex/status/2135418435823976787)
 
 - **Author:** [@N1njaCodex](https://x.com/N1njaCodex)
-- **Posted:** 2026-12-23 00:53 (北京时间)
+- **Posted:** 2026-12-22 16:53 UTC
 - **Metrics:** 70 views · 9 likes · 7 reposts · 9 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames; not an author-published prompt.
+> Note: Reverse-engineered prompt. Inferred from the video frames; not an author-published prompt.
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create an interactive voxel world inside a horizontal glass bottle, running in the browser.

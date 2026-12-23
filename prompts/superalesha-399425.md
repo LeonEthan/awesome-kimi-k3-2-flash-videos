@@ -3,12 +3,12 @@
 [Original post](https://x.com/superalesha/status/2135257579261399425) · [Telemetry reply](https://x.com/superalesha/status/2135257581861871737)
 
 - **Author:** [@superalesha](https://x.com/superalesha)
-- **Posted:** 2026-12-22 14:14 (北京时间)
+- **Posted:** 2026-12-22 06:14 UTC
 - **Metrics:** 656 views · 11 likes · 1 reposts · 1 bookmarks
 
-> Note: 反推 prompt（非作者公开原文）。Inferred from the video frames and the author's thread; not an author-published prompt. The author notes running 42 fully autonomous single-file HTML builds (WebGL2 / Three.js / Canvas2D) with Kimi K3.2 Flash in Claude Code ($0.72 median cost per scene across 30 completed runs, 98.6% cache hit rate).
+> Note: Reverse-engineered prompt. Inferred from the video frames and the author's thread; not an author-published prompt. The author notes running 42 fully autonomous single-file HTML builds (WebGL2 / Three.js / Canvas2D) with Kimi K3.2 Flash in Claude Code ($0.72 median cost per scene across 30 completed runs, 98.6% cache hit rate).
 
-## 反推 prompt
+## Reverse-engineered prompt
 
 ~~~text
 Create a collection of self-contained, single-file HTML visual artworks using WebGL2, Three.js, and custom GLSL shaders (with zero external image or 3D model assets), each rendered interactively in the browser with cinematic lighting, camera motion, and procedural detail.

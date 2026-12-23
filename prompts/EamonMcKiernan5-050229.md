@@ -3,7 +3,7 @@
 [Original post](https://x.com/EamonMcKiernan5/status/2135365092464050229) · [Prompt source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-the-pagoda)
 
 - **Author:** [@EamonMcKiernan5](https://x.com/EamonMcKiernan5)
-- **Posted:** 2026-12-22 21:21 (北京时间)
+- **Posted:** 2026-12-22 13:21 UTC
 - **Metrics:** 67 views · 1 likes · 0 reposts · 0 bookmarks
 
 > Note: Published by the creator on the linked model testing gallery page, which says the prompt was captured from Kimi Code session `53ca535f5d17ba0454e4ac79` (1 h 38 m first pass, 1 follow-up, 2 h 33 m total). Copied verbatim.

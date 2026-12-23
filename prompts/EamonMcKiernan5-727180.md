@@ -3,7 +3,7 @@
 [Original post](https://x.com/EamonMcKiernan5/status/2135529793831727180) · [Prompt source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-the-divers-of-apricot-cove)
 
 - **Author:** [@EamonMcKiernan5](https://x.com/EamonMcKiernan5)
-- **Posted:** 2026-12-23 08:15 (北京时间)
+- **Posted:** 2026-12-23 00:15 UTC
 - **Metrics:** 15 views · 0 likes · 0 reposts · 0 bookmarks
 
 > Note: Published by the creator on the linked model testing gallery page, which says the prompt was captured from the Kimi Code session (2 follow-ups). Copied verbatim. The post shows Kimi K3.2 Flash (Kimi Code) against DeepSeek V4.1 Flash 1214; the video stored here is the Kimi K3.2 Flash build "The Divers of Apricot Cove", the first of the two videos on the post.

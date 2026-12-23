@@ -3,12 +3,12 @@
 [Original post](https://x.com/NicolaManzini/status/2135567276946366864) · [threejseval model page](https://threejseval.com/models/kimi-k3.2-flash-high)
 
 - **Author:** [@NicolaManzini](https://x.com/NicolaManzini)
-- **Posted:** 2026-12-23 10:44 (北京时间)
+- **Posted:** 2026-12-23 02:44 UTC
 - **Metrics:** 16 views · 0 likes · 0 reposts · 0 bookmarks
 
-> Note: **反推 prompt（Reverse-engineered prompt）** — The creator posted a showcase reel of Kimi K3.2 Flash (High) scenes from the `threejseval` blind human Three.js benchmark (Sailboat, Falcon 9, Chess, Robot Arm, Boeing 747; ranked #13 at Elo 1828 on 111 votes, ~$0.095/scene) without publishing the exact benchmark prompts in the post. The prompt below is inferred from the five scenes shown in the video.
+> Note: **Reverse-engineered prompt.** The creator posted a showcase reel of Kimi K3.2 Flash (High) scenes from the `threejseval` blind human Three.js benchmark (Sailboat, Falcon 9, Chess, Robot Arm, Boeing 747; ranked #13 at Elo 1828 on 111 votes, ~$0.095/scene) without publishing the exact benchmark prompts in the post. The prompt below is inferred from the five scenes shown in the video.
 
-## Prompt (反推)
+## Prompt (Reverse-engineered)
 
 ~~~text
 Build a collection of standalone, real-time interactive 3D Three.js showcase scenes (threejseval benchmark suite) demonstrating geometric accuracy, physically based materials, lighting, and camera framing across diverse subjects:
