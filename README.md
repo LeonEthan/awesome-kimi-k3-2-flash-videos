@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **59 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 44 with a prompt inferred from the video frames
-- **59** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **44** inferred
+- **60 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 45 with a prompt inferred from the video frames
+- **60** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **45** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API and Bilibili on **2026-12-23** (Beijing time)
@@ -79,6 +79,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 57 | [@NicolaManzini](https://x.com/NicolaManzini) | [threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo 1828 位列第 13，单场景成本仅约 $0.095。](https://x.com/NicolaManzini/status/2135567276946366864) | 16 | 2026-12-23 10:44 | [反推 prompt](prompts/NicolaManzini-366864.md) | [![Preview](assets/videos/53-NicolaManzini-366864.jpg)](assets/videos/53-NicolaManzini-366864.mp4) | [MP4](assets/videos/53-NicolaManzini-366864.mp4) |
 | 58 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷嘴，并带转速、排气温度、推力等遥测，以及点火、油门和部件检查面板。](https://x.com/Samking207/status/2135574012549902797) | 8 | 2026-12-23 11:11 | [反推 prompt](prompts/Samking207-902797.md) | [![Preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4) | [MP4](assets/videos/57-Samking207-902797.mp4) |
 | 59 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Rockefeller Rink」交互 3D 场景：约 3 分钟，点灯的挪威云杉圣诞树与金色普罗米修斯像、亮灯的摩天楼立面、Channel Gardens 白色灯光雕塑与喷泉，约 34 个彩色冬装滑冰者在冰面上滑行，飘雪并有冰面倒影；可切换 Plaza Vista、Rinkside、Channel Gardens、Prometheus、Aerial、Follow Skater 等机位，以及点亮圣诞树、暖金灯光、蓝调时刻等氛围。](https://x.com/Samking207/status/2135599209042628695) | 8 | 2026-12-23 12:51 | [反推 prompt](prompts/Samking207-628695.md) | [![Preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4) | [MP4](assets/videos/59-Samking207-628695.mp4) |
+| 60 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash 做的「CYTOVIEW」细胞生物学交互 3D 实验室：约 4 分钟，从白色洁净实验室走近科研数字显微镜，透过目镜观察一个活体尺度的人皮肤成纤维细胞；可切换明场、相差和荧光模式，左侧细胞器图谱可点选细胞核、核仁、线粒体、高尔基体等并查看说明，右侧可调 4×/10×/40×/100× 物镜、焦平面、切片、膜透明度和 DAPI/FITC/TRITC/Cy5 荧光通道，荧光模式下细胞核呈蓝色、胞质呈紫红色，线粒体与囊泡发红光。](https://x.com/Samking207/status/2135607714256494673) | 3 | 2026-12-23 13:25 | [反推 prompt](prompts/Samking207-649673.md) | [![Preview](assets/videos/60-Samking207-649673.jpg)](assets/videos/60-Samking207-649673.mp4) | [MP4](assets/videos/60-Samking207-649673.mp4) |
 
 
 ## Videos
@@ -575,6 +576,14 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/59-Samking207-628695.mp4](assets/videos/59-Samking207-628695.mp4)
 
+### 60. @Samking207
+
+[Original post](https://x.com/Samking207/status/2135607714256494673) · [反推 prompt](prompts/Samking207-649673.md)
+
+[![Video preview](assets/videos/60-Samking207-649673.jpg)](assets/videos/60-Samking207-649673.mp4)
+
+[Video file: assets/videos/60-Samking207-649673.mp4](assets/videos/60-Samking207-649673.mp4)
+
 ## Cases with reverse-engineered prompts (反推 prompt)
 
 These entries do not yet have a creator-published prompt; each prompt file is inferred from the video frames and clearly marked `反推 prompt`.
@@ -914,6 +923,14 @@ Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Roc
 提示词：[反推 prompt](prompts/Samking207-628695.md)
 
 [![Video preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4)
+
+### 45. [@Samking207](https://x.com/Samking207/status/2135607714256494673)
+
+Samking207 用 Kimi K3.2 Flash 做的「CYTOVIEW」细胞生物学交互 3D 实验室：约 4 分钟，从白色洁净实验室走近科研数字显微镜，透过目镜观察一个活体尺度的人皮肤成纤维细胞；可切换明场、相…
+
+提示词：[反推 prompt](prompts/Samking207-649673.md)
+
+[![Video preview](assets/videos/60-Samking207-649673.jpg)](assets/videos/60-Samking207-649673.mp4)
 
 ## How prompts are handled
 

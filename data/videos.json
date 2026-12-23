@@ -1536,5 +1536,31 @@
       "assets/videos/59-Samking207-628695.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "Samking207-649673",
+    "author": "Samking207",
+    "author_url": "https://x.com/Samking207",
+    "author_followers": 524,
+    "post_url": "https://x.com/Samking207/status/2135607714256494673",
+    "one_liner": "Samking207 用 Kimi K3.2 Flash 做的「CYTOVIEW」细胞生物学交互 3D 实验室：约 4 分钟，从白色洁净实验室走近科研数字显微镜，透过目镜观察一个活体尺度的人皮肤成纤维细胞；可切换明场、相差和荧光模式，左侧细胞器图谱可点选细胞核、核仁、线粒体、高尔基体等并查看说明，右侧可调 4×/10×/40×/100× 物镜、焦平面、切片、膜透明度和 DAPI/FITC/TRITC/Cy5 荧光通道，荧光模式下细胞核呈蓝色、胞质呈紫红色，线粒体与囊泡发红光。",
+    "created_at_utc": "2026-12-23T05:25:31.000Z",
+    "created_at_beijing": "2026-12-23 13:25",
+    "impressions": 3,
+    "likes": 1,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135606258371629056/img/40t8-gQXnJkyLR57.jpg",
+    "prompt": "Build an interactive 3D cell-biology laboratory called \"CYTOVIEW\", subtitled \"Cell Biology Lab 04\", where the user walks up to a research digital microscope and explores a living-scale human fibroblast.\n\nLaboratory:\n- A bright, clean white laboratory with tiled walls, ceiling lights, benches, cabinets, a fume hood, a monitor, pipette stands, sample tubes, a biohazard bin, and a stool.\n- Center the bench on a white research microscope with binocular eyepieces, objective turret, and an illuminated stage.\n- Modes in the top bar: 01 Laboratory, 02 Microscope, 03 Human cell. Status chips show WebGPU, incubator 37.0 °C.\n- Side panels: left card \"Into the human cell.\" describing a human dermal fibroblast and preparation (collagen-I glass coverslip, DMEM + 10% FBS, sCMOS 12-bit + 10×/40× ocular); right card \"Research digital microscope\".\n- Actions: Approach bench, Look through eyepiece / Peer through the eyepiece. Controls hint: WASD walk, drag to look, scroll to zoom.\n\nMicroscope view:\n- Circular eyepiece field showing one human dermal fibroblast (about 46 × 32 µm), with brightfield, phase contrast, and fluorescence modes.\n- Left organelle atlas (15): membrane, nucleus, chromatin, nucleolus, ribosomes, rough ER, smooth ER, Golgi, vesicles, lysosomes, mitochondria, centrosome, F-actin, and related structures, each with a short size note. Clicking an organelle opens an inspection card with genetic material, membrane architecture, and ultrastructure notes.\n- Right microscope controls: objective turret 4×, 10×, 40×, 100×; fine focus / Z-section slider; autofocus; midplane; membrane visibility; section cutaway; fluorescence filter cubes DAPI, FITC, TRITC, Cy5; labels; auto-orbit.\n- Bottom: guided tour, fit cell, save PNG, and a scale bar in µm. Labels point to Golgi, centrosome, F-actin, nucleus, nucleolus, lysosomes, rough ER, mitochondria, and membrane.\n- Fluorescence mode renders the cell as a colorful volumetric view: blue nucleus, magenta cytoplasm, red mitochondria and vesicles, purple cytoskeletal filaments.\n- Higher magnification and focus changes reveal chromosomes, mitochondria, and the nucleolus inside the nucleus.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Samking207-649673.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/60-Samking207-649673.mp4"
+    ],
+    "prompt_inferred": true
   }
 ]
