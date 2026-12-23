@@ -1588,5 +1588,31 @@
       "assets/videos/60-Samking207-649673.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "Samking207-019935",
+    "author": "Samking207",
+    "author_url": "https://x.com/Samking207",
+    "author_followers": 525,
+    "post_url": "https://x.com/Samking207/status/2135624041281019935",
+    "one_liner": "Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的「CEREBRA Neuroanatomy Atlas」交互 3D 人脑神经解剖图谱：约 4 分 42 秒，129 个结构、约 74 万三角面的写实人脑，带脑神经与上段脊髓；可切换 3/4、左右侧、上下、前后和矢状视角，以及 Exterior、Ghost、Medial、Explode 解剖模式，调节皮层透明度和半球分离，开关皮层、深部灰质、白质纤维束、脑室、小脑脑干、脑神经和脊神经图层；底部功能与感觉环路模拟器逐步演示视觉、听觉、运动、语言、记忆等通路并让相关神经发光，配模拟脑电波形；右侧点选脑回、神经核或脑神经可查看解剖、功能、临床关联和相邻通路。",
+    "created_at_utc": "2026-12-23T06:30:24.000Z",
+    "created_at_beijing": "2026-12-23 14:30",
+    "impressions": 2,
+    "likes": 1,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135622792263380993/img/Kt_23FkvDU1E6NfS.jpg",
+    "prompt": "Build an interactive 3D neuroanatomy atlas web app called \"CEREBRA Neuroanatomy Atlas\", subtitled \"Homo sapiens · Encephalon · Interactive gross neuroanatomy\", rendered with WebGPU/Three.js, showing a detailed human brain with cranial nerves and the upper spinal cord.\n\nOverall layout:\n- Dark navy interface with a thin grid background. Top bar: logo and title, status chips \"WebGPU active\", \"129 structures\", triangle count (about 741k tris) and FPS, plus Off / Key / All label modes, Capture and Guide buttons.\n- Center: the 3D brain viewport with leader-line labels pointing to structures such as occipital lobe, parietal lobe, frontal lobe, temporal lobe, prefrontal cortex, motor cortex (M1), somatosensory (S1), cerebellum, pons, medulla oblongata, spinal cord, optic chiasm, and cranial nerves CN I–CN XII. A small orientation gizmo sits in the lower-left of the viewport.\n- Camera presets above the viewport: 3/4 View, Lateral L, Lateral R, Superior, Anterior, Posterior, Inferior, Sagittal. Drag to orbit, scroll to zoom.\n\nLeft panel:\n- Tabs \"Layers & Views\" and \"Structure Index (69)\", and a search box \"Search regions, tracts, CN I–XII…\".\n- Anatomical dissection modes: Exterior, Ghost, Medial, Explode, with Reset all. Ghost makes the cortex translucent so deep structures and pathways show through; Medial shows a midline cut; Explode separates the parts.\n- Sliders for cortical opacity (0–100%) and hemisphere & lobe separation (0%).\n- Tissue & pathway layers with toggles: Cerebral cortex (lobes & functional areas, 6), Deep gray matter (thalamus, basal ganglia, limbic nuclei, 27), White matter tracts (commissural, association & projection fibers, 25), Ventricular system (CSF flow and choroid plexuses, 4), Cerebellum & brainstem (cerebellar hemispheres, vermis, midbrain, pons, medulla), Cranial & sensory nerves (CN I–XII, rows, cochlea & semicircular canals, 71), Spinal & peripheral nerves (spinal cord, roots, ganglia, plexuses, 5).\n- Simulated EEG panel with a live waveform, a frequency in Hz, and a Pause activity button.\n\nBottom panel, \"Functional & sensory circuit simulator\":\n- \"Select a task or sensory stimulus to illuminate active regions and neural pathways.\" Controls: Pause, Prev, Next, Intensity slider.\n- Task cards such as Resting state (DMN), Vision & visual fields, Hearing & sound localization, Touch & proprioception, Voluntary movement, Language & speech, Memory encoding, Fear & emotional salience, Reward & dopamine, Olfaction (sense of smell), Autonomic balance (vagus).\n- A row of cranial-nerve buttons CN I through CN XII and a Cranial nerves CN I–XII sweep.\n- During a simulation, the involved nerves and tracts glow and animate (for example the visual pathway from the eyes through the optic chiasm, or green glowing vagal pathways), and the EEG trace changes with the selected circuit.\n\nRight panel:\n- Default card \"Central nervous system / Human brain\", \"Encephalon · Homo sapiens\", about 86 billion neurons and about 1,350 g, with a short description, and a Quick inspection list (Thalamus, Hippocampus, Broca's area, Corpus callosum, CN V · Trigeminal, CN X · Vagus).\n- Clicking a gyrus, nucleus, nerve or leader-line label opens an inspection card with the structure name, Latin name, category (for example Primary motor cortex (BA 4), Thalamic visual relay, Association cortex), and sections ANATOMY, FUNCTIONS, CLINICAL CORRELATION, CONNECTED PATHWAYS & NEIGHBORS as clickable chips, plus buttons \"Simulate circuit: …\", \"Focus camera\" and \"Isolate\".\n- Circuit steps are listed as numbered stages (for example STAGE 2 OF 5, Optic chiasm — nasal fiber crossover) with a progress bar and step numbers.\n- A vertical \"SCREEN REC\" indicator on the right edge.\n\nStyle: realistic, softly lit brain tissue in pink, beige and mauve tones with visible gyri and sulci, pale yellow cranial nerves and spinal nerve roots, translucent glass-like pathways when ghosted, and colored glowing highlights for simulated circuits. Smooth camera transitions between views.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Samking207-019935.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/62-Samking207-019935.mp4"
+    ],
+    "prompt_inferred": true
   }
 ]
