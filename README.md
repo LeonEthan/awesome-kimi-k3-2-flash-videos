@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **58 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 43 with a prompt inferred from the video frames
-- **58** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **43** inferred
+- **59 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 44 with a prompt inferred from the video frames
+- **59** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **44** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API and Bilibili on **2026-12-23** (Beijing time)
@@ -78,6 +78,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 56 | [@nawariokra](https://x.com/nawariokra) | [nawariokra 用 Kimi 3.2 Flash 生成的又一个体素风巴黎 3D 立体模型夜景 90 秒镜头巡游：金色发光的埃菲尔铁塔下是战神广场的花坛、镜面水池与旋转木马，镜头沿塞纳河、桥梁与游船滑行，经过蒙马特圣心堂与红磨坊风车、奥斯曼屋顶和彩虹摩天轮，伴随钻石闪烁灯光秀与城市上空的烟花，最后升到云层之上回到午夜；左下角以法文章节名加英文字幕标注 16 个镜头章节。](https://x.com/nawariokra/status/2135558952675090652) | 20 | 2026-12-23 10:11 | [反推 prompt](prompts/nawariokra-090652.md) | [![Preview](assets/videos/52-nawariokra-090652.jpg)](assets/videos/52-nawariokra-090652.mp4) | [MP4](assets/videos/52-nawariokra-090652.mp4) |
 | 57 | [@NicolaManzini](https://x.com/NicolaManzini) | [threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo 1828 位列第 13，单场景成本仅约 $0.095。](https://x.com/NicolaManzini/status/2135567276946366864) | 16 | 2026-12-23 10:44 | [反推 prompt](prompts/NicolaManzini-366864.md) | [![Preview](assets/videos/53-NicolaManzini-366864.jpg)](assets/videos/53-NicolaManzini-366864.mp4) | [MP4](assets/videos/53-NicolaManzini-366864.mp4) |
 | 58 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷嘴，并带转速、排气温度、推力等遥测，以及点火、油门和部件检查面板。](https://x.com/Samking207/status/2135574012549902797) | 8 | 2026-12-23 11:11 | [反推 prompt](prompts/Samking207-902797.md) | [![Preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4) | [MP4](assets/videos/57-Samking207-902797.mp4) |
+| 59 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Rockefeller Rink」交互 3D 场景：约 3 分钟，点灯的挪威云杉圣诞树与金色普罗米修斯像、亮灯的摩天楼立面、Channel Gardens 白色灯光雕塑与喷泉，约 34 个彩色冬装滑冰者在冰面上滑行，飘雪并有冰面倒影；可切换 Plaza Vista、Rinkside、Channel Gardens、Prometheus、Aerial、Follow Skater 等机位，以及点亮圣诞树、暖金灯光、蓝调时刻等氛围。](https://x.com/Samking207/status/2135599209042628695) | 8 | 2026-12-23 12:51 | [反推 prompt](prompts/Samking207-628695.md) | [![Preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4) | [MP4](assets/videos/59-Samking207-628695.mp4) |
 
 
 ## Videos
@@ -566,6 +567,14 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/57-Samking207-902797.mp4](assets/videos/57-Samking207-902797.mp4)
 
+### 59. @Samking207
+
+[Original post](https://x.com/Samking207/status/2135599209042628695) · [反推 prompt](prompts/Samking207-628695.md)
+
+[![Video preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4)
+
+[Video file: assets/videos/59-Samking207-628695.mp4](assets/videos/59-Samking207-628695.mp4)
+
 ## Cases with reverse-engineered prompts (反推 prompt)
 
 These entries do not yet have a creator-published prompt; each prompt file is inferred from the video frames and clearly marked `反推 prompt`.
@@ -897,6 +906,14 @@ Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮�
 提示词：[反推 prompt](prompts/Samking207-902797.md)
 
 [![Video preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4)
+
+### 44. [@Samking207](https://x.com/Samking207/status/2135599209042628695)
+
+Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Rockefeller Rink」交互 3D 场景：约 3 分钟，点灯的挪威云杉圣诞树与金色普罗米修斯像、亮灯的摩天楼…
+
+提示词：[反推 prompt](prompts/Samking207-628695.md)
+
+[![Video preview](assets/videos/59-Samking207-628695.jpg)](assets/videos/59-Samking207-628695.mp4)
 
 ## How prompts are handled
 

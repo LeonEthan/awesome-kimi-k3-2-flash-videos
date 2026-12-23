@@ -1510,5 +1510,31 @@
       "assets/videos/57-Samking207-902797.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "Samking207-628695",
+    "author": "Samking207",
+    "author_url": "https://x.com/Samking207",
+    "author_followers": 524,
+    "post_url": "https://x.com/Samking207/status/2135599209042628695",
+    "one_liner": "Samking207 用 Kimi K3.2 Flash 与 Three.js 做的圣诞洛克菲勒中心「Rockefeller Rink」交互 3D 场景：约 3 分钟，点灯的挪威云杉圣诞树与金色普罗米修斯像、亮灯的摩天楼立面、Channel Gardens 白色灯光雕塑与喷泉，约 34 个彩色冬装滑冰者在冰面上滑行，飘雪并有冰面倒影；可切换 Plaza Vista、Rinkside、Channel Gardens、Prometheus、Aerial、Follow Skater 等机位，以及点亮圣诞树、暖金灯光、蓝调时刻等氛围。",
+    "created_at_utc": "2026-12-23T04:51:43.000Z",
+    "created_at_beijing": "2026-12-23 12:51",
+    "impressions": 8,
+    "likes": 1,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135598897380663296/img/OhdWKPdM46-vuPd3.jpg",
+    "prompt": "Build an interactive Three.js scene of Rockefeller Center at Christmas, presented as \"Rockefeller Rink\" with the subtitle \"Tree lighting ceremony · skimming the plaza lights\", under \"A New York City · December\" label.\n\nScene:\n- The sunken ice rink surrounded by the tall Rockefeller Center towers, their facades covered in a grid of lit and dark windows, with flags along the plaza and the \"MAISON FRAN...\" storefront lettering.\n- A tall Norway spruce Christmas tree (about 76 ft) covered in lights and topped with a star, standing above the golden Prometheus statue, whose red wall reads \"PROMETHEUS · TEACHER IN EVERY ART\" and \"THAT HATH PROVIDED TO MAN\".\n- Channel Gardens between the buildings, decorated with white cone-shaped light sculptures and glowing fountains.\n- Around 34 stylized skaters in colorful winter coats and hats gliding and turning on the reflective ice, plus small groups of spectators along the rink.\n- Animated snowfall, reflections on the ice, and bright spotlights with glow.\n\nCamera presets: Plaza Vista, Rinkside, Channel Gardens, Prometheus, Aerial, Follow Skater.\nAtmosphere presets: Light the Tree, Snow: Steady, Lights: Warm Gold, Blue Hour, with a Music On toggle and pause.\nControls: drag to orbit, scroll to zoom, right-drag to pan; keys 1–5 switch views, F toggles tree lighting, H hides the UI.\nHUD: title card at top left, an info panel at top right showing tree, lights, skaters, sky and atmosphere, a small SCENARIOS button on the right edge, and the camera/atmosphere control bar at the bottom.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Samking207-628695.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/59-Samking207-628695.mp4"
+    ],
+    "prompt_inferred": true
   }
 ]
