@@ -1458,5 +1458,31 @@
       "assets/videos/53-NicolaManzini-366864.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "Samking207-902797",
+    "author": "Samking207",
+    "author_url": "https://x.com/Samking207",
+    "author_followers": 524,
+    "post_url": "https://x.com/Samking207/status/2135574012549902797",
+    "one_liner": "Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷嘴，并带转速、排气温度、推力等遥测，以及点火、油门和部件检查面板。",
+    "created_at_utc": "2026-12-23T03:11:36.000Z",
+    "created_at_beijing": "2026-12-23 11:11",
+    "impressions": 8,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135573719636492288/img/lxGKj5bTCRGj4M_A.jpg",
+    "prompt": "Build an interactive 3D digital-twin showcase of a twin-spool high-bypass turbofan, presented as \"TF-56 Gas Turbine Digital Twin\" and labeled as Blender-authored 3D from scratch, rendered in Three.js.\n\nScene and model:\n- A detailed turbofan nacelle in white/light-gray composite, shown on a dark technical grid floor with a faint circular stage.\n- Model the fan, booster, HPC core, combustor, turbines, exhaust nozzle, and internal shafts so the assembly can be inspected from outside and from the inside.\n- Support cutaway, section, flow, labels, sound, orbit, HUD, and component-isolation views.\n- Support an explode view with assembled, modules, and full-explode states, plus camera presets such as hero cutaway, fan and intake, HPC core, combustor, turbines, and side section.\n\nInterface:\n- Dark engineering dashboard around the 3D viewport.\n- Top telemetry: N1 and N2 spool speeds, EGT, fuel flow, thrust, and pressure ratio.\n- Left controls: Start / Ignition, Cutoff, throttle lever, power presets (Ground idle, Takeoff / TOGA, Climb FL380, Cruise FL350, Approach, Shutdown), thrust reverser, altitude, Mach number, and flight-environment readouts.\n- Right inspector: selected component details, systems tree, stations, material notes, and a component-accountability checklist.\n- The engine animates through startup, spool-up, and running states, with glowing hot-section internals in the cutaway.\n\nKeep the presentation precise, readable, and interactive, like a technical product demo rather than a cinematic short.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Samking207-902797.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/57-Samking207-902797.mp4"
+    ],
+    "prompt_inferred": true
   }
 ]
