@@ -4,8 +4,8 @@ Excellent **3D videos** people made with **[Kimi K3.2 Flash](https://www.kimi.ai
 
 This repo is modeled on the structure of [awesome-opus5-6-videos](https://github.com/KinGao294/awesome-opus5-6-videos), but focuses on Kimi K3.2 Flash 3D cases only. No third-party promo content.
 
-- **57 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 42 with a prompt inferred from the video frames
-- **57** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **42** inferred
+- **58 video cases** in [data/videos.json](data/videos.json) (sorted by views): 15 with the creator's published prompt, 43 with a prompt inferred from the video frames
+- **58** prompt files in [prompts/](prompts/): **15** published by the creators (**0** of them marked as partial prompts) and **43** inferred
 - Every inferred prompt is labeled **反推 prompt** (inferred from the video frames). It is not the creator's original text. In [data/videos.json](data/videos.json) these cases have `prompt_inferred: true`.
 - Only cases whose post or creator explicitly attributes the work to Kimi K3.2 Flash are included. Pre-release demos attributed only to the Arena stealth model "kinglet" are left out.
 - Metrics pulled from the X public API and Bilibili on **2026-12-23** (Beijing time)
@@ -71,12 +71,13 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 | 49 | [@bengtatsu](https://x.com/bengtatsu) | [Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸起點》，从奇点、星系、行星到地表文明与未来实验室。](https://x.com/bengtatsu/status/2135261869413896578) | 62 | 2026-12-22 14:31 | [反推 prompt](prompts/bengtatsu-896578.md) | [![Preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4) | [MP4](assets/videos/20-bengtatsu-896578.mp4) |
 | 50 | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [EamonMcKiernan5 用 Kimi K3.2 Flash（Kimi Code）与 DeepSeek V4.1 Flash 1214 同题对比的 Three.js 中世纪村庄「Lindenhof」：金色黄昏下的半木结构房屋、风车、教堂钟楼、湖面与中央集市广场，村民走动、炊烟升起；本条收录 Kimi 一侧的视频，作者公布了完整 prompt。Kimi 共 4 小时 13 分（首轮 1 小时 16 分，3 次追问）。](https://x.com/EamonMcKiernan5/status/2135485445601411449) | 51 | 2026-12-23 05:19 | [Prompt](prompts/EamonMcKiernan5-411449.md) | [![Preview](assets/videos/45-EamonMcKiernan5-411449.jpg)](assets/videos/45-EamonMcKiernan5-411449.mp4) | [MP4](assets/videos/45-EamonMcKiernan5-411449.mp4) |
 | 51 | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [EamonMcKiernan5 用 Kimi K3.2 Flash（Kimi Code）与 DeepSeek V4.1 Flash 1214 同题对比的 Three.js 海滨泳镇「The Divers of Apricot Cove」：赭色屋顶的山坡小镇环绕一处受保护的海湾，石砌跳水塔、灯塔、礁石与清澈海水，两名跳水者轮流从塔上入水再游回梯子，镜头沿街道、拱门、露台与沙滩做一镜到底的电影环绕；本条收录 Kimi 一侧的视频，作者公布了完整 prompt。](https://x.com/EamonMcKiernan5/status/2135529793831727180) | 38 | 2026-12-23 08:15 | [Prompt](prompts/EamonMcKiernan5-727180.md) | [![Preview](assets/videos/48-EamonMcKiernan5-727180.jpg)](assets/videos/48-EamonMcKiernan5-727180.mp4) | [MP4](assets/videos/48-EamonMcKiernan5-727180.mp4) |
-| 52 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ](https://x.com/DAssetBuzz/status/2135373341305241793) | 32 | 2026-12-22 21:54 | [反推 prompt](prompts/DAssetBuzz-241793.md) | [![Preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4) | [MP4](assets/videos/37-DAssetBuzz-241793.mp4) |
-| 53 | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [EamonMcKiernan5 用 Kimi K3.2 Flash（Kimi Code）与 DeepSeek V4.1 Flash 1214 同题对比的 Three.js 微缩火山岛「The Island That Makes Its Own Weather」：湿润气流沿迎风坡抬升成云降雨，雨水经径流汇入山顶水库、带动水车，背风面的村庄保持干燥，带物理状态面板与 360° 电影环绕镜头；本条收录 Kimi 一侧的视频，作者公布了完整 prompt。](https://x.com/EamonMcKiernan5/status/2135465368369963331) | 28 | 2026-12-23 03:59 | [Prompt](prompts/EamonMcKiernan5-963331.md) | [![Preview](assets/videos/46-EamonMcKiernan5-963331.jpg)](assets/videos/46-EamonMcKiernan5-963331.mp4) | [MP4](assets/videos/46-EamonMcKiernan5-963331.mp4) |
-| 54 | 詠椿湫 | [Bilibili 作者詠椿湫用 Kimi K3.2 Flash 一轮直出的《蔚蓝档案》圣三一古书馆 3D 建模：约 2 分 30 秒，多层环形书架、旋转楼梯、吊灯、壁炉阅览区与彩色玻璃穹顶，结尾转到夜景广场；作者说明参考了游戏背景图，但大部分元素由模型自行设计。](https://www.bilibili.com/video/BV1t2U1zEEpb) | 22 | 2026-12-23 07:53 | [反推 prompt](prompts/yongchunqiu-zEEpb.md) | [![Preview](assets/videos/47-yongchunqiu-zEEpb.jpg)](assets/videos/47-yongchunqiu-zEEpb.mp4) | [MP4](assets/videos/47-yongchunqiu-zEEpb.mp4) |
-| 55 | [@nawariokra](https://x.com/nawariokra) | [nawariokra 用 Kimi 3.2 Flash 生成的又一个体素风巴黎 3D 立体模型夜景 90 秒镜头巡游：金色发光的埃菲尔铁塔下是战神广场的花坛、镜面水池与旋转木马，镜头沿塞纳河、桥梁与游船滑行，经过蒙马特圣心堂与红磨坊风车、奥斯曼屋顶和彩虹摩天轮，伴随钻石闪烁灯光秀与城市上空的烟花，最后升到云层之上回到午夜；左下角以法文章节名加英文字幕标注 16 个镜头章节。](https://x.com/nawariokra/status/2135558952675090652) | 20 | 2026-12-23 10:11 | [反推 prompt](prompts/nawariokra-090652.md) | [![Preview](assets/videos/52-nawariokra-090652.jpg)](assets/videos/52-nawariokra-090652.mp4) | [MP4](assets/videos/52-nawariokra-090652.mp4) |
-| 56 | [@NicolaManzini](https://x.com/NicolaManzini) | [threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo 1828 位列第 13，单场景成本仅约 $0.095。](https://x.com/NicolaManzini/status/2135567276946366864) | 16 | 2026-12-23 10:44 | [反推 prompt](prompts/NicolaManzini-366864.md) | [![Preview](assets/videos/53-NicolaManzini-366864.jpg)](assets/videos/53-NicolaManzini-366864.mp4) | [MP4](assets/videos/53-NicolaManzini-366864.mp4) |
-| 57 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷嘴，并带转速、排气温度、推力等遥测，以及点火、油门和部件检查面板。](https://x.com/Samking207/status/2135574012549902797) | 8 | 2026-12-23 11:11 | [反推 prompt](prompts/Samking207-902797.md) | [![Preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4) | [MP4](assets/videos/57-Samking207-902797.mp4) |
+| 52 | [@madebygem](https://x.com/madebygem) | [madebygem 用 Kimi K3.2 Flash（bare model，无额外工具）约 100 分钟做出的竖屏 3D 小游戏「Capybara Pond Hop」：按住蓄力、松手跳跃，水豚在池塘荷叶间连跳，经过浅滩、涟漪、漂流等阶段，荷叶有的起伏、有的漂动，连击会出现 PERFECT 加成，终点金色莲花让分数翻倍；画面从白天阳光穿过栏杆洒在水面，转到挂着灯笼的紫色黄昏。](https://x.com/madebygem/status/2135583495548207524) | 38 | 2026-12-23 11:49 | [反推 prompt](prompts/madebygem-207524.md) | [![Preview](assets/videos/58-madebygem-207524.jpg)](assets/videos/58-madebygem-207524.mp4) | [MP4](assets/videos/58-madebygem-207524.mp4) |
+| 53 | [@DAssetBuzz](https://x.com/DAssetBuzz) | [Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail seams and lit stern windows. I gave it 9.75/10 on TORQ](https://x.com/DAssetBuzz/status/2135373341305241793) | 32 | 2026-12-22 21:54 | [反推 prompt](prompts/DAssetBuzz-241793.md) | [![Preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4) | [MP4](assets/videos/37-DAssetBuzz-241793.mp4) |
+| 54 | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [EamonMcKiernan5 用 Kimi K3.2 Flash（Kimi Code）与 DeepSeek V4.1 Flash 1214 同题对比的 Three.js 微缩火山岛「The Island That Makes Its Own Weather」：湿润气流沿迎风坡抬升成云降雨，雨水经径流汇入山顶水库、带动水车，背风面的村庄保持干燥，带物理状态面板与 360° 电影环绕镜头；本条收录 Kimi 一侧的视频，作者公布了完整 prompt。](https://x.com/EamonMcKiernan5/status/2135465368369963331) | 28 | 2026-12-23 03:59 | [Prompt](prompts/EamonMcKiernan5-963331.md) | [![Preview](assets/videos/46-EamonMcKiernan5-963331.jpg)](assets/videos/46-EamonMcKiernan5-963331.mp4) | [MP4](assets/videos/46-EamonMcKiernan5-963331.mp4) |
+| 55 | 詠椿湫 | [Bilibili 作者詠椿湫用 Kimi K3.2 Flash 一轮直出的《蔚蓝档案》圣三一古书馆 3D 建模：约 2 分 30 秒，多层环形书架、旋转楼梯、吊灯、壁炉阅览区与彩色玻璃穹顶，结尾转到夜景广场；作者说明参考了游戏背景图，但大部分元素由模型自行设计。](https://www.bilibili.com/video/BV1t2U1zEEpb) | 22 | 2026-12-23 07:53 | [反推 prompt](prompts/yongchunqiu-zEEpb.md) | [![Preview](assets/videos/47-yongchunqiu-zEEpb.jpg)](assets/videos/47-yongchunqiu-zEEpb.mp4) | [MP4](assets/videos/47-yongchunqiu-zEEpb.mp4) |
+| 56 | [@nawariokra](https://x.com/nawariokra) | [nawariokra 用 Kimi 3.2 Flash 生成的又一个体素风巴黎 3D 立体模型夜景 90 秒镜头巡游：金色发光的埃菲尔铁塔下是战神广场的花坛、镜面水池与旋转木马，镜头沿塞纳河、桥梁与游船滑行，经过蒙马特圣心堂与红磨坊风车、奥斯曼屋顶和彩虹摩天轮，伴随钻石闪烁灯光秀与城市上空的烟花，最后升到云层之上回到午夜；左下角以法文章节名加英文字幕标注 16 个镜头章节。](https://x.com/nawariokra/status/2135558952675090652) | 20 | 2026-12-23 10:11 | [反推 prompt](prompts/nawariokra-090652.md) | [![Preview](assets/videos/52-nawariokra-090652.jpg)](assets/videos/52-nawariokra-090652.mp4) | [MP4](assets/videos/52-nawariokra-090652.mp4) |
+| 57 | [@NicolaManzini](https://x.com/NicolaManzini) | [threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo 1828 位列第 13，单场景成本仅约 $0.095。](https://x.com/NicolaManzini/status/2135567276946366864) | 16 | 2026-12-23 10:44 | [反推 prompt](prompts/NicolaManzini-366864.md) | [![Preview](assets/videos/53-NicolaManzini-366864.jpg)](assets/videos/53-NicolaManzini-366864.mp4) | [MP4](assets/videos/53-NicolaManzini-366864.mp4) |
+| 58 | [@Samking207](https://x.com/Samking207) | [Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷嘴，并带转速、排气温度、推力等遥测，以及点火、油门和部件检查面板。](https://x.com/Samking207/status/2135574012549902797) | 8 | 2026-12-23 11:11 | [反推 prompt](prompts/Samking207-902797.md) | [![Preview](assets/videos/57-Samking207-902797.jpg)](assets/videos/57-Samking207-902797.mp4) | [MP4](assets/videos/57-Samking207-902797.mp4) |
 
 
 ## Videos
@@ -509,7 +510,15 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/48-EamonMcKiernan5-727180.mp4](assets/videos/48-EamonMcKiernan5-727180.mp4)
 
-### 52. @DAssetBuzz
+### 52. @madebygem
+
+[Original post](https://x.com/madebygem/status/2135583495548207524) · [反推 prompt](prompts/madebygem-207524.md)
+
+[![Video preview](assets/videos/58-madebygem-207524.jpg)](assets/videos/58-madebygem-207524.mp4)
+
+[Video file: assets/videos/58-madebygem-207524.mp4](assets/videos/58-madebygem-207524.mp4)
+
+### 53. @DAssetBuzz
 
 [Original post](https://x.com/DAssetBuzz/status/2135373341305241793) · [反推 prompt](prompts/DAssetBuzz-241793.md)
 
@@ -517,7 +526,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/37-DAssetBuzz-241793.mp4](assets/videos/37-DAssetBuzz-241793.mp4)
 
-### 53. @EamonMcKiernan5
+### 54. @EamonMcKiernan5
 
 [Original post](https://x.com/EamonMcKiernan5/status/2135465368369963331) · [Prompt](prompts/EamonMcKiernan5-963331.md)
 
@@ -525,7 +534,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/46-EamonMcKiernan5-963331.mp4](assets/videos/46-EamonMcKiernan5-963331.mp4)
 
-### 54. 詠椿湫
+### 55. 詠椿湫
 
 [Original post](https://www.bilibili.com/video/BV1t2U1zEEpb) · [反推 prompt](prompts/yongchunqiu-zEEpb.md)
 
@@ -533,7 +542,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/47-yongchunqiu-zEEpb.mp4](assets/videos/47-yongchunqiu-zEEpb.mp4)
 
-### 55. @nawariokra
+### 56. @nawariokra
 
 [Original post](https://x.com/nawariokra/status/2135558952675090652) · [反推 prompt](prompts/nawariokra-090652.md)
 
@@ -541,7 +550,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/52-nawariokra-090652.mp4](assets/videos/52-nawariokra-090652.mp4)
 
-### 56. @NicolaManzini
+### 57. @NicolaManzini
 
 [Original post](https://x.com/NicolaManzini/status/2135567276946366864) · [反推 prompt](prompts/NicolaManzini-366864.md)
 
@@ -549,7 +558,7 @@ This repo is modeled on the structure of [awesome-opus5-6-videos](https://github
 
 [Video file: assets/videos/53-NicolaManzini-366864.mp4](assets/videos/53-NicolaManzini-366864.mp4)
 
-### 57. @Samking207
+### 58. @Samking207
 
 [Original post](https://x.com/Samking207/status/2135574012549902797) · [反推 prompt](prompts/Samking207-902797.md)
 
@@ -847,7 +856,15 @@ Kimi K3.2 Flash (Max) · Kimi Code：约 100 秒叙事 3D 短片《奇點回歸�
 
 [![Video preview](assets/videos/20-bengtatsu-896578.jpg)](assets/videos/20-bengtatsu-896578.mp4)
 
-### 38. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135373341305241793)
+### 38. [@madebygem](https://x.com/madebygem/status/2135583495548207524)
+
+madebygem 用 Kimi K3.2 Flash（bare model，无额外工具）约 100 分钟做出的竖屏 3D 小游戏「Capybara Pond Hop」：按住蓄力、松手跳跃，水豚在池塘荷叶间连跳，经过浅滩、涟漪、漂流等阶段，荷叶有的起伏、有的漂动，连击会出现 PERFECT 加成，终…
+
+提示词：[反推 prompt](prompts/madebygem-207524.md)
+
+[![Video preview](assets/videos/58-madebygem-207524.jpg)](assets/videos/58-madebygem-207524.mp4)
+
+### 39. [@DAssetBuzz](https://x.com/DAssetBuzz/status/2135373341305241793)
 
 Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see the sail sea…
 
@@ -855,25 +872,25 @@ Watch the wake behind Kimi K3.2 Flash’s pirate ship. Zoom in and you can see t
 
 [![Video preview](assets/videos/37-DAssetBuzz-241793.jpg)](assets/videos/37-DAssetBuzz-241793.mp4)
 
-### 39. [詠椿湫](https://www.bilibili.com/video/BV1t2U1zEEpb)
+### 40. [詠椿湫](https://www.bilibili.com/video/BV1t2U1zEEpb)
 
 Bilibili 作者詠椿湫用 Kimi K3.2 Flash 一轮直出的《蔚蓝档案》圣三一古书馆 3D 建模：约 2 分 30 秒，多层环形书架、旋转楼梯、吊灯、壁炉阅览区与彩色玻璃穹顶，结尾转到夜…
 
 提示词：[反推 prompt](prompts/yongchunqiu-zEEpb.md)
 
-### 40. [@nawariokra](https://x.com/nawariokra/status/2135558952675090652)
+### 41. [@nawariokra](https://x.com/nawariokra/status/2135558952675090652)
 
 nawariokra 用 Kimi 3.2 Flash 生成的又一个体素风巴黎 3D 立体模型夜景 90 秒镜头巡游：金色发光的埃菲尔铁塔下是战神广场的花坛、镜面水池与旋转木马，镜头沿塞纳河、桥梁与游…
 
 提示词：[反推 prompt](prompts/nawariokra-090652.md)
 
-### 41. [@NicolaManzini](https://x.com/NicolaManzini/status/2135567276946366864)
+### 42. [@NicolaManzini](https://x.com/NicolaManzini/status/2135567276946366864)
 
 threejseval 官方盲测基准合集：Kimi K3.2 Flash (High) 5 个 Three.js 3D 场景展示（帆船、猎鹰 9 号发射台、国际象棋、工业机械臂、波音 747），Elo…
 
 提示词：[反推 prompt](prompts/NicolaManzini-366864.md)
 
-### 42. [@Samking207](https://x.com/Samking207/status/2135574012549902797)
+### 43. [@Samking207](https://x.com/Samking207/status/2135574012549902797)
 
 Samking207 用 Kimi K3.2 Flash、Blender 与 Three.js 做的 TF-56 燃气涡轮数字孪生交互演示：约 4 分钟，双转子高涵道涡扇的剖切、分模块与爆炸视图，可查看风扇、压气机、燃烧室、涡轮和燃油喷…
 

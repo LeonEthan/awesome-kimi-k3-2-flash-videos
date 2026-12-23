@@ -1330,6 +1330,32 @@
     "prompt_inferred": false
   },
   {
+    "slug": "madebygem-207524",
+    "author": "madebygem",
+    "author_url": "https://x.com/madebygem",
+    "author_followers": 309,
+    "post_url": "https://x.com/madebygem/status/2135583495548207524",
+    "one_liner": "madebygem 用 Kimi K3.2 Flash（bare model，无额外工具）约 100 分钟做出的竖屏 3D 小游戏「Capybara Pond Hop」：按住蓄力、松手跳跃，水豚在池塘荷叶间连跳，经过浅滩、涟漪、漂流等阶段，荷叶有的起伏、有的漂动，连击会出现 PERFECT 加成，终点金色莲花让分数翻倍；画面从白天阳光穿过栏杆洒在水面，转到挂着灯笼的紫色黄昏。",
+    "created_at_utc": "2026-12-23T03:49:17.000Z",
+    "created_at_beijing": "2026-12-23 11:49",
+    "impressions": 38,
+    "likes": 1,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 2,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135583303931768832/img/r939wQcyQP2vlNZp.jpg",
+    "prompt": "Create a playable one-finger 3D mini-game called \"Capybara Pond Hop\", shown in portrait, with a slightly elevated camera looking down over a pond.\n\nGameplay:\n- A stylized brown capybara stands on round lily pads. Hold to charge a jump and release to hop to the next lily pad; a ring meter on the current pad shows the charge.\n- Lay out four stages of lily pads across the pond. Some pads bob, some drift.\n- Place a golden lotus at the end that doubles the score.\n- Reward accurate landings with combos and a big \"PERFECT!\" bonus, for example \"+60 x4\" or \"+75 x5\", with sparkles and splash rings.\n\nInterface:\n- Top left: SCORE, BEST score, and the stage name with a small progress indicator, such as SHALLOWS, RIPPLES or DRIFT.\n- A COMBO badge under the score, and a speaker button at the top right.\n- A bottom pill button that reads \"HOLD TO CHARGE\" or \"RELEASE TO JUMP\".\n\nLook:\n- A cute, rounded 3D capybara with small ears, seen from behind and from the side while it jumps.\n- Pond water with ripple rings, caustic light patterns and reflections, lily pads with leaf veins and a notch, and pink lotus flowers.\n- Change the mood by stage: warm daylight with sunbeams falling through a wooden railing, a purple dusk with hanging paper lanterns and glowing light patterns on the water, and a darker blue night pond.\n\nKeep it a short, cozy, about-one-minute casual 3D game.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/madebygem-207524.md",
+    "has_prompt": true,
+    "added": "2026-12-23",
+    "video_files": [
+      "assets/videos/58-madebygem-207524.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "DAssetBuzz-241793",
     "author": "DAssetBuzz",
     "author_url": "https://x.com/DAssetBuzz",
