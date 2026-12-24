@@ -766,6 +766,10 @@ Open a PR with:
 - one-line description
 - the published prompt + source link, or an inferred prompt labeled "Reverse-engineered prompt"
 
+## Related
+
+- [awesome-kimi-k3.2-flash](https://github.com/dore202eth/awesome-kimi-k3.2-flash) — model overview, builds, reviews, pricing, and open-weights tracker.
+
 ## License
 
 MIT. Original videos and prompts remain with their creators.

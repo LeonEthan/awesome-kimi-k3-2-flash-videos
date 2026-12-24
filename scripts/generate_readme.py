@@ -311,6 +311,12 @@ def build(cases: list[dict]) -> str:
     p.append("- the published prompt + source link, or an inferred prompt labeled \"Reverse-engineered prompt\"")
     p.append("")
 
+    # Related
+    p.append("## Related")
+    p.append("")
+    p.append("- [awesome-kimi-k3.2-flash](https://github.com/dore202eth/awesome-kimi-k3.2-flash) — model overview, builds, reviews, pricing, and open-weights tracker.")
+    p.append("")
+
     # License
     p.append("## License")
     p.append("")
