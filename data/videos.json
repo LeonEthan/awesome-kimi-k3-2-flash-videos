@@ -2690,6 +2690,32 @@
     "prompt_inferred": false
   },
   {
+    "slug": "EamonMcKiernan5-743657",
+    "author": "EamonMcKiernan5",
+    "author_url": "https://x.com/EamonMcKiernan5",
+    "author_followers": 98,
+    "post_url": "https://x.com/EamonMcKiernan5/status/2136135310987743657",
+    "one_liner": "“Clover in the Amphitheatre”, a photorealistic Three.js miniature of a tiny Roman hillside theatre reclaimed by clover, made one-shot by EamonMcKiernan5 with Kimi K3.2 Flash in Kimi Code on High reasoning. A reconstructed linen awning bellies and ripples in the wind over weathered stone benches, with clover, ruined arches, and a pulley station. Includes the full published prompt.",
+    "created_at_utc": "2026-12-24T16:22:00.000Z",
+    "created_at_beijing": "2026-12-25 00:22",
+    "impressions": 26,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136120347527090176/img/8ZXskuB9rPqhFECX.jpg",
+    "prompt": "# Clover in the Amphitheatre\n\nCreate a tiny Roman hillside theatre reclaimed by clover, with one wedge of reconstructed linen awning still spreading shade over the stone benches.\n\n## The miniature\n\nMake a photorealistic real-time Three.js mini-world diorama. Give the bounded landscape a connected top, volumetric sides and a finished back. Compose it to fill roughly three quarters of the opening view. Use one daylight sun, soft sky fill and contact shadows consistent with terrain and structures. Build a complete semicircle of weathered seating and a grassed stage. Include mast sockets, two service stairs and a little pulley station. Each row follows the slope, and a few fallen stones interrupt the perfect arcs.\n\n## Daylight and materials\n\nRender it in hard summer daylight with soft sky fill. The awning should transmit warm light into deep folds and soften the shadow on the clover where its hem sits farther from the ground.\n\n## Environmental motion\n\n- Use an anchored cloth mesh for the awning sector. Wind from the open stage first fills its belly, then runs an undulation along the fabric towards the rim. Tensioned ropes and reinforced seams restrict its shape.\n- Tall clover at the unroofed ends bends in the same gust. Stems under the stone seats stay more upright. The shadow boundary should move across real seat risers as the sail changes profile.\n\n## Cinematic camera\n\nOpen from outside the broken stage wall. The tilted bowl, little pulley station and open slice of sky should still form a strong silhouette as the camera rounds the back.\n\nStart with **Cinematic** on. Move the camera through a continuous **360° orbit** around a fixed point at the visual centre of the diorama, one full revolution about every 90 seconds. Use an elevated orthographic three-quarter view, stable radius, level horizon and constant angular speed through the loop seam. Keep the entire miniature framed with a little sky or breathing room on every bearing. Keep terrain, sunlight, weather and simulation in world coordinates.\n\nShow a labelled **Cinematic** toggle. Dragging takes over with damped manual orbit. Wheel or pinch zooms within bounds. Re-enabling Cinematic eases back onto the circle from the current bearing. **Reset View** restores the opening composition. Camera controls must preserve the current physical state.\n\n## Physics check\n\nAdd “Slack leeward rope”. The corner should drop, the cloth’s lowest point should shift and the shadow should climb a different stone riser before settling.\n\n## Build and output\n\nDeliver one self-contained HTML file that opens locally and works offline. Inline the actual Three.js runtime, scene code, shaders, UI and styles. Generate every mesh, texture, sky, reflection environment and particle in code. Use no external assets, runtime downloads, companion files or build step for the viewer.\n\nUse a fixed seed for placement and repeatable forcing. Advance physics independently of render rate. Instance fine vegetation, reuse particles and cap pixel ratio. Start with the scene alive and demonstrate its main event automatically. Allow the viewer to repeat the physics check. If browser testing is available, inspect the event from both sides and run Cinematic through a complete revolution and a manual takeover. Return only the finished HTML.",
+    "prompt_partial": false,
+    "prompt_source": "https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-clover-in-the-amphitheatre",
+    "prompt_file": "prompts/EamonMcKiernan5-743657.md",
+    "has_prompt": true,
+    "added": "2026-12-25",
+    "video_files": [
+      "assets/videos/112-EamonMcKiernan5-743657.mp4"
+    ],
+    "prompt_inferred": false
+  },
+  {
     "slug": "EamonMcKiernan5-220422",
     "author": "EamonMcKiernan5",
     "author_url": "https://x.com/EamonMcKiernan5",
@@ -2894,6 +2920,32 @@
     "added": "2026-12-25",
     "video_files": [
       "assets/videos/106-LWanMtrtd-485494.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "SRS-Blog-konbini",
+    "author": "SRS-Blog",
+    "author_url": "https://github.com/SRS-Blog",
+    "author_followers": 0,
+    "post_url": "https://github.com/SRS-Blog/tsukiyo-konbini",
+    "one_liner": "“Tsukiyo Konbini”, a cel-shaded 3D miniature of a rainy-night Japanese convenience-store corner made with Kimi K3.2 Flash by GitHub creator SRS-Blog: a drawer-style assembly builds the glowing TSUKIYO MART, vending machines, delivery truck, and wet neon street, then rain splashes and ripples across roofs, eaves, and asphalt.",
+    "created_at_utc": "2026-12-24T09:52:41.000Z",
+    "created_at_beijing": "2026-12-24 17:52",
+    "impressions": null,
+    "likes": null,
+    "reposts": null,
+    "bookmarks": null,
+    "replies": null,
+    "preview_image_url": "https://raw.githubusercontent.com/SRS-Blog/tsukiyo-konbini/main/deliverables/%E9%A2%84%E8%A7%88%E5%9B%BE_%E8%A1%97%E8%A7%92%E5%85%A8%E6%99%AF.png",
+    "prompt": "Create a cel-shaded 3D miniature of a rainy-night Japanese convenience-store corner, modeled procedurally in Blender and rendered in Three.js.\n\nScene:\n- A corner-cut convenience store signed \"ツキヨ TSUKIYO MART · 24H\", with a glowing sign band, automatic glass doors, and a warm interior visible through large windows: stocked shelves, drink coolers, an ATM, a checkout counter, and POP posters.\n- Street props around the corner: red and blue vending machines, a small delivery kei truck, a bicycle, an umbrella stand, bins, a lit signboard, road signs, guardrails, parking lines, crosswalks, drains, utility poles and overhead wires, plus neighboring buildings with a rooftop water tank.\n- A wet asphalt street with neon reflections in cyan, pink, and amber, warm street-lamp pools, and puddles.\n\nLook:\n- Four-step toon shading with clean ink outlines, bloom on the neon and lamps, and a dark blue rainy night.\n\nAnimation:\n- Open on a square base rising into place, then slide the building and prop modules straight in along one horizontal track, drawer-style, until the corner is assembled. Finish with the glass doors opening.\n- Keep heavy rain falling at a slant. Rain streaks stop on roofs, the truck, vending machines, and eaves, then burst into small splash droplets and expanding ripples on the real surfaces.\n\nCamera:\n- A high three-quarter view of the whole corner. Allow orbit, zoom, and pan, and replay the assembly.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/SRS-Blog-konbini.md",
+    "has_prompt": true,
+    "added": "2026-12-25",
+    "video_files": [
+      "assets/videos/113-SRS-Blog-konbini.mp4"
     ],
     "prompt_inferred": true
   }

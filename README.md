@@ -4,7 +4,7 @@
 
 **A visual gallery of excellent 3D videos made with [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash), each with the prompt behind it.**
 
-<a href="data/videos.json"><img src="https://img.shields.io/badge/3D_video_cases-111-blue" alt="111 video cases" /></a> <a href="#published-prompts"><img src="https://img.shields.io/badge/published_prompts-27-success" alt="27 published prompts" /></a> <a href="#full-visual-gallery"><img src="https://img.shields.io/badge/reverse--engineered_prompts-84-orange" alt="84 reverse-engineered prompts" /></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT license" /></a> <a href="https://www.kimi.ai/blog/kimi-k3-2-flash"><img src="https://img.shields.io/badge/Kimi_K3.2_Flash-model_page-6f42c1" alt="Kimi K3.2 Flash model page" /></a> <a href="https://github.com/LeonEthan/awesome-kimi-k3-2-flash-videos/stargazers"><img src="https://img.shields.io/github/stars/LeonEthan/awesome-kimi-k3-2-flash-videos?style=social" alt="GitHub stars" /></a>
+<a href="data/videos.json"><img src="https://img.shields.io/badge/3D_video_cases-113-blue" alt="113 video cases" /></a> <a href="#published-prompts"><img src="https://img.shields.io/badge/published_prompts-28-success" alt="28 published prompts" /></a> <a href="#full-visual-gallery"><img src="https://img.shields.io/badge/reverse--engineered_prompts-85-orange" alt="85 reverse-engineered prompts" /></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT license" /></a> <a href="https://www.kimi.ai/blog/kimi-k3-2-flash"><img src="https://img.shields.io/badge/Kimi_K3.2_Flash-model_page-6f42c1" alt="Kimi K3.2 Flash model page" /></a> <a href="https://github.com/LeonEthan/awesome-kimi-k3-2-flash-videos/stargazers"><img src="https://img.shields.io/github/stars/LeonEthan/awesome-kimi-k3-2-flash-videos?style=social" alt="GitHub stars" /></a>
 
 [Highlights](#highlights) · [Full Visual Gallery](#full-visual-gallery) · [Published Prompts](#published-prompts) · [How Prompts Work](#how-prompts-are-handled) · [Contribute](#contribute)
 
@@ -75,9 +75,9 @@ Cases are collected from across the web, especially X and Bilibili, and ranked b
 
 <a id="full-visual-gallery"></a>
 
-## 🎬 Full Visual Gallery (No. 7–111)
+## 🎬 Full Visual Gallery (No. 7–113)
 
-The remaining 105 cases, ranked by views. The top 6 are shown in [Highlights](#highlights) above.
+The remaining 107 cases, ranked by views. The top 6 are shown in [Highlights](#highlights) above.
 
 <table>
 <tr>
@@ -863,67 +863,83 @@ The remaining 105 cases, ranked by views. The top 6 are shown in [Highlights](#h
 </td>
 <td width="50%" valign="top" align="center">
 <a id="case-104"></a>
-<a href="assets/videos/77-EamonMcKiernan5-220422.mp4"><img src="assets/videos/77-EamonMcKiernan5-220422.jpg" width="100%" alt="No. 104 @EamonMcKiernan5: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 104 · <a href="https://x.com/EamonMcKiernan5">@EamonMcKiernan5</a></b> · ✅ Published prompt (partial)
-<br /><sub>&quot;Attic Railway&quot;, a one-shot Blender scene comparing Kimi K3.2 Flash (left, Kimi Code) and DeepSeek V4.1 Flash 1214 (right) by EamonMcKiernan5: an 18 x 12 m loft above an old seaside hotel, almost filled by a handmade model…</sub>
-<br /><sub>▶ <a href="assets/videos/77-EamonMcKiernan5-220422.mp4">Watch MP4</a> · <a href="prompts/EamonMcKiernan5-220422.md">Prompt</a> · <a href="https://x.com/EamonMcKiernan5/status/2135755058306220422">Source</a> · 👁 23 views · ♥ 0 · 2026-12-23</sub>
+<a href="assets/videos/112-EamonMcKiernan5-743657.mp4"><img src="assets/videos/112-EamonMcKiernan5-743657.jpg" width="100%" alt="No. 104 @EamonMcKiernan5: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 104 · <a href="https://x.com/EamonMcKiernan5">@EamonMcKiernan5</a></b> · ✅ Published prompt
+<br /><sub>“Clover in the Amphitheatre”, a photorealistic Three.js miniature of a tiny Roman hillside theatre reclaimed by clover, made one-shot by EamonMcKiernan5 with Kimi K3.2 Flash in Kimi Code on High reasoning. A reconstructed linen…</sub>
+<br /><sub>▶ <a href="assets/videos/112-EamonMcKiernan5-743657.mp4">Watch MP4</a> · <a href="prompts/EamonMcKiernan5-743657.md">Prompt</a> · <a href="https://x.com/EamonMcKiernan5/status/2136135310987743657">Source</a> · 👁 26 views · ♥ 0 · 2026-12-24</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 <a id="case-105"></a>
-<a href="assets/videos/47-yongchunqiu-zEEpb.mp4"><img src="assets/videos/47-yongchunqiu-zEEpb.jpg" width="100%" alt="No. 105 詠椿湫: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 105 · <a href="https://space.bilibili.com/30770914">詠椿湫</a></b> · 🔁 Reverse-engineered prompt
-<br /><sub>A 3D model of the Trinity General School library from Blue Archive, produced in a single pass with Kimi K3.2 Flash by Bilibili creator Yongchunqiu: about 2 minutes 30 seconds, with multi-level circular bookshelves, a spiral…</sub>
-<br /><sub>▶ <a href="assets/videos/47-yongchunqiu-zEEpb.mp4">Watch MP4</a> · <a href="prompts/yongchunqiu-zEEpb.md">Prompt</a> · <a href="https://www.bilibili.com/video/BV1t2U1zEEpb">Source</a> · 👁 22 views · ♥ 2 · 2026-12-22</sub>
+<a href="assets/videos/77-EamonMcKiernan5-220422.mp4"><img src="assets/videos/77-EamonMcKiernan5-220422.jpg" width="100%" alt="No. 105 @EamonMcKiernan5: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 105 · <a href="https://x.com/EamonMcKiernan5">@EamonMcKiernan5</a></b> · ✅ Published prompt (partial)
+<br /><sub>&quot;Attic Railway&quot;, a one-shot Blender scene comparing Kimi K3.2 Flash (left, Kimi Code) and DeepSeek V4.1 Flash 1214 (right) by EamonMcKiernan5: an 18 x 12 m loft above an old seaside hotel, almost filled by a handmade model…</sub>
+<br /><sub>▶ <a href="assets/videos/77-EamonMcKiernan5-220422.mp4">Watch MP4</a> · <a href="prompts/EamonMcKiernan5-220422.md">Prompt</a> · <a href="https://x.com/EamonMcKiernan5/status/2135755058306220422">Source</a> · 👁 23 views · ♥ 0 · 2026-12-23</sub>
 </td>
 <td width="50%" valign="top" align="center">
 <a id="case-106"></a>
-<a href="assets/videos/107-OrangeTimon-642246.mp4"><img src="assets/videos/107-OrangeTimon-642246.jpg" width="100%" alt="No. 106 @OrangeTimon: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 106 · <a href="https://x.com/OrangeTimon">@OrangeTimon</a></b> · 🔁 Reverse-engineered prompt
-<br /><sub>“The Rose That Was Never Sent” (《没送出去的玫瑰》), a short film that moves between a carved-wood world and a gouache-painted world, generated entirely in code with Kimi K3.2 Flash and entered in the Kimi Flash Challenge. The model wrote…</sub>
-<br /><sub>▶ <a href="assets/videos/107-OrangeTimon-642246.mp4">Watch MP4</a> · <a href="prompts/OrangeTimon-642246.md">Prompt</a> · <a href="https://x.com/OrangeTimon/status/2136107079945642246">Source</a> · 👁 19 views · ♥ 0 · 2026-12-24</sub>
+<a href="assets/videos/47-yongchunqiu-zEEpb.mp4"><img src="assets/videos/47-yongchunqiu-zEEpb.jpg" width="100%" alt="No. 106 詠椿湫: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 106 · <a href="https://space.bilibili.com/30770914">詠椿湫</a></b> · 🔁 Reverse-engineered prompt
+<br /><sub>A 3D model of the Trinity General School library from Blue Archive, produced in a single pass with Kimi K3.2 Flash by Bilibili creator Yongchunqiu: about 2 minutes 30 seconds, with multi-level circular bookshelves, a spiral…</sub>
+<br /><sub>▶ <a href="assets/videos/47-yongchunqiu-zEEpb.mp4">Watch MP4</a> · <a href="prompts/yongchunqiu-zEEpb.md">Prompt</a> · <a href="https://www.bilibili.com/video/BV1t2U1zEEpb">Source</a> · 👁 22 views · ♥ 2 · 2026-12-22</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 <a id="case-107"></a>
-<a href="assets/videos/83-hoodlumml-155506.mp4"><img src="assets/videos/83-hoodlumml-155506.jpg" width="100%" alt="No. 107 @明亮: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 107 · <a href="https://x.com/hoodlumml">@明亮</a></b> · 🔁 Reverse-engineered prompt
-<br /><sub>&quot;Mount Sumeru · A Small World&quot; (须弥山·妙高一小世界), an interactive 3D model of the Buddhist Mount Sumeru generated by hoodlumml (明亮) with Kimi 3.2 Flash. A circular blue platform holds a stepped square pyramid of colored terraces…</sub>
-<br /><sub>▶ <a href="assets/videos/83-hoodlumml-155506.mp4">Watch MP4</a> · <a href="prompts/hoodlumml-155506.md">Prompt</a> · <a href="https://x.com/hoodlumml/status/2135763709071155506">Source</a> · 👁 18 views · ♥ 0 · 2026-12-23</sub>
+<a href="assets/videos/107-OrangeTimon-642246.mp4"><img src="assets/videos/107-OrangeTimon-642246.jpg" width="100%" alt="No. 107 @OrangeTimon: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 107 · <a href="https://x.com/OrangeTimon">@OrangeTimon</a></b> · 🔁 Reverse-engineered prompt
+<br /><sub>“The Rose That Was Never Sent” (《没送出去的玫瑰》), a short film that moves between a carved-wood world and a gouache-painted world, generated entirely in code with Kimi K3.2 Flash and entered in the Kimi Flash Challenge. The model wrote…</sub>
+<br /><sub>▶ <a href="assets/videos/107-OrangeTimon-642246.mp4">Watch MP4</a> · <a href="prompts/OrangeTimon-642246.md">Prompt</a> · <a href="https://x.com/OrangeTimon/status/2136107079945642246">Source</a> · 👁 19 views · ♥ 0 · 2026-12-24</sub>
 </td>
 <td width="50%" valign="top" align="center">
 <a id="case-108"></a>
-<a href="assets/videos/65-Samking207-926893.mp4"><img src="assets/videos/65-Samking207-926893.jpg" width="100%" alt="No. 108 @Samking207: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 108 · <a href="https://x.com/Samking207">@Samking207</a></b> · 🔁 Reverse-engineered prompt
-<br /><sub>“AURELIA Sky Residences · Suite 2801”, an interactive 3D walkthrough of a luxury residence on the 28th floor made by Samking207 with Kimi K3.2 Flash (Blender + Three.js): it covers the living room, dining bar, bedroom, spa…</sub>
-<br /><sub>▶ <a href="assets/videos/65-Samking207-926893.mp4">Watch MP4</a> · <a href="prompts/Samking207-926893.md">Prompt</a> · <a href="https://x.com/Samking207/status/2135678311195926893">Source</a> · 👁 6 views · ♥ 1 · 2026-12-23</sub>
+<a href="assets/videos/83-hoodlumml-155506.mp4"><img src="assets/videos/83-hoodlumml-155506.jpg" width="100%" alt="No. 108 @明亮: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 108 · <a href="https://x.com/hoodlumml">@明亮</a></b> · 🔁 Reverse-engineered prompt
+<br /><sub>&quot;Mount Sumeru · A Small World&quot; (须弥山·妙高一小世界), an interactive 3D model of the Buddhist Mount Sumeru generated by hoodlumml (明亮) with Kimi 3.2 Flash. A circular blue platform holds a stepped square pyramid of colored terraces…</sub>
+<br /><sub>▶ <a href="assets/videos/83-hoodlumml-155506.mp4">Watch MP4</a> · <a href="prompts/hoodlumml-155506.md">Prompt</a> · <a href="https://x.com/hoodlumml/status/2135763709071155506">Source</a> · 👁 18 views · ♥ 0 · 2026-12-23</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 <a id="case-109"></a>
-<a href="assets/videos/74-Norwakar-729503.mp4"><img src="assets/videos/74-Norwakar-729503.jpg" width="100%" alt="No. 109 @Norwakar: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 109 · <a href="https://x.com/Norwakar">@Norwakar</a></b> · ✅ Published prompt
-<br /><sub>A voxel pagoda garden that Norwakar had Kimi K3.2 Flash build as one self-contained HTML file: a floating island with a five-story red-and-green pagoda, cherry blossom trees, autumn trees and a bridge, with more than 60,492…</sub>
-<br /><sub>▶ <a href="assets/videos/74-Norwakar-729503.mp4">Watch MP4</a> · <a href="prompts/Norwakar-729503.md">Prompt</a> · <a href="https://x.com/Norwakar/status/2135742281294729503">Source</a> · 👁 6 views · ♥ 0 · 2026-12-23</sub>
+<a href="assets/videos/65-Samking207-926893.mp4"><img src="assets/videos/65-Samking207-926893.jpg" width="100%" alt="No. 109 @Samking207: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 109 · <a href="https://x.com/Samking207">@Samking207</a></b> · 🔁 Reverse-engineered prompt
+<br /><sub>“AURELIA Sky Residences · Suite 2801”, an interactive 3D walkthrough of a luxury residence on the 28th floor made by Samking207 with Kimi K3.2 Flash (Blender + Three.js): it covers the living room, dining bar, bedroom, spa…</sub>
+<br /><sub>▶ <a href="assets/videos/65-Samking207-926893.mp4">Watch MP4</a> · <a href="prompts/Samking207-926893.md">Prompt</a> · <a href="https://x.com/Samking207/status/2135678311195926893">Source</a> · 👁 6 views · ♥ 1 · 2026-12-23</sub>
 </td>
 <td width="50%" valign="top" align="center">
 <a id="case-110"></a>
-<a href="assets/videos/110-JohnKanevpis-901637.mp4"><img src="assets/videos/110-JohnKanevpis-901637.jpg" width="100%" alt="No. 110 @JohnKanevpis: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 110 · <a href="https://x.com/JohnKanevpis">@JohnKanevpis</a></b> · 🔁 Reverse-engineered prompt
-<br /><sub>“Abyssal Trench Forge”, an interactive deep-sea geothermal build made with Kimi K3.2 Flash and entered in the Kimi Flash Challenge, shown as a cinematic flythrough: a wireframe survey of a submerged dome and industrial ring gives…</sub>
-<br /><sub>▶ <a href="assets/videos/110-JohnKanevpis-901637.mp4">Watch MP4</a> · <a href="prompts/JohnKanevpis-901637.md">Prompt</a> · <a href="https://x.com/JohnKanevpis/status/2136092573269901637">Source</a> · 👁 6 views · ♥ 0 · 2026-12-24</sub>
+<a href="assets/videos/74-Norwakar-729503.mp4"><img src="assets/videos/74-Norwakar-729503.jpg" width="100%" alt="No. 110 @Norwakar: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 110 · <a href="https://x.com/Norwakar">@Norwakar</a></b> · ✅ Published prompt
+<br /><sub>A voxel pagoda garden that Norwakar had Kimi K3.2 Flash build as one self-contained HTML file: a floating island with a five-story red-and-green pagoda, cherry blossom trees, autumn trees and a bridge, with more than 60,492…</sub>
+<br /><sub>▶ <a href="assets/videos/74-Norwakar-729503.mp4">Watch MP4</a> · <a href="prompts/Norwakar-729503.md">Prompt</a> · <a href="https://x.com/Norwakar/status/2135742281294729503">Source</a> · 👁 6 views · ♥ 0 · 2026-12-23</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 <a id="case-111"></a>
-<a href="assets/videos/106-LWanMtrtd-485494.mp4"><img src="assets/videos/106-LWanMtrtd-485494.jpg" width="100%" alt="No. 111 @LWanMtrtd: preview of a Kimi K3.2 Flash 3D video" /></a>
-<br /><b>No. 111 · <a href="https://x.com/LWanMtrtd">@LWanMtrtd</a></b> · 🔁 Reverse-engineered prompt
+<a href="assets/videos/110-JohnKanevpis-901637.mp4"><img src="assets/videos/110-JohnKanevpis-901637.jpg" width="100%" alt="No. 111 @JohnKanevpis: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 111 · <a href="https://x.com/JohnKanevpis">@JohnKanevpis</a></b> · 🔁 Reverse-engineered prompt
+<br /><sub>“Abyssal Trench Forge”, an interactive deep-sea geothermal build made with Kimi K3.2 Flash and entered in the Kimi Flash Challenge, shown as a cinematic flythrough: a wireframe survey of a submerged dome and industrial ring gives…</sub>
+<br /><sub>▶ <a href="assets/videos/110-JohnKanevpis-901637.mp4">Watch MP4</a> · <a href="prompts/JohnKanevpis-901637.md">Prompt</a> · <a href="https://x.com/JohnKanevpis/status/2136092573269901637">Source</a> · 👁 6 views · ♥ 0 · 2026-12-24</sub>
+</td>
+<td width="50%" valign="top" align="center">
+<a id="case-112"></a>
+<a href="assets/videos/106-LWanMtrtd-485494.mp4"><img src="assets/videos/106-LWanMtrtd-485494.jpg" width="100%" alt="No. 112 @LWanMtrtd: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 112 · <a href="https://x.com/LWanMtrtd">@LWanMtrtd</a></b> · 🔁 Reverse-engineered prompt
 <br /><sub>A 60-second one-shot Three.js Christmas film, “Star-Ring Sanctuary · Silent Night”, entered in the Kimi Flash Challenge with #KimiFlash: a snowy polar Christmas city under a golden star ring, with a reindeer fleet, gift rain, and…</sub>
 <br /><sub>▶ <a href="assets/videos/106-LWanMtrtd-485494.mp4">Watch MP4</a> · <a href="prompts/LWanMtrtd-485494.md">Prompt</a> · <a href="https://x.com/LWanMtrtd/status/2136071924694589494">Source</a> · 👁 1 views · ♥ 0 · 2026-12-24</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a id="case-113"></a>
+<a href="assets/videos/113-SRS-Blog-konbini.mp4"><img src="assets/videos/113-SRS-Blog-konbini.jpg" width="100%" alt="No. 113 @SRS-Blog: preview of a Kimi K3.2 Flash 3D video" /></a>
+<br /><b>No. 113 · <a href="https://github.com/SRS-Blog">@SRS-Blog</a></b> · 🔁 Reverse-engineered prompt
+<br /><sub>“Tsukiyo Konbini”, a cel-shaded 3D miniature of a rainy-night Japanese convenience-store corner made with Kimi K3.2 Flash by GitHub creator SRS-Blog: a drawer-style assembly builds the glowing TSUKIYO MART, vending machines…</sub>
+<br /><sub>▶ <a href="assets/videos/113-SRS-Blog-konbini.mp4">Watch MP4</a> · <a href="prompts/SRS-Blog-konbini.md">Prompt</a> · <a href="https://github.com/SRS-Blog/tsukiyo-konbini">Source</a> · 👁 — views · ♥ — · 2026-12-24</sub>
 </td>
 <td width="50%"></td>
 </tr>
@@ -931,10 +947,10 @@ The remaining 105 cases, ranked by views. The top 6 are shown in [Highlights](#h
 
 <a id="published-prompts"></a>
 
-## ✅ Published Prompts (27)
+## ✅ Published Prompts (28)
 
 <details>
-<summary><b>Show the index of the 27 cases whose creators published their prompt</b></summary>
+<summary><b>Show the index of the 28 cases whose creators published their prompt</b></summary>
 
 | # | Preview | Author | Case | Prompt | Prompt source |
 | ---: | --- | --- | --- | --- | --- |
@@ -963,8 +979,9 @@ The remaining 105 cases, ranked by views. The top 6 are shown in [Highlights](#h
 | [99](#case-99) | [<img src="assets/videos/108-EamonMcKiernan5-841607.jpg" width="160" alt="No. 99 preview" />](#case-99) | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [“The Croft at the Wrack Line”, a photorealistic Three.js miniature of a Manx-inspired croft on a wedge of…](https://x.com/EamonMcKiernan5/status/2136119462461841607) | [Prompt](prompts/EamonMcKiernan5-841607.md) | [Source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-the-croft-at-the-wrack-line) |
 | [100](#case-100) | [<img src="assets/videos/109-EamonMcKiernan5-945703.jpg" width="160" alt="No. 100 preview" />](#case-100) | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [“Ship Engine Room”, a photorealistic cutaway miniature of a tug's machinery space built around a green diesel…](https://x.com/EamonMcKiernan5/status/2136111296151945703) | [Prompt](prompts/EamonMcKiernan5-945703.md) | [Source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-ship-engine-room) |
 | [103](#case-103) | [<img src="assets/videos/76-EamonMcKiernan5-648787.jpg" width="160" alt="No. 103 preview" />](#case-103) | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | ["Hail at the Sunflower Bowl", a miniature of terraced sunflowers with a potting shed and a summer hail shaft…](https://x.com/EamonMcKiernan5/status/2135737692570648787) | [Prompt](prompts/EamonMcKiernan5-648787.md) | [Source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-hail-at-the-sunflower-bowl) |
-| [104](#case-104) | [<img src="assets/videos/77-EamonMcKiernan5-220422.jpg" width="160" alt="No. 104 preview" />](#case-104) | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | ["Attic Railway", a one-shot Blender scene comparing Kimi K3.2 Flash (left, Kimi Code) and DeepSeek V4.1 Flash…](https://x.com/EamonMcKiernan5/status/2135755058306220422) | [Prompt](prompts/EamonMcKiernan5-220422.md) | [Source](https://x.com/EamonMcKiernan5/status/2135755062626406722) |
-| [109](#case-109) | [<img src="assets/videos/74-Norwakar-729503.jpg" width="160" alt="No. 109 preview" />](#case-109) | [@Norwakar](https://x.com/Norwakar) | [A voxel pagoda garden that Norwakar had Kimi K3.2 Flash build as one self-contained HTML file: a floating…](https://x.com/Norwakar/status/2135742281294729503) | [Prompt](prompts/Norwakar-729503.md) | [Source](https://x.com/Norwakar/status/2135742284268499250) |
+| [104](#case-104) | [<img src="assets/videos/112-EamonMcKiernan5-743657.jpg" width="160" alt="No. 104 preview" />](#case-104) | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | [“Clover in the Amphitheatre”, a photorealistic Three.js miniature of a tiny Roman hillside theatre reclaimed…](https://x.com/EamonMcKiernan5/status/2136135310987743657) | [Prompt](prompts/EamonMcKiernan5-743657.md) | [Source](https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-clover-in-the-amphitheatre) |
+| [105](#case-105) | [<img src="assets/videos/77-EamonMcKiernan5-220422.jpg" width="160" alt="No. 105 preview" />](#case-105) | [@EamonMcKiernan5](https://x.com/EamonMcKiernan5) | ["Attic Railway", a one-shot Blender scene comparing Kimi K3.2 Flash (left, Kimi Code) and DeepSeek V4.1 Flash…](https://x.com/EamonMcKiernan5/status/2135755058306220422) | [Prompt](prompts/EamonMcKiernan5-220422.md) | [Source](https://x.com/EamonMcKiernan5/status/2135755062626406722) |
+| [110](#case-110) | [<img src="assets/videos/74-Norwakar-729503.jpg" width="160" alt="No. 110 preview" />](#case-110) | [@Norwakar](https://x.com/Norwakar) | [A voxel pagoda garden that Norwakar had Kimi K3.2 Flash build as one self-contained HTML file: a floating…](https://x.com/Norwakar/status/2135742281294729503) | [Prompt](prompts/Norwakar-729503.md) | [Source](https://x.com/Norwakar/status/2135742284268499250) |
 
 </details>
 
@@ -975,7 +992,7 @@ The remaining 105 cases, ranked by views. The top 6 are shown in [Highlights](#h
    If the creator published it in another language, an English translation is shown first, followed by the verbatim original in a collapsible block (and in `prompt_original` in the JSON).
 3. When the creator did not publish the prompt, infer one from the video frames and label it "Reverse-engineered prompt", so it is never presented as the creator's original text.
 
-Current split: **27** published prompts (3 marked as partial) and **84** reverse-engineered prompts. In [data/videos.json](data/videos.json), reverse-engineered cases have `prompt_inferred: true`.
+Current split: **28** published prompts (3 marked as partial) and **85** reverse-engineered prompts. In [data/videos.json](data/videos.json), reverse-engineered cases have `prompt_inferred: true`.
 
 <details>
 <summary><b>For maintainers: regenerating this README</b></summary>
