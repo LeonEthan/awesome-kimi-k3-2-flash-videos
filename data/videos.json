@@ -997,6 +997,32 @@
     ]
   },
   {
+    "slug": "filicroval-369023",
+    "author": "filicroval",
+    "author_url": "https://x.com/filicroval",
+    "author_followers": 153404,
+    "post_url": "https://x.com/filicroval/status/2135879283264369023",
+    "one_liner": "An interactive Three.js rainy forest mushroom-shelter scene coded from scratch by Kimi K3.2 Flash in a single 840 KB HTML file with zero external assets: glowing frogs beneath a giant red spotted mushroom, warm lantern light, custom shaders, real-time puddle reflections, bokeh, and procedural Web Audio.",
+    "created_at_utc": "2026-12-23T23:24:38.000Z",
+    "created_at_beijing": "2026-12-24 07:24",
+    "impressions": 1194,
+    "likes": 4,
+    "reposts": 1,
+    "bookmarks": 2,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135879126850371584/img/OmR-NSp1-nF0zgl9.jpg",
+    "prompt": "Build a complete, self-contained single-file HTML/Three.js interactive 3D scene with zero external assets, custom GLSL shaders, and procedural Web Audio.\n\nScene & Environment:\n- A cozy, atmospheric rainy forest clearing at dusk in stylized voxel/blocky 3D art.\n- Centerpiece: a giant red-capped mushroom with white spots towering over a small stone-ringed shelter and a reflective rain puddle.\n- Beneath the mushroom cap, place a cute expressive green frog sitting on a mossy stone beside a warm glowing hanging lantern on a crooked wooden post.\n- Surround the clearing with lush green ferns, glowing bioluminescent teal and violet mushrooms, floating fireflies, and dense misty dark-blue forest silhouettes receding into fog.\n\nLighting, Shaders & Audio:\n- Real-time puddle reflections and animated expanding concentric raindrop ripples across the water surface.\n- Continuous diagonal rainfall particles, volumetric mist, soft depth-of-field bokeh, and warm lantern point-light contrast against cool twilight rain.\n- Synthesize gentle procedural rain ambiance and subtle nocturnal forest audio entirely with the Web Audio API.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/filicroval-369023.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/84-filicroval-369023.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "N1njaCodex-809936",
     "author": "N1njaCodex",
     "author_url": "https://x.com/N1njaCodex",
@@ -1021,6 +1047,32 @@
     "video_files": [
       "assets/videos/35-N1njaCodex-809936.mp4"
     ]
+  },
+  {
+    "slug": "ItsmeAjayKV-056260",
+    "author": "ItsmeAjayKV",
+    "author_url": "https://x.com/ItsmeAjayKV",
+    "author_followers": 13598,
+    "post_url": "https://x.com/ItsmeAjayKV/status/2135912284212056260",
+    "one_liner": "A sweeping 3D alpine river valley built by Kimi K3.2 Flash via Kimi Code: crystal-clear flowing river with stepping stones, pine-forested banks, waterfalls, and snow-covered mountain slopes.",
+    "created_at_utc": "2026-12-24T01:35:46.000Z",
+    "created_at_beijing": "2026-12-24 09:35",
+    "impressions": 1053,
+    "likes": 22,
+    "reposts": 0,
+    "bookmarks": 5,
+    "replies": 3,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135911940975386624/img/JUkK79S7vVYYaY40.jpg",
+    "prompt": "Create an interactive 3D alpine river valley scene in Three.js with smooth camera tour presets and free-orbit exploration.\n\nTerrain & Water:\n- Sculpt a deep mountain valley bisected by a winding, translucent turquoise-blue river with animated flow currents, submerged pebbles, shoreline foam, and rounded stepping boulders.\n- Contrast lush evergreen pine-covered slopes on one side with crisp snow-blanketed alpine ridges, rocky cliffs, and cascading distant waterfalls on the other.\n- Include small wooden footbridges or valley paths and layered distant mountain peaks fading into cool atmospheric haze.\n\nLighting & Controls:\n- Natural crisp daylight with soft terrain shadows, specular water shimmer, and gentle ambient mist.\n- Provide a minimal floating bottom camera-control bar to switch between aerial flyovers and low river-level viewpoints.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/ItsmeAjayKV-056260.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/85-ItsmeAjayKV-056260.mp4"
+    ],
+    "prompt_inferred": true
   },
   {
     "slug": "N1njaCodex-772428",
@@ -1283,6 +1335,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "beyondwudan-970659",
+    "author": "beyondwudan",
+    "author_url": "https://x.com/beyondwudan",
+    "author_followers": 124,
+    "post_url": "https://x.com/beyondwudan/status/2135886287873970659",
+    "one_liner": "\"Eden Ark\", a procedural Three.js 3D sci-fi starship short film in a single HTML file with zero external assets, built by Kimi K3.2 Flash (max) in DeepSeek Harness (2h20m, 41.42M tokens, ~$1.66, 125 visual self-critique screenshots): a rotating green-biosphere ring ark with golden solar petals orbiting Earth.",
+    "created_at_utc": "2026-12-23T23:52:28.000Z",
+    "created_at_beijing": "2026-12-24 07:52",
+    "impressions": 450,
+    "likes": 6,
+    "reposts": 0,
+    "bookmarks": 3,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135885996109836288/img/bb2jkYdCEAudu_Ue.jpg",
+    "prompt": "Create a self-contained single-file Three.js cinematic 3D short film titled \"Eden Ark\" with zero external models, textures, or audio files.\n\nScene & Spacecraft:\n- A monumental rotating orbital space ark above a curved, cloud-covered Earth against deep starfield space.\n- The ark features a central cylindrical core and docking spine, a large rotating habitat ring filled with lush green terraced forests and warm illuminated structures, and four sweeping golden solar-sail petals radiating symmetrically outward.\n- Include a sleek escort/shuttle spacecraft with glowing blue ion thruster plumes flying past and docking with the rotating hub.\n\nCinematography & Atmosphere:\n- Choreograph a smooth multi-shot camera sequence: close-up mechanical docking passes, wide establishing reveals of the full green ring and golden petals, and sweeping orbital arcs lit by a warm golden sun with lens flare and crisp planetary rim lighting.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/beyondwudan-970659.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/86-beyondwudan-970659.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "minakim_ai-653090",
     "author": "minakim_ai",
     "author_url": "https://x.com/minakim_ai",
@@ -1309,6 +1387,58 @@
     "prompt_inferred": true
   },
   {
+    "slug": "ItsmeAjayKV-207947",
+    "author": "ItsmeAjayKV",
+    "author_url": "https://x.com/ItsmeAjayKV",
+    "author_followers": 13598,
+    "post_url": "https://x.com/ItsmeAjayKV/status/2135938526395207947",
+    "one_liner": "An isometric 3D pixel/voxel diorama of an overgrown ruined stone castle and mossy forest built by Kimi K3.2 Flash, featuring day-to-night lighting transitions with glowing campfires inside the ruins.",
+    "created_at_utc": "2026-12-24T03:20:03.000Z",
+    "created_at_beijing": "2026-12-24 11:20",
+    "impressions": 425,
+    "likes": 5,
+    "reposts": 0,
+    "bookmarks": 1,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135937730446274560/img/VSyfDXgWmJxmBPOg.jpg",
+    "prompt": "Create an interactive isometric 3D voxel/pixel-art diorama in Three.js depicting an overgrown ruined medieval stone castle.\n\nArchitecture & Foliage:\n- Build a square cutaway diorama base showing layered earth and bedrock beneath mossy grass, cobblestone courtyards, and crumbling masonry walls.\n- Construct a weathered gothic keep with arched windows, collapsed battlements, broken towers, stone stairways, and scattered rubble blocks.\n- Weave dense voxel trees, creeping vines, mossy patches, and small forest shrubs through and around the ruins.\n\nLighting & Interactive Controls:\n- Include a clean bottom HUD bar with camera presets and a smooth Day / Night lighting toggle.\n- In daytime mode, render crisp sunlit isometric shading against a clean neutral backdrop; in night mode, bathe the diorama in cool moonlit blue while warm flickering firelight and torches glow from inside the castle arches.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/ItsmeAjayKV-207947.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/87-ItsmeAjayKV-207947.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "nawariokra-623196",
+    "author": "nawariokra",
+    "author_url": "https://x.com/nawariokra",
+    "author_followers": 397,
+    "post_url": "https://x.com/nawariokra/status/2135898596373623196",
+    "one_liner": "A stylized 3D rocket launch complex on rolling green hills built by Kimi K3.2 Flash: gantry tower, AURORA mission building, radar domes, volumetric ignition smoke, and animated rocket liftoff into the sky.",
+    "created_at_utc": "2026-12-24T00:41:23.000Z",
+    "created_at_beijing": "2026-12-24 08:41",
+    "impressions": 303,
+    "likes": 5,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135898468829081600/img/A83ova8RVK0nmeDl.jpg",
+    "prompt": "Build an animated 3D rocket launch scene in Three.js with a vibrant, stylized daylight aesthetic.\n\nLaunch Complex & Environment:\n- Place a concrete launchpad surrounded by rolling green hills, a bright blue sky with fluffy stylized clouds, and a coastal sea with turquoise shoreline visible as the camera ascends.\n- Include a red-and-white multi-booster heavy rocket on the pad, a tall lattice gantry tower, lightning masts, white spherical propellant storage domes, and a mission assembly hangar marked with a stylized emblem (\"AURORA\").\n\nAnimation & Camera:\n- Animate a full launch sequence: engine ignition with bright orange-yellow exhaust flames, billowing volumetric white smoke plumes spreading across the pad, smooth vertical liftoff, and a tracking camera that follows the ascending rocket high above the island terrain.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/nawariokra-623196.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/88-nawariokra-623196.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "ZeroZ_JQ-871778",
     "author": "ZeroZ_JQ",
     "author_url": "https://x.com/ZeroZ_JQ",
@@ -1331,6 +1461,32 @@
     "added": "2026-12-23",
     "video_files": [
       "assets/videos/67-ZeroZ_JQ-871778.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "GuanZaoAI-208371",
+    "author": "GuanZaoAI",
+    "author_url": "https://x.com/GuanZaoAI",
+    "author_followers": 13,
+    "post_url": "https://x.com/GuanZaoAI/status/2135891958195208371",
+    "one_liner": "\"New Year's Eve Bay Fireworks Audio-Visual Gala\" by GuanZaoAI, built in one shot by Kimi K3.2 Flash (max) in 4m16s (~$0.0776, 2,390 lines, zero manual edits): illuminated 3D waterfront skyline, suspension bridge, opera pavilion, real-time bay reflections, fireworks, and procedural sound.",
+    "created_at_utc": "2026-12-24T00:15:00.000Z",
+    "created_at_beijing": "2026-12-24 08:15",
+    "impressions": 255,
+    "likes": 2,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135800130515386368/img/YdQgqkClAviVtExE.jpg",
+    "prompt": "Create a self-contained, interactive 3D \"New Year's Eve Bay Fireworks Audio-Visual Gala\" in Three.js with zero external assets and fully procedural Web Audio.\n\nWaterfront Skyline & Reflections:\n- Build a grand nighttime harbor metropolis featuring varied illuminated glass skyscrapers with procedural lit window grids, curved roof crowns, a glowing cable-stayed suspension bridge on the left, and a sculptural curved-shell waterfront opera pavilion on the right.\n- Render a dark shimmering bay in the foreground with real-time mirrored reflections of both the city skyline and overhead fireworks bursts.\n\nFireworks & Procedural Audio:\n- Launch multi-stage 3D particle fireworks in varied shapes and vibrant gold, emerald, crimson, and silver-blue palettes with gravity trails, glittering sparks, and subtle sky bloom.\n- Synthesize realistic procedural fireworks audio (ascending whistles, deep reverberant bursts, and crackling sparkles) entirely in code via Web Audio.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/GuanZaoAI-208371.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/89-GuanZaoAI-208371.mp4"
     ],
     "prompt_inferred": true
   },
@@ -1778,6 +1934,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "aarivbuildz-259209",
+    "author": "aarivbuildz",
+    "author_url": "https://x.com/aarivbuildz",
+    "author_followers": 15,
+    "post_url": "https://x.com/aarivbuildz/status/2135905785947259209",
+    "one_liner": "A miniature 3D city built inside a grand piano by a swarm of 20+ Kimi K3.2 Flash agents in Three.js (~6.5 hours): 234 tuning pins as skyscrapers, 69 dampers as hopping little houses, trams on the strings, mirrored black lid, synchronized to procedural Chopin Nocturne Op. 9 No. 2.",
+    "created_at_utc": "2026-12-24T01:09:57.000Z",
+    "created_at_beijing": "2026-12-24 09:09",
+    "impressions": 61,
+    "likes": 1,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135905558662127616/img/FsBs71iBS7xcTqDt.jpg",
+    "prompt": "Create a cinematic 3D Three.js short film of a miniature illuminated city built inside a glossy black concert grand piano, synchronized to a procedural Web Audio performance of Chopin's Nocturne Op. 9 No. 2.\n\nPiano-City Architecture:\n- Model a detailed grand piano interior with ivory-and-ebony keys, golden cast-iron harp plate, taut copper and steel strings, and a raised glossy black lid that mirrors the entire miniature city below.\n- Transform the 234 tuning pins into sleek lit skyscrapers lining bustling tiny avenues, turn the 69 dampers into charming miniature houses clustered around an illuminated central clock tower, and send tiny glowing trams gliding along the piano strings.\n\nMusic-Driven Animation & Audio:\n- Synthesize every piano note in code (no recordings) following Chopin's Nocturne Op. 9 No. 2.\n- Synchronize the 3D scene to the live notes: piano keys depress, corresponding damper-houses hop gently, strings shimmer, and warm golden lights pulse across the city as the camera sweeps from the keyboard through the skyscraper canyons and around the clock tower.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/aarivbuildz-259209.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/90-aarivbuildz-259209.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "nawariokra-090652",
     "author": "nawariokra",
     "author_url": "https://x.com/nawariokra",
@@ -1802,6 +1984,32 @@
       "assets/videos/52-nawariokra-090652.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "EamonMcKiernan5-773149",
+    "author": "EamonMcKiernan5",
+    "author_url": "https://x.com/EamonMcKiernan5",
+    "author_followers": 95,
+    "post_url": "https://x.com/EamonMcKiernan5/status/2135904792123773149",
+    "one_liner": "\"The Four Signals of Caldera City\", a Three.js coastal city built inside a breached caldera comparing Kimi K3.2 Flash (left, DeepSeek Harness) and DeepSeek V4.1 Flash 1214 (right) on the same prompt by EamonMcKiernan5. Includes the Kimi K3.2 Flash build video and the full published prompt.",
+    "created_at_utc": "2026-12-24T01:06:00.000Z",
+    "created_at_beijing": "2026-12-24 09:06",
+    "impressions": 55,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135889207688036352/img/KKuMuYvOUCFVe1zw.jpg",
+    "prompt": "# The Four Signals of Caldera City\n\nCreate a complete coastal city built inside a breached caldera. Relay one visual signal from a harbour mast through a garden semaphore and a ridge tower to a custom-house shutter above the sea gate.\n\n## World and daylight\n\nBuild a full-scale, photorealistic Three.js scene in perspective. Space the named locations far enough apart for the viewer to travel through them. Give close objects backs and thickness, carry detail around bends and extend the landscape to the visible horizon in every direction the flight reveals.\n\nUse clear golden-hour daylight and blue fill in the caldera’s shade. Build open loggias, grassy terraces, a terracotta market roof and a natural breach wide enough to offer a true view of the outer sea. Make each district recognisable at rooftop and street height.\n\n## Water and wind\n\nThe ocean enters through the breach and fills the entire inner harbour on the same mesh. Incoming swells lose energy round the inner headland, leaving longer reflections of the coloured shutters in the quiet basin. Let the wind reach the ridge grass before the sheltered garden.\n\nUse exactly one stationary water object for the entire scene, a single connected, indexed Three.js mesh with shared vertices. Fix its world transform, footprint and mean level. Extend it under the banks and beyond the longest view. Where it meets land, keep terrain and water overlapping even at maximum trough. Animate waves by bounded vertical displacement and surface shading. Paint foam and wakes on that same mesh. No separate tiles or water strips. At every phase there must be zero visible gaps at the shoreline or inside the water surface.\n\n## People, wildlife and motion\n\nEach signaler turns or lifts real equipment in sequence and restores it before the lap ends. A little dispatch boat completes one marked harbour circuit while pedestrians make fixed loops in the garden and custom-house court. Keep the display flags within separate bounded sweeps.\n\nChoreograph every moving element on one fixed **96-second master loop**, driven by elapsed simulation time. At 96 seconds every actor, prop and effect must match its opening position, orientation, pose and velocity. Fit whole stride, wheel or wingbeat cycles to each applicable path. Make wind, vegetation, clouds, waves, wakes and shadows periodic too. Carry wake history across the seam. An actor that leaves the frame must physically complete its route.\n\n## Cinematic flight\n\nOpen at the harbour mast, fly through the market’s high central aisle, climb the garden switchbacks, crest the ridge beside the tower, descend outside the caldera wall and return through the sea breach past the custom-house shutter to the mast.\n\n**Keep the camera FLAT, with ONLY tilting UP and DOWN, and TURNING LEFT and RIGFHT; keep camera motion SMOOTH and AVOID any SHARP TURNS or SNAPPING*\n\nStart with **Cinematic** on. Fly the complete route on a smooth closed 3D path in one uninterrupted take. Use foreground parallax, changes of altitude and deliberate reveals. Match position, heading, speed, bank and lens across the seam. In Manual, keep the camera on its safe flight path while drag adjusts the view and wheel or pinch changes the lens. Re-enable Cinematic with a gentle return to the authored framing. **Pause** holds the master clock for inspection. **Reset View** restarts the complete take.\n\n## What to check\n\nTime each handoff so the incoming signal is still visible when the next station answers. As the camera comes through the breach, let it catch the last shutter opening both on the wall and in the water beside the dispatch boat. At the seam all four signals, the boat, the pedestrians and the continuous bay must match their opening states.\n\nCheck the camera’s near plane at its widest lens and each actor’s full swept volume between waypoints, including the last-to-first segment. Test against solid terrain, trees, rocks, walls, buildings and the other actors at the same instant. Include limbs and carried gear. Keep intended contacts stable and reroute any segment that clips. Inspect the water at grazing angles at both crest and trough. Compare equivalent frames from two full laps and step through the seam.\n\n## Output\n\nReturn only one complete, self-contained HTML file that opens locally and runs offline. Inline the actual Three.js runtime, JavaScript, shaders, styles and controls. Generate all meshes, textures, skies and any sound procedurally from a fixed seed. Use no external assets, downloads or companion files. Fill the window, handle resize, instance repeated details and cap pixel ratio for smooth playback.",
+    "prompt_partial": false,
+    "prompt_source": "https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-the-four-signals-of-caldera-city",
+    "prompt_file": "prompts/EamonMcKiernan5-773149.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/91-EamonMcKiernan5-773149.mp4"
+    ],
+    "prompt_inferred": false
   },
   {
     "slug": "Sunwill7q-581620",
@@ -1854,6 +2062,58 @@
       "assets/videos/57-Samking207-902797.mp4"
     ],
     "prompt_inferred": true
+  },
+  {
+    "slug": "Samking207-266371",
+    "author": "Samking207",
+    "author_url": "https://x.com/Samking207",
+    "author_followers": 530,
+    "post_url": "https://x.com/Samking207/status/2135859733085266371",
+    "one_liner": "A 4-minute 3D recreation of the Chicxulub asteroid impact 66 million years ago built with Kimi K3.2 Flash: sweeping from deep-space orbital views of the approaching asteroid and prehistoric Earth down to a Cretaceous forested floodplain.",
+    "created_at_utc": "2026-12-23T22:06:57.000Z",
+    "created_at_beijing": "2026-12-24 06:06",
+    "impressions": 48,
+    "likes": 1,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 1,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135859393828737024/img/RAlUnGPPXSSC6jiG.jpg",
+    "prompt": "Create an extended, multi-stage 3D scientific simulation in Three.js recreating the Chicxulub asteroid impact 66 million years ago.\n\nOrbital & Approach Sequence:\n- Render a detailed 3D Earth in deep space with Late Cretaceous continental geography, atmospheric Fresnel glow, swirling cloud layers, and a textured, cratered asteroid closing in on a collision trajectory toward the Yucatán shallow sea.\n\nSurface & Impact Sequence:\n- Cut down to a lush Late Cretaceous coastal floodplain populated with prehistoric conifers, ferns, winding rivers, and dinosaurs beneath warm hazy daylight.\n- Choreograph the atmospheric entry fireball, blinding impact flash, expanding shockwave, ejecta plume, and global aftermath across a timed multi-chapter cinematic timeline with playback controls.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Samking207-266371.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/92-Samking207-266371.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "EamonMcKiernan5-051612",
+    "author": "EamonMcKiernan5",
+    "author_url": "https://x.com/EamonMcKiernan5",
+    "author_followers": 95,
+    "post_url": "https://x.com/EamonMcKiernan5/status/2135920897987051612",
+    "one_liner": "\"The Horn Road of Weissgrund\", a Three.js alpine valley mountain-music gathering comparing Kimi K3.2 Flash (left, DeepSeek Harness) and DeepSeek V4.1 Flash 1214 (right) on the same prompt by EamonMcKiernan5. Includes the Kimi K3.2 Flash build video and the full published prompt.",
+    "created_at_utc": "2026-12-24T02:10:00.000Z",
+    "created_at_beijing": "2026-12-24 10:10",
+    "impressions": 47,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135889986251628544/img/lUUGgC6hYcqV13Sn.jpg",
+    "prompt": "# The Horn Road of Weissgrund\n\nBuild an alpine valley around a mountain music gathering. The horn players stand in separate clearings along a flowered ridge road, above lakeside boathouses and a timber-trestle foot crossing at the valley’s far end.\n\n## World and daylight\n\nBuild a full-scale, photorealistic Three.js scene in perspective. Space the named locations far enough apart for the viewer to travel through them. Give close objects backs and thickness, carry detail around bends and extend the landscape to the visible horizon in every direction the flight reveals.\n\nSet a crisp late-summer morning with small fair-weather clouds and blue distance haze. Give the wooden horns individually shaped bells, hand-wrapped tubing and contact with the turf. Keep foreground meadow flowers sparse enough for real grass structure to show.\n\n## Water and wind\n\nThe long mountain lake is one surface continuing under the timber crossing. The upper wind first ripples a near-shore band then spreads over deeper open water. A lee behind the boathouses preserves long warm reflections of planks and roofs.\n\nUse exactly one stationary water object for the entire scene, a single connected, indexed Three.js mesh with shared vertices. Fix its world transform, footprint and mean level. Extend it under the banks and beyond the longest view. Where it meets land, keep terrain and water overlapping even at maximum trough. Animate waves by bounded vertical displacement and surface shading. Paint foam and wakes on that same mesh. No separate tiles or water strips. At every phase there must be zero visible gaps at the shoreline or inside the water surface.\n\n## People, wildlife and motion\n\nThree musicians take turns lifting their posture and breathing through a repeating musical phrase. A dairyman and two cows walk the lower meadow circuit at different fixed spacings, with real hoof and foot contacts. Keep horns and players off both routes and the camera path.\n\nChoreograph every moving element on one fixed **96-second master loop**, driven by elapsed simulation time. At 96 seconds every actor, prop and effect must match its opening position, orientation, pose and velocity. Fit whole stride, wheel or wingbeat cycles to each applicable path. Make wind, vegetation, clouds, waves, wakes and shadows periodic too. Carry wake history across the seam. An actor that leaves the frame must physically complete its route.\n\n## Cinematic flight\n\nBegin at the ridge-road gate, fly outside the clearings towards the last horn, drop down a meadow corridor to the boathouses, skim the open lake, pass through the broad centre span and climb the opposite slope back to the gate.\n\n**Keep the camera FLAT, with ONLY tilting UP and DOWN, and TURNING LEFT and RIGFHT; keep camera motion SMOOTH and AVOID any SHARP TURNS or SNAPPING*\n\nStart with **Cinematic** on. Fly the complete route on a smooth closed 3D path in one uninterrupted take. Use foreground parallax, changes of altitude and deliberate reveals. Match position, heading, speed, bank and lens across the seam. In Manual, keep the camera on its safe flight path while drag adjusts the view and wheel or pinch changes the lens. Re-enable Cinematic with a gentle return to the authored framing. **Pause** holds the master clock for inspection. **Reset View** restarts the complete take.\n\n## What to check\n\nTime a bright cloud opening to reach the third player as the far side of the lake comes into view. If audio is used, schedule the repeated calls and their quiet, finite echoes on the same master period.\n\nCheck the camera’s near plane at its widest lens and each actor’s full swept volume between waypoints, including the last-to-first segment. Test against solid terrain, trees, rocks, walls, buildings and the other actors at the same instant. Include limbs and carried gear. Keep intended contacts stable and reroute any segment that clips. Inspect the water at grazing angles at both crest and trough. Compare equivalent frames from two full laps and step through the seam.\n\n## Output\n\nReturn only one complete, self-contained HTML file that opens locally and runs offline. Inline the actual Three.js runtime, JavaScript, shaders, styles and controls. Generate all meshes, textures, skies and any sound procedurally from a fixed seed. Use no external assets, downloads or companion files. Fill the window, handle resize, instance repeated details and cap pixel ratio for smooth playback.",
+    "prompt_partial": false,
+    "prompt_source": "https://eamonmckiernan.im/gallery/model-testing/kimi-k3-2-flash-the-horn-road-of-weissgrund",
+    "prompt_file": "prompts/EamonMcKiernan5-051612.md",
+    "has_prompt": true,
+    "added": true,
+    "video_files": [
+      "assets/videos/93-EamonMcKiernan5-051612.mp4"
+    ],
+    "prompt_inferred": false
   },
   {
     "slug": "EamonMcKiernan5-963331",
