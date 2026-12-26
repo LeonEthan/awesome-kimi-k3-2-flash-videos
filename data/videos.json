@@ -104,6 +104,58 @@
     "prompt_inferred": true
   },
   {
+    "slug": "KimiProduct-365850",
+    "author": "KimiProduct",
+    "author_url": "https://x.com/KimiProduct",
+    "author_followers": 20053,
+    "post_url": "https://x.com/KimiProduct/status/2136408784780365850",
+    "one_liner": "Official Kimi showcase: a hyperrealistic 3D ocean rendered with 26 custom shaders blending Ha Long Bay limestone cliffs with glowing Maldives bioluminescent waves, dynamic reflections, and shifting golden-hour sunlight.",
+    "created_at_utc": "2026-12-25T10:28:41.000Z",
+    "created_at_beijing": "2026-12-25 18:28",
+    "impressions": 22772,
+    "likes": 675,
+    "reposts": 29,
+    "bookmarks": 93,
+    "replies": 30,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136408366465622016/img/k9WGx7zXtduBaoNU.jpg",
+    "prompt": "Build a hyperrealistic real-time 3D ocean scene in Three.js using custom GLSL shaders (26 custom shaders) that merges the towering karst limestone cliffs of Ha Long Bay with the bioluminescent waters of the Maldives in a single continuous shot.\n\nScene & Environment:\n- Dramatic coastal bay framed by steep weathered limestone sea stacks and vegetated cliffs, a rustic wooden pier jutting into the cove, and a small white sailboat anchored near the sun path.\n- Smoothly shifting sky dome transitioning from warm golden-hour sunset with a bright low sun and violet-amber horizon glow toward twilight.\n- Multi-layered ocean surface with realistic wave displacement, Fresnel specular sun glints, crisp reflections of the cliffs and pier, translucent turquoise shallows, and glowing cyan bioluminescent wave crests.\n\nCamera & Rendering:\n- Slow, serene cinematic camera glide skimming close to the shimmering water surface while framing the sea stacks, sailboat, and glowing bioluminescent ripples in real time.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/KimiProduct-365850.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/119-KimiProduct-365850.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "KimiProduct-689173",
+    "author": "KimiProduct",
+    "author_url": "https://x.com/KimiProduct",
+    "author_followers": 20053,
+    "post_url": "https://x.com/KimiProduct/status/2136454417968689173",
+    "one_liner": "Official Kimi showcase: Kimi K3.1 Pro + K3.2 Flash coordinated 29 subagents to build a playable Three.js 3D Christmas game featuring a ~17,900-feather pelican riding a bicycle down a snow-covered Matterhorn alpine village (0 external 3D models or textures).",
+    "created_at_utc": "2026-12-25T13:30:01.000Z",
+    "created_at_beijing": "2026-12-25 21:30",
+    "impressions": 22011,
+    "likes": 443,
+    "reposts": 23,
+    "bookmarks": 52,
+    "replies": 37,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136412019700232193/img/ipPLY83IGmUviWun.jpg",
+    "prompt": "Coordinate a multi-agent workflow to build a playable 3D Three.js Christmas cycling game set in a snowy alpine village at the foot of the Matterhorn, using zero external 3D models or texture assets.\n\nHero Character & Vehicle:\n- Procedurally generate a white Christmas pelican wearing a festive Santa hat riding a bicycle along winding snowy mountain roads, featuring ~17,900 procedurally placed feathers and dynamic leaning, pedaling, and wing-balance animations with trailing spark effects on sharp turns.\n\nEnvironment & Terrain:\n- Carve the Matterhorn mountain backdrop and steep rocky cliffside terrain using 300,000 simulated hydraulic erosion droplets.\n- Populate the terraced alpine village with snow-capped timber chalets with warm glowing windows, frosted pine trees, road chevron signs, wooden streetlamps, and festive Christmas market stalls with holiday lights.\n\nLighting & Gameplay:\n- Crisp alpine twilight sky, warm chalet and market lighting contrasting with cool snow shadows, third-person follow camera, and responsive arcade cycling controls.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/KimiProduct-689173.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/120-KimiProduct-689173.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "Bhavani_00007-673967",
     "author": "Bhavani_00007",
     "author_url": "https://x.com/Bhavani_00007",
@@ -519,6 +571,32 @@
     "added": "2026-12-22",
     "video_files": [
       "assets/videos/23-FiniYang-990297.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "KimiProduct-799013",
+    "author": "KimiProduct",
+    "author_url": "https://x.com/KimiProduct",
+    "author_followers": 20053,
+    "post_url": "https://x.com/KimiProduct/status/2136507276466799013",
+    "one_liner": "Official Kimi showcase: the Colossus of Rhodes reconstructed live in Three.js with custom shaders—a 110 m bronze Helios (adapted from a CC0 Apollo Belvedere scan), 1,263 terraced houses, 400 dockworkers, ancient triremes, and a classical temple ($2.52 / 3.85M tokens).",
+    "created_at_utc": "2026-12-25T17:00:03.000Z",
+    "created_at_beijing": "2026-12-26 01:00",
+    "impressions": 4747,
+    "likes": 154,
+    "reposts": 10,
+    "bookmarks": 23,
+    "replies": 9,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136418926515085312/img/wenM_1g5I8zm8FF3.jpg",
+    "prompt": "Reconstruct the ancient Colossus of Rhodes and its surrounding Mediterranean harbor live in Three.js with custom shaders for a widescreen cinematic flythrough.\n\nMonument & Architecture:\n- A monumental 110-meter metallic bronze statue of Helios straddling the stone harbor piers, with sculpted musculature, flowing draped bronze loincloth and cloak, and outstretched arm, catching warm sunset specular highlights.\n- Surrounding ancient Greek port city featuring 1,263 whitewashed terracotta-roofed houses climbing the hillside, a colonnaded waterfront stoa, a grand Doric temple with pediment sculptures and cypress trees, and fortified stone harbor walls.\n\nHarbor Life & Atmosphere:\n- Populate the docks with 400 animated people, wooden harbor cranes, and ancient oar-banked trireme ships floating on reflective turquoise water, with seagulls gliding past the statue.\n- Render in cinematic widescreen letterbox framing with a pink-gold twilight sky, streaky cirrus clouds, custom water and bronze shaders, and sweeping orbital camera shots.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/KimiProduct-799013.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/121-KimiProduct-799013.mp4"
     ],
     "prompt_inferred": true
   },
@@ -1100,6 +1178,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "aapakari-821062",
+    "author": "aapakari",
+    "author_url": "https://x.com/aapakari",
+    "author_followers": 16684,
+    "post_url": "https://x.com/aapakari/status/2136486804001821062",
+    "one_liner": "Side-by-side 3D deep-sea observatory comparison with the same prompt: Kimi K3.2 Flash ($0.18, 15m 03s, moody volumetric god rays & translucent jellyfish) vs Gemini Helium xhigh ($0.61, 4m 55s, stylized gold geodesic dome).",
+    "created_at_utc": "2026-12-25T15:38:42.000Z",
+    "created_at_beijing": "2026-12-25 23:38",
+    "impressions": 1236,
+    "likes": 17,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 13,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136486006614274048/img/_vyQEviuYzHidZ3V.jpg",
+    "prompt": "Build an interactive 3D deep-sea underwater observatory scene in Three.js.\n\nStructure & Environment:\n- A sunken geodesic glass-and-metal dome observatory anchored on a dark volcanic seabed surrounded by hydrothermal vents glowing with warm orange magma light, bioluminescent coral tufts, and craggy ocean-floor ridges.\n- Numerous translucent bioluminescent jellyfish pulsing and drifting around the dome with delicate trailing tentacles, accompanied by rising streams of reflective air bubbles.\n\nLighting & Atmosphere:\n- Deep abyssal blue-teal water with dramatic volumetric god rays filtering down from above, warm interior and hydrothermal glow contrasting with cool cyan-magenta bioluminescence, and smooth orbital camera motion.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/aapakari-821062.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/122-aapakari-821062.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "Holy_fox_LLM-479061",
     "author": "Holy_fox_LLM",
     "author_url": "https://x.com/Holy_fox_LLM",
@@ -1227,6 +1331,32 @@
     "added": "2026-12-24",
     "video_files": [
       "assets/videos/85-ItsmeAjayKV-056260.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "srikanthvaluri-739802",
+    "author": "srikanthvaluri",
+    "author_url": "https://x.com/srikanthvaluri",
+    "author_followers": 920,
+    "post_url": "https://x.com/srikanthvaluri/status/2136469018286739802",
+    "one_liner": "Side-by-side interactive 3D mechanical tourbillon watch with exploded view: Gemini 4 Helium (top) vs Kimi K3.2 Flash (bottom), featuring rose-gold skeletonized gears, ruby jewels, live time, 10x speed, and tick audio controls.",
+    "created_at_utc": "2026-12-25T14:28:02.000Z",
+    "created_at_beijing": "2026-12-25 22:28",
+    "impressions": 1052,
+    "likes": 11,
+    "reposts": 0,
+    "bookmarks": 1,
+    "replies": 2,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136468796248555520/img/7laz7S8LNC3_Lrz_.jpg",
+    "prompt": "Build an interactive 3D mechanical tourbillon wristwatch in Three.js with a smooth exploded-view toggle and live movement controls.\n\nHorological Details:\n- Brushed rose-gold and steel watch case with knurled crown, domed sapphire crystal, black Roman-numeral chapter ring, and skeletonized open-worked dial exposing the full mechanical movement.\n- Interlocking brass, gold, and blued-steel gears, curved skeletonized bridges, synthetic ruby jewel bearings, blued screws, and an animated rotating tourbillon escapement cage ticking in real time.\n\nInteractivity & Rendering:\n- Clean studio backdrop with physically based metallic reflections and soft shadows.\n- On-screen controls for Live Time, 10x Speed, Exploded View (smoothly separating crystal, bezel, hands, bridges, gear train, case, and caseback along the axis), and Tick Audio.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/srikanthvaluri-739802.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/123-srikanthvaluri-739802.mp4"
     ],
     "prompt_inferred": true
   },
@@ -1644,6 +1774,32 @@
     "added": "2026-12-25",
     "video_files": [
       "assets/videos/118-criscxuan-314455.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
+    "slug": "Prorobl02609889-703557",
+    "author": "Prorobl02609889",
+    "author_url": "https://x.com/Prorobl02609889",
+    "author_followers": 0,
+    "post_url": "https://x.com/Prorobl02609889/status/2136295987878703557",
+    "one_liner": "The Same Tree: an interactive 3D pixel-art diorama built with Kimi K3.2 Flash where you drag to orbit and scrub across 1,000 years as a farm grows into a bustling city and is eventually reclaimed by nature around one enduring tree.",
+    "created_at_utc": "2026-12-25T03:00:28.000Z",
+    "created_at_beijing": "2026-12-25 11:00",
+    "impressions": 390,
+    "likes": 6,
+    "reposts": 0,
+    "bookmarks": 2,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136295886137315328/img/sSSaxNJfwIyiI4cq.jpg",
+    "prompt": "Create an interactive 3D pixel-art isometric diorama in the browser titled \"The Same Tree\" that lets the viewer drag to orbit and scrub through 1,000 years of history around a single central oak tree.\n\nDiorama & Time Progression:\n- A floating square cutaway earth block with layered soil, subterranean relics/fossils along the sides, a winding stream cascading off the edge as a tiny waterfall, and a large lush green tree anchored at the center.\n- Smoothly evolve the surrounding land across eras as the user scrubs time: from quiet farmland and rural paths, into paved roads, dense multi-story city buildings, and lively street activity, and finally crumbling back into overgrown wilderness while the same tree endures through every century.\n\nStyle & Atmosphere:\n- Crisp low-res pixel-art 3D aesthetic with clean voxel/billboard shading, floating pastel clouds, and a warm purple-to-peach twilight sky gradient.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Prorobl02609889-703557.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/124-Prorobl02609889-703557.mp4"
     ],
     "prompt_inferred": true
   },
@@ -2795,6 +2951,32 @@
     "prompt_inferred": true
   },
   {
+    "slug": "Bliqqk2-325944",
+    "author": "Bliqqk2",
+    "author_url": "https://x.com/Bliqqk2",
+    "author_followers": 2,
+    "post_url": "https://x.com/Bliqqk2/status/2136615625355325944",
+    "one_liner": "A 90-second 3D short film in a single HTML file built with Kimi K3.2 Flash: during a single one-second fall of a coffee drop, a golden glowing civilization is born across its sphere, sees the kitchen floor below, and tries to escape.",
+    "created_at_utc": "2026-12-26T00:10:36.000Z",
+    "created_at_beijing": "2026-12-26 08:10",
+    "impressions": 31,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/media/HabIdvVXUAAvobQ.jpg",
+    "prompt": "Create a cinematic 90-second real-time 3D short film inside a single self-contained HTML file (Three.js / custom GLSL shaders) depicting one second in the fall of a single drop of coffee in extreme slow motion.\n\nVisual Storytelling & Effects:\n- A glossy, dark translucent amber-brown coffee sphere suspended mid-air against a warm out-of-focus kitchen backdrop with soft bokeh ceiling lights and a coffee mug silhouette.\n- Across the curved surface of the falling droplet, procedurally grow a luminous golden civilization—branching veins of city lights, glowing hubs, and a shimmering orbital ring of golden particles escaping into micro-orbit.\n- Include a subtle elapsed-time counter (e.g., 0.512 s in the bottom-left), poetic cinematic subtitles centered along the lower third, and dramatic camera orbits culminating as the droplet nears the kitchen floor and shatters into rain.\n\nLighting & Mood:\n- Warm golden-amber rim lighting, rich bloom on the glowing civilization networks, shallow depth-of-field bokeh, and contemplative short-film pacing.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/Bliqqk2-325944.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/125-Bliqqk2-325944.mp4"
+    ],
+    "prompt_inferred": true
+  },
+  {
     "slug": "EamonMcKiernan5-648787",
     "author": "EamonMcKiernan5",
     "author_url": "https://x.com/EamonMcKiernan5",
@@ -2819,6 +3001,32 @@
       "assets/videos/76-EamonMcKiernan5-648787.mp4"
     ],
     "prompt_inferred": false
+  },
+  {
+    "slug": "zoiie5rlq-459126",
+    "author": "zoiie5rlq",
+    "author_url": "https://x.com/zoiie5rlq",
+    "author_followers": 1,
+    "post_url": "https://x.com/zoiie5rlq/status/2136480025998459126",
+    "one_liner": "A 90-second procedural Three.js 1080p aerial tour of a nocturnal snowy Chinese mountain town built entirely in code by Kimi K3.2 Flash, with curved-eave pavilions, stone arch bridges, glowing orange lanterns, and falling snow.",
+    "created_at_utc": "2026-12-25T15:11:46.000Z",
+    "created_at_beijing": "2026-12-25 23:11",
+    "impressions": 27,
+    "likes": 0,
+    "reposts": 0,
+    "bookmarks": 0,
+    "replies": 0,
+    "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136477411650990080/img/-AfTGew34H6SaG6R.jpg",
+    "prompt": "Build a procedural 3D nocturnal snowy Chinese mountain town in Three.js with a smooth 90-second aerial flythrough and offline interactive HTML exploration—100% generated in code with no external 3D models.\n\nArchitecture & Scenery:\n- Traditional East Asian timber pavilions and tiered residences with upturned tiled eaves nestled along steep snowy valley slopes, connected by stepped stone pathways, wooden railings, and an arched stone bridge spanning a dark reflective mountain river.\n- Tall misty snow-dusted mountain peaks, dense pine forests, and bamboo groves framing the background valley.\n- Silhouetted townsfolk strolling along the lantern-lit embankments and bridges.\n\nLighting & Atmosphere:\n- Deep moonlit indigo night sky with gently falling snow particles, strings of warm glowing orange paper lanterns draped across the courtyard trees and bridge posts, and shimmering lantern reflections across the icy river water.",
+    "prompt_partial": false,
+    "prompt_source": null,
+    "prompt_file": "prompts/zoiie5rlq-459126.md",
+    "has_prompt": true,
+    "added": "2026-12-26",
+    "video_files": [
+      "assets/videos/126-zoiie5rlq-459126.mp4"
+    ],
+    "prompt_inferred": true
   },
   {
     "slug": "EamonMcKiernan5-743657",
